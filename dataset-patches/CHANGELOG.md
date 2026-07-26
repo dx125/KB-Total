@@ -3,6 +3,36 @@
 Newest first. Each entry: what changed, why, and the raw dataset version it was authored
 against. See `README.md` for the reproducibility model.
 
+## 2026-07-26 — Punta del Este district cards: Cantegril, Pinares, San Rafael, Aidy Grill
+
+Refreshed the community export (incremental `general` fetch → +6,688 messages, corpus now ~155k),
+then added **4 barrio cards** under `topic.locations_neighborhoods_living` (RU source + EN/ES/DE, the
+standard rating-header + prose + tags shape, with `district_meta` + `service`), inserted after
+`district_punta_del_este_playa_brava`:
+
+- **`district_punta_del_este_cantegril`** (safety high / infra high / price high) — richest signal
+  (27 mentions): the Mansa-side hospital-and-club hub (Sanatorio Cantegril of the *La Asistencial
+  Medica* network, Mautone nearby, Devoto, gas station, rambla Playa Mansa, Cantegril Country Club),
+  created in the 1940s "for the well-off"; card notes the *cantegril* = shantytown etymology caveat.
+- **`district_punta_del_este_pinares`** (high / **medium** / high) — 9 mentions: wooded houses/villas,
+  car-dependent ("far from everything"), windy in winter, cheap winter house rentals (~USD 425/mo)
+  whose quality often doesn't match the photos. Infra=medium is grounded; price falls back to the PdE
+  mother (ambiguous: prime houses vs cheap winter rentals).
+- **`district_punta_del_este_san_rafael`** (high / high / high) — 4 mentions: quiet, leafy, prestigious
+  Brava-side barrio by the beach (near the old San Rafael hotel), ~USD 800/mo 2-BR rentals, cf. El
+  Tesoro; the historic "no good clinic nearby" gap (now filled by a new hospital). Infra ambiguous →
+  PdE-mother fallback.
+- **`district_punta_del_este_aidy_grill`** (high / high / high, `confidence: low`) — thin signal (1
+  mention, a listing near Biarritz, 2-BR ~60 m² ~USD 900); all three ratings fall back to the PdE
+  mother and the card says so plainly.
+- Per the request, any safety/infra/price that couldn't be found or was ambiguous was filled from the
+  **Punta del Este mother ratings** (high/high/high); each fallback is stated in the card body.
+- Linked all four into `overview.city_punta_del_este` (`related_card_ids` 10→14, `district_meta.districts`
+  9→13).
+- Verified `node scripts/deploy.mjs --dry-run` against raw `v6_6`: 58 editorial cards build (was 54),
+  **414 cards** total, 0 errors; deployed as **v7.7**; confirmed live all four cards return in ru/en/es/de
+  with the expected rating headers.
+
 ## 2026-07-01 — Enrich the "40 practical tips for renting" card
 
 Rewrote every one of the 40 tips in `card.real_estate_rent.advice.40` (a vendor card, patched via

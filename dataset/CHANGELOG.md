@@ -12,6 +12,24 @@ vendor versions are `kb_dataset_uy <semver>`.
 
 ## Our changes (after taking ownership of the dataset)
 
+### v7.7 — Punta del Este district cards (+4) · 2026-07-26
+- Refreshed the community export first (incremental `general` fetch, +6,688 messages), then added **4
+  Punta del Este barrio cards** under `topic.locations_neighborhoods_living`: **Cantegril**, **Pinares**,
+  **San Rafael**, **Aidy Grill** (RU source + EN/ES/DE, `district_meta` + `service`). Grounded in the
+  refreshed chat; where safety/infrastructure/price couldn't be found or was ambiguous, the field falls
+  back to the Punta del Este mother ratings (stated in-card). Linked into `overview.city_punta_del_este`.
+  Total 414 cards (was 410). Per-card detail in `../dataset-patches/CHANGELOG.md`.
+
+### v7.6 — Enrich the "40 practical tips for renting" card · 2026-07-01
+- Rewrote all 40 tips in `card.real_estate_rent.advice.40` from a bare checklist into practical tips
+  (each carries the *why* + *what to do instead*), grounded in the community export. Vendor card patched
+  via `card-overrides.json`; RU source + EN/ES/DE. Detail in `../dataset-patches/CHANGELOG.md`.
+
+### v7.4–v7.5 — Banking/payment cards + Ciudad de la Costa + Carrasco Norte location cards · 2026-06-24
+- Banking & payment-method cards (per-bank + crypto hub/fintech) under `topic.bank_accounts_cards`, plus
+  the Ciudad de la Costa city overview + 6 barrios and the Carrasco Norte Montevideo district card.
+  Extended the `service.kind` enum with `service_guide` + `overview`. Detail in `../dataset-patches/CHANGELOG.md`.
+
 ### Unreleased — Banking & payments cards + `service.kind` extension  · 2026-06-24
 - Added **14 editorial cards** under `topic.bank_accounts_cards`: a payment-methods overview, one
   per bank (Prex, OCA, BROU, Itaú, Scotiabank, Santander), a crypto-cards hub, and per-provider

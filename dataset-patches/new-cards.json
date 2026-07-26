@@ -1899,6 +1899,364 @@
     }
   },
   {
+    "card_id": "card.locations_neighborhoods_living.reference.district_punta_del_este_cantegril",
+    "topic_id": "topic.locations_neighborhoods_living",
+    "content_category": "reference",
+    "card_type": "summary",
+    "visibility": "public",
+    "status": "active",
+    "needs_review": true,
+    "staleness_risk": "medium",
+    "sensitivity_level": "low",
+    "sensitivity_tags": [
+      "practical"
+    ],
+    "confidence": "medium",
+    "confidence_score": 0.55,
+    "quality_score": 0.62,
+    "review_reasons": [
+      "editorially_authored_card",
+      "community_opinion_subjective",
+      "conditions_change_over_time"
+    ],
+    "subtopic_ids": [
+      "subtopic.locations_neighborhoods_living.reference"
+    ],
+    "keyword_ids": [
+      "kw.curated.rayon",
+      "kw.curated.lokac",
+      "kw.curated.zhit",
+      "kw.curated.bezopasn",
+      "kw.curated.punta_del_este",
+      "kw.curated.punta"
+    ],
+    "glossary_term_ids": [
+      "term.gastos_comunes",
+      "term.itp"
+    ],
+    "entity_ids": [],
+    "resource_ids": [
+      "resource.entity.infocasas",
+      "resource.entity.mercadolibre"
+    ],
+    "related_card_ids": [
+      "card.locations_neighborhoods_living.reference.ref_punta_del_este",
+      "card.locations_neighborhoods_living.reference.ref_bezopasnost_i_infrastruktura"
+    ],
+    "prerequisite_card_ids": [],
+    "last_updated_from_message_date": "2026-07-26",
+    "district_meta": {
+      "id": "punta_del_este.cantegril",
+      "city": "Punta del Este",
+      "safety_level": "high",
+      "infrastructure_level": "high",
+      "price_level": "high",
+      "tags": [
+        "mansa-side",
+        "hospital",
+        "country-club",
+        "residential",
+        "upscale"
+      ]
+    },
+    "text": {
+      "ru": {
+        "title": "Кантегриль (Cantegril), Пунта-дель-Эсте: престижный жилой район со стороны Мансы вокруг госпиталя и загородного клуба",
+        "short": "Исторически состоятельный район со стороны залива Манса: главный частный госпиталь Пунты (Sanatorio Cantegril), клуб Cantegril Country Club, супермаркет Devoto и рамбла Мансы. Безопасно, дорого, всё под рукой.",
+        "body": "Безопасность: высокая · Инфраструктура: высокая · Цены: высокие\n\nКантегриль — престижный жилой район со стороны залива (Playa Mansa), созданный в 1940-х годах аргентинским предпринимателем вместе со знаменитым Cantegril Country Club «для обеспеченной публики». Сегодня это медицинский и клубный центр Пунты: здесь один из двух главных частных госпиталей — Sanatorio Cantegril (сеть La Asistencial Medica), рядом Mautone, супермаркет Devoto, заправка, рамбла Playa Mansa и сам загородный клуб (спорт, теннис). По местным страховкам сюда ходят к врачам и в emergencia. Хорошо обеспечен и безопасен, цены премиальные. Важно не путать: сам район элитный, а нарицательное слово «cantegril» (мн. cantegriles) в Уругвае означает трущобы — оно как раз пошло от контраста с этим богатым кварталом.\n\nТеги: сторона Мансы, госпиталь, загородный клуб, жильё, элитный"
+      },
+      "en": {
+        "title": "Cantegril, Punta del Este: an upscale residential area on the Mansa side around the hospital and country club",
+        "short": "A historically wealthy area on the bay (Mansa) side: Punta's main private hospital (Sanatorio Cantegril), the Cantegril Country Club, a Devoto supermarket and the Mansa rambla. Safe, expensive, everything at hand.",
+        "body": "Safety: high · Infrastructure: high · Prices: high\n\nCantegril is an upscale residential area on the bay side (Playa Mansa), created in the 1940s by an Argentine entrepreneur together with the famous Cantegril Country Club as a place \"for the well-off\". Today it is Punta's medical and club hub: one of the two main private hospitals — Sanatorio Cantegril (the La Asistencial Medica network) — is here, with Mautone nearby, a Devoto supermarket, a gas station, the Playa Mansa rambla and the country club itself (sports, tennis). Locals use it for doctor visits and emergencia on their insurance. Well-served and safe, with premium prices. One caveat: the district itself is elite, but the common noun \"cantegril\" (plural cantegriles) means a shantytown in Uruguay — the word actually came from the contrast with this wealthy quarter.\n\nTags: Mansa side, hospital, country club, residential, upscale"
+      },
+      "es": {
+        "title": "Cantegril, Punta del Este: una zona residencial de categoría del lado de la Mansa, en torno al hospital y el country club",
+        "short": "Una zona históricamente acomodada del lado de la bahía (Mansa): el principal hospital privado de Punta (Sanatorio Cantegril), el Cantegril Country Club, un supermercado Devoto y la rambla de la Mansa. Segura, cara, con todo a mano.",
+        "body": "Seguridad: alta · Infraestructura: alta · Precios: altos\n\nCantegril es una zona residencial de categoría del lado de la bahía (Playa Mansa), creada en los años 1940 por un empresario argentino junto con el famoso Cantegril Country Club como lugar \"para gente acomodada\". Hoy es el polo médico y de clubes de Punta: aquí está uno de los dos principales hospitales privados — el Sanatorio Cantegril (red La Asistencial Médica) —, con Mautone cerca, un supermercado Devoto, una estación de servicio, la rambla de Playa Mansa y el propio country club (deportes, tenis). Los vecinos lo usan para consultas médicas y emergencia por su seguro. Bien servida y segura, con precios premium. Una aclaración: el barrio es elegante, pero el sustantivo común \"cantegril\" (plural cantegriles) significa asentamiento precario en Uruguay — la palabra nació justamente del contraste con este barrio adinerado.\n\nEtiquetas: lado de la Mansa, hospital, country club, residencial, categoría"
+      },
+      "de": {
+        "title": "Cantegril, Punta del Este: ein gehobenes Wohnviertel auf der Mansa-Seite rund um Krankenhaus und Country Club",
+        "short": "Eine historisch wohlhabende Gegend auf der Buchtseite (Mansa): Puntas wichtigstes Privatkrankenhaus (Sanatorio Cantegril), der Cantegril Country Club, ein Devoto-Supermarkt und die Mansa-Rambla. Sicher, teuer, alles griffbereit.",
+        "body": "Sicherheit: hoch · Infrastruktur: hoch · Preise: hoch\n\nCantegril ist ein gehobenes Wohnviertel auf der Buchtseite (Playa Mansa), das in den 1940er-Jahren von einem argentinischen Unternehmer zusammen mit dem berühmten Cantegril Country Club als Ort \"für die Betuchten\" geschaffen wurde. Heute ist es das medizinische und Club-Zentrum von Punta: Hier steht eines der beiden wichtigsten Privatkrankenhäuser — das Sanatorio Cantegril (Netzwerk La Asistencial Médica) —, dazu Mautone in der Nähe, ein Devoto-Supermarkt, eine Tankstelle, die Rambla der Playa Mansa und der Country Club selbst (Sport, Tennis). Einheimische nutzen es für Arztbesuche und die Emergencia über ihre Versicherung. Gut versorgt und sicher, mit Premiumpreisen. Ein Hinweis: Das Viertel selbst ist elegant, doch das Gattungswort \"cantegril\" (Plural cantegriles) bezeichnet in Uruguay eine Elendssiedlung — das Wort entstand gerade aus dem Kontrast zu diesem wohlhabenden Viertel.\n\nSchlagwörter: Mansa-Seite, Krankenhaus, Country Club, Wohnen, gehoben"
+      }
+    },
+    "service": {
+      "source_intent": "Neighbourhood living guide for punta_del_este.cantegril: overall feel + safety/infrastructure/price ratings + tags, synthesized from community-chat mentions of the district.",
+      "kind": "place_guide",
+      "evidence": "telegram_chat_synthesis"
+    }
+  },
+  {
+    "card_id": "card.locations_neighborhoods_living.reference.district_punta_del_este_pinares",
+    "topic_id": "topic.locations_neighborhoods_living",
+    "content_category": "reference",
+    "card_type": "summary",
+    "visibility": "public",
+    "status": "active",
+    "needs_review": true,
+    "staleness_risk": "medium",
+    "sensitivity_level": "low",
+    "sensitivity_tags": [
+      "practical"
+    ],
+    "confidence": "medium",
+    "confidence_score": 0.5,
+    "quality_score": 0.58,
+    "review_reasons": [
+      "editorially_authored_card",
+      "community_opinion_subjective",
+      "conditions_change_over_time"
+    ],
+    "subtopic_ids": [
+      "subtopic.locations_neighborhoods_living.reference"
+    ],
+    "keyword_ids": [
+      "kw.curated.rayon",
+      "kw.curated.lokac",
+      "kw.curated.zhit",
+      "kw.curated.bezopasn",
+      "kw.curated.punta_del_este",
+      "kw.curated.punta"
+    ],
+    "glossary_term_ids": [
+      "term.gastos_comunes",
+      "term.itp"
+    ],
+    "entity_ids": [],
+    "resource_ids": [
+      "resource.entity.infocasas",
+      "resource.entity.mercadolibre"
+    ],
+    "related_card_ids": [
+      "card.locations_neighborhoods_living.reference.ref_punta_del_este",
+      "card.locations_neighborhoods_living.reference.ref_bezopasnost_i_infrastruktura"
+    ],
+    "prerequisite_card_ids": [],
+    "last_updated_from_message_date": "2026-07-26",
+    "district_meta": {
+      "id": "punta_del_este.pinares",
+      "city": "Punta del Este",
+      "safety_level": "high",
+      "infrastructure_level": "medium",
+      "price_level": "high",
+      "tags": [
+        "mansa-side",
+        "pine-woods",
+        "houses",
+        "car-needed",
+        "quiet"
+      ]
+    },
+    "text": {
+      "ru": {
+        "title": "Пинарес (Pinares), Пунта-дель-Эсте: тихий лесистый район вилл и домов со стороны Мансы",
+        "short": "Сосновый жилой район домов и вилл на отшибе: тихо и зелено, но без машины далеко от всего, зимой ветрено. Зимняя аренда бывает заметно дешевле.",
+        "body": "Безопасность: высокая · Инфраструктура: средняя · Цены: высокие\n\nПинарес (буквально «сосновые рощи») — тихий зелёный жилой район вилл и частных домов со стороны залива Манса. Плюсы — простор, сосны и спокойствие; минусы, о которых прямо предупреждают в чатах: район «на отшибе», рядом почти ничего нет, и без машины тут тяжело («далеко от всего»). Дом здесь — не всегда лучший вариант для зимовки: зимой открыто и сильно «сдувает», для круглогодичной жизни многие советуют брать квартиру ближе к центру. Зимняя аренда домов бывает аномально дешёвой (попадались варианты около 425 usd/мес), но качество жилья часто не соответствует фотографиям — смотрите вживую. Безопасность как в Пунте в целом — высокая; инфраструктура ниже из-за удалённости.\n\nТеги: сторона Мансы, сосновый лес, дома, нужна машина, тихо"
+      },
+      "en": {
+        "title": "Pinares, Punta del Este: a quiet wooded area of villas and houses on the Mansa side",
+        "short": "A pine-wooded residential area of houses and villas, set apart: quiet and green, but far from everything without a car and windy in winter. Winter rentals can be notably cheaper.",
+        "body": "Safety: high · Infrastructure: medium · Prices: high\n\nPinares (literally \"pine groves\") is a quiet, green residential area of villas and detached houses on the bay side (Playa Mansa). The upsides are space, pines and calm; the downsides, flagged directly in the chats, are that it sits apart with almost nothing nearby, so it is hard without a car (\"far from everything\"). A house here is not always the best bet for wintering: it is exposed and gets very windy in winter, and for year-round living many advise renting an apartment closer to the centre instead. Winter house rentals can be unusually cheap (listings around USD 425/mo turn up), but the quality often does not match the photos — view in person. Safety is high as in Punta generally; infrastructure is lower because of the distance.\n\nTags: Mansa side, pine woods, houses, car needed, quiet"
+      },
+      "es": {
+        "title": "Pinares, Punta del Este: una zona tranquila y arbolada de chalets y casas del lado de la Mansa",
+        "short": "Una zona residencial de pinares con casas y chalets, algo apartada: tranquila y verde, pero lejos de todo sin auto y ventosa en invierno. El alquiler de invierno puede ser bastante más barato.",
+        "body": "Seguridad: alta · Infraestructura: media · Precios: altos\n\nPinares (literalmente \"pinares\") es una zona residencial tranquila y verde de chalets y casas del lado de la bahía (Playa Mansa). A favor: espacio, pinos y calma; en contra, algo que en los chats advierten sin rodeos: queda apartada, casi no hay nada cerca y sin auto se hace difícil (\"lejos de todo\"). Una casa aquí no siempre es lo mejor para invernar: queda expuesta y en invierno sopla mucho viento, y para vivir todo el año muchos recomiendan alquilar un apartamento más cerca del centro. El alquiler de casas en invierno puede ser insólitamente barato (aparecen avisos de unos 425 usd/mes), pero la calidad a menudo no coincide con las fotos — hay que verlo en persona. La seguridad es alta como en Punta en general; la infraestructura es menor por la distancia.\n\nEtiquetas: lado de la Mansa, pinar, casas, se necesita auto, tranquilo"
+      },
+      "de": {
+        "title": "Pinares, Punta del Este: eine ruhige, bewaldete Villen- und Häusergegend auf der Mansa-Seite",
+        "short": "Ein von Pinien bestandenes Wohngebiet mit Häusern und Villen, etwas abgelegen: ruhig und grün, aber ohne Auto weit von allem entfernt und im Winter windig. Wintermieten können deutlich günstiger sein.",
+        "body": "Sicherheit: hoch · Infrastruktur: mittel · Preise: hoch\n\nPinares (wörtlich \"Pinienwälder\") ist eine ruhige, grüne Wohngegend mit Villen und Einzelhäusern auf der Buchtseite (Playa Mansa). Pluspunkte sind Platz, Pinien und Ruhe; die Nachteile, in den Chats direkt genannt: Sie liegt abseits, in der Nähe gibt es kaum etwas, und ohne Auto ist es schwierig (\"weit von allem\"). Ein Haus ist hier nicht immer die beste Wahl zum Überwintern: Es liegt frei und es weht im Winter stark, und für das Ganzjahresleben raten viele, stattdessen eine Wohnung näher am Zentrum zu mieten. Wintermieten für Häuser können ungewöhnlich günstig sein (Angebote um 425 USD/Monat tauchen auf), doch die Qualität entspricht oft nicht den Fotos — vor Ort ansehen. Die Sicherheit ist hoch wie in Punta allgemein; die Infrastruktur ist wegen der Entfernung geringer.\n\nSchlagwörter: Mansa-Seite, Pinienwald, Häuser, Auto nötig, ruhig"
+      }
+    },
+    "service": {
+      "source_intent": "Neighbourhood living guide for punta_del_este.pinares: overall feel + safety/infrastructure/price ratings + tags, synthesized from community-chat mentions of the district.",
+      "kind": "place_guide",
+      "evidence": "telegram_chat_synthesis"
+    }
+  },
+  {
+    "card_id": "card.locations_neighborhoods_living.reference.district_punta_del_este_san_rafael",
+    "topic_id": "topic.locations_neighborhoods_living",
+    "content_category": "reference",
+    "card_type": "summary",
+    "visibility": "public",
+    "status": "active",
+    "needs_review": true,
+    "staleness_risk": "medium",
+    "sensitivity_level": "low",
+    "sensitivity_tags": [
+      "practical"
+    ],
+    "confidence": "medium",
+    "confidence_score": 0.5,
+    "quality_score": 0.58,
+    "review_reasons": [
+      "editorially_authored_card",
+      "community_opinion_subjective",
+      "conditions_change_over_time"
+    ],
+    "subtopic_ids": [
+      "subtopic.locations_neighborhoods_living.reference"
+    ],
+    "keyword_ids": [
+      "kw.curated.rayon",
+      "kw.curated.lokac",
+      "kw.curated.zhit",
+      "kw.curated.bezopasn",
+      "kw.curated.punta_del_este",
+      "kw.curated.punta",
+      "kw.curated.plyazh"
+    ],
+    "glossary_term_ids": [
+      "term.gastos_comunes",
+      "term.itp"
+    ],
+    "entity_ids": [],
+    "resource_ids": [
+      "resource.entity.infocasas",
+      "resource.entity.mercadolibre"
+    ],
+    "related_card_ids": [
+      "card.locations_neighborhoods_living.reference.ref_punta_del_este",
+      "card.locations_neighborhoods_living.reference.ref_bezopasnost_i_infrastruktura"
+    ],
+    "prerequisite_card_ids": [],
+    "last_updated_from_message_date": "2026-07-26",
+    "district_meta": {
+      "id": "punta_del_este.san_rafael",
+      "city": "Punta del Este",
+      "safety_level": "high",
+      "infrastructure_level": "high",
+      "price_level": "high",
+      "tags": [
+        "brava-side",
+        "beach",
+        "leafy",
+        "traditional",
+        "residential"
+      ]
+    },
+    "text": {
+      "ru": {
+        "title": "Сан-Рафаэль (San Rafael), Пунта-дель-Эсте: традиционный зелёный жилой район у пляжа со стороны Бравы",
+        "short": "Тихий, зелёный и статусный район у океанского пляжа Брава: улицы для прогулок, годовая/зимняя аренда квартир от ~800 usd. Раньше жаловались на нехватку хорошей клиники поблизости — её открыли.",
+        "body": "Безопасность: высокая · Инфраструктура: высокая · Цены: высокие\n\nСан-Рафаэль — традиционный зелёный жилой район у океанского пляжа Брава (рядом с исторической зоной старого отеля San Rafael). В сообществе его описывают как тихое место, где приятно гулять и бегать; из конкретики — годовая/зимняя аренда 2-комнатных квартир примерно от 800 usd/мес. Район статусный, его упоминают в одном ряду с другими дорогими зонами (например, El Tesoro). Инфраструктура в целом хорошая, но был известный пробел: местные давно жаловались на отсутствие хорошей клиники рядом — именно поэтому там открыли новую больницу, закрыв эту нехватку. Безопасность высокая, цены премиальные.\n\nТеги: сторона Бравы, пляж, зелёный, традиционный, жильё"
+      },
+      "en": {
+        "title": "San Rafael, Punta del Este: a traditional leafy residential area by the beach on the Brava side",
+        "short": "A quiet, green, prestigious area by the ocean Brava beach: walkable streets, yearly/winter apartment rentals from ~USD 800. Locals used to complain about the lack of a good nearby clinic — one has since opened.",
+        "body": "Safety: high · Infrastructure: high · Prices: high\n\nSan Rafael is a traditional, leafy residential area by the ocean Brava beach (near the historic site of the old San Rafael hotel). The community describes it as a quiet place, pleasant for walking and running; the concrete data point is yearly/winter 2-bedroom rentals from around USD 800/mo. It is a prestigious area, mentioned alongside other expensive zones (e.g. El Tesoro). Infrastructure is generally good, but there was one well-known gap: locals long complained about the absence of a good clinic nearby — which is precisely why a new hospital was opened there to close it. Safety is high and prices are premium.\n\nTags: Brava side, beach, leafy, traditional, residential"
+      },
+      "es": {
+        "title": "San Rafael, Punta del Este: una zona residencial tradicional y arbolada junto a la playa del lado de la Brava",
+        "short": "Una zona tranquila, verde y de categoría junto a la playa oceánica de la Brava: calles para caminar, alquileres anuales/de invierno de apartamentos desde ~800 usd. Antes se quejaban de la falta de una buena clínica cerca — ya abrió una.",
+        "body": "Seguridad: alta · Infraestructura: alta · Precios: altos\n\nSan Rafael es una zona residencial tradicional y arbolada junto a la playa oceánica de la Brava (cerca del sitio histórico del viejo hotel San Rafael). La comunidad la describe como un lugar tranquilo, agradable para caminar y correr; el dato concreto son alquileres anuales/de invierno de 2 dormitorios desde unos 800 usd/mes. Es una zona de categoría, mencionada junto a otras zonas caras (p. ej. El Tesoro). La infraestructura en general es buena, pero había un vacío conocido: los vecinos se quejaban desde hacía tiempo de la falta de una buena clínica cerca — por eso justamente se abrió allí un nuevo hospital para cubrirla. La seguridad es alta y los precios son premium.\n\nEtiquetas: lado de la Brava, playa, arbolada, tradicional, residencial"
+      },
+      "de": {
+        "title": "San Rafael, Punta del Este: ein traditionelles, begrüntes Wohnviertel am Strand auf der Brava-Seite",
+        "short": "Eine ruhige, grüne und angesehene Gegend am ozeanischen Brava-Strand: Straßen zum Spazieren, Jahres-/Wintermieten für Wohnungen ab ~800 USD. Früher beklagte man das Fehlen einer guten Klinik in der Nähe — inzwischen wurde eine eröffnet.",
+        "body": "Sicherheit: hoch · Infrastruktur: hoch · Preise: hoch\n\nSan Rafael ist ein traditionelles, begrüntes Wohnviertel am ozeanischen Brava-Strand (nahe dem historischen Standort des alten Hotels San Rafael). Die Community beschreibt es als ruhigen Ort, angenehm zum Spazieren und Laufen; der konkrete Datenpunkt sind Jahres-/Wintermieten für 2-Zimmer-Wohnungen ab rund 800 USD/Monat. Es ist eine angesehene Gegend, die in einem Atemzug mit anderen teuren Zonen genannt wird (z. B. El Tesoro). Die Infrastruktur ist insgesamt gut, doch es gab eine bekannte Lücke: Einheimische beklagten lange das Fehlen einer guten Klinik in der Nähe — genau deshalb wurde dort ein neues Krankenhaus eröffnet, um sie zu schließen. Die Sicherheit ist hoch und die Preise sind premium.\n\nSchlagwörter: Brava-Seite, Strand, begrünt, traditionell, Wohnen"
+      }
+    },
+    "service": {
+      "source_intent": "Neighbourhood living guide for punta_del_este.san_rafael: overall feel + safety/infrastructure/price ratings + tags, synthesized from community-chat mentions of the district.",
+      "kind": "place_guide",
+      "evidence": "telegram_chat_synthesis"
+    }
+  },
+  {
+    "card_id": "card.locations_neighborhoods_living.reference.district_punta_del_este_aidy_grill",
+    "topic_id": "topic.locations_neighborhoods_living",
+    "content_category": "reference",
+    "card_type": "summary",
+    "visibility": "public",
+    "status": "active",
+    "needs_review": true,
+    "staleness_risk": "medium",
+    "sensitivity_level": "low",
+    "sensitivity_tags": [
+      "practical"
+    ],
+    "confidence": "low",
+    "confidence_score": 0.4,
+    "quality_score": 0.5,
+    "review_reasons": [
+      "editorially_authored_card",
+      "community_opinion_subjective",
+      "conditions_change_over_time",
+      "limited_source_evidence"
+    ],
+    "subtopic_ids": [
+      "subtopic.locations_neighborhoods_living.reference"
+    ],
+    "keyword_ids": [
+      "kw.curated.rayon",
+      "kw.curated.lokac",
+      "kw.curated.zhit",
+      "kw.curated.bezopasn",
+      "kw.curated.punta_del_este",
+      "kw.curated.punta",
+      "kw.curated.plyazh"
+    ],
+    "glossary_term_ids": [
+      "term.gastos_comunes",
+      "term.itp"
+    ],
+    "entity_ids": [],
+    "resource_ids": [
+      "resource.entity.infocasas",
+      "resource.entity.mercadolibre"
+    ],
+    "related_card_ids": [
+      "card.locations_neighborhoods_living.reference.ref_punta_del_este",
+      "card.locations_neighborhoods_living.reference.ref_bezopasnost_i_infrastruktura"
+    ],
+    "prerequisite_card_ids": [],
+    "last_updated_from_message_date": "2026-07-26",
+    "district_meta": {
+      "id": "punta_del_este.aidy_grill",
+      "city": "Punta del Este",
+      "safety_level": "high",
+      "infrastructure_level": "high",
+      "price_level": "high",
+      "tags": [
+        "brava-side",
+        "beach",
+        "residential",
+        "apartments"
+      ]
+    },
+    "text": {
+      "ru": {
+        "title": "Айди-Гриль (Aidy Grill), Пунта-дель-Эсте: жилая пляжная зона со стороны Бравы у Биаррица",
+        "short": "Жилая зона у океанского побережья Брава, рядом с Биаррицем; в объявлениях попадаются меблированные квартиры (например, 2-комн. ~60 м² за ~900 usd). Данных по району в чатах немного.",
+        "body": "Безопасность: высокая · Инфраструктура: высокая · Цены: высокие\n\nАйди-Гриль — жилая зона со стороны океанского побережья Брава, рядом с районом Биарриц; название идёт от известного старого ресторана. В сообществе о ней упоминают редко: из конкретики попадались объявления об аренде меблированных квартир (например, 2 спальни, ~60 м², около 900 usd/мес). Отдельных отзывов о безопасности, инфраструктуре и ценах именно по этой зоне в чатах мало, поэтому оценки здесь взяты по Пунте в целом — безопасно, хорошо обеспечено, цены премиальные. Перед арендой уточняйте детали на месте.\n\nТеги: сторона Бравы, пляж, жильё, квартиры"
+      },
+      "en": {
+        "title": "Aidy Grill, Punta del Este: a residential beach zone on the Brava side near Biarritz",
+        "short": "A residential zone by the ocean Brava coast, next to Biarritz; listings show furnished apartments (e.g. a 2-bed ~60 m² around USD 900). The chats say little about the zone itself.",
+        "body": "Safety: high · Infrastructure: high · Prices: high\n\nAidy Grill is a residential zone on the ocean (Brava) side, next to the Biarritz area; the name comes from a well-known old restaurant. The community mentions it only rarely: the concrete data that turns up is rental listings for furnished apartments (e.g. a 2-bedroom, ~60 m², around USD 900/mo). There is little community feedback on safety, infrastructure or prices for this specific zone, so the ratings here are taken from Punta as a whole — safe, well-served, premium prices. Confirm the details on the ground before renting.\n\nTags: Brava side, beach, residential, apartments"
+      },
+      "es": {
+        "title": "Aidy Grill, Punta del Este: una zona residencial de playa del lado de la Brava, cerca de Biarritz",
+        "short": "Una zona residencial junto a la costa oceánica de la Brava, al lado de Biarritz; los avisos muestran apartamentos amueblados (p. ej. 2 dormitorios ~60 m² por unos 900 usd). Los chats dicen poco sobre la zona en sí.",
+        "body": "Seguridad: alta · Infraestructura: alta · Precios: altos\n\nAidy Grill es una zona residencial del lado del océano (Brava), junto a la zona de Biarritz; el nombre viene de un conocido restaurante antiguo. La comunidad la menciona pocas veces: lo concreto que aparece son avisos de alquiler de apartamentos amueblados (p. ej. 2 dormitorios, ~60 m², unos 900 usd/mes). Hay pocos comentarios sobre seguridad, infraestructura o precios específicos de esta zona, así que las valoraciones se toman de Punta en general — segura, bien servida, precios premium. Confirmá los detalles en el lugar antes de alquilar.\n\nEtiquetas: lado de la Brava, playa, residencial, apartamentos"
+      },
+      "de": {
+        "title": "Aidy Grill, Punta del Este: eine Wohn- und Strandzone auf der Brava-Seite nahe Biarritz",
+        "short": "Eine Wohnzone an der ozeanischen Brava-Küste, neben Biarritz; Anzeigen zeigen möblierte Wohnungen (z. B. 2 Zimmer ~60 m² für ca. 900 USD). Die Chats sagen wenig über die Zone selbst.",
+        "body": "Sicherheit: hoch · Infrastruktur: hoch · Preise: hoch\n\nAidy Grill ist eine Wohnzone auf der Ozeanseite (Brava), neben dem Gebiet Biarritz; der Name stammt von einem bekannten alten Restaurant. Die Community erwähnt sie nur selten: Konkret tauchen vor allem Mietanzeigen für möblierte Wohnungen auf (z. B. 2 Schlafzimmer, ~60 m², rund 900 USD/Monat). Zu Sicherheit, Infrastruktur oder Preisen speziell dieser Zone gibt es wenig Rückmeldungen, daher sind die Bewertungen hier von Punta insgesamt übernommen — sicher, gut versorgt, Premiumpreise. Klären Sie die Details vor der Anmietung vor Ort.\n\nSchlagwörter: Brava-Seite, Strand, Wohnen, Wohnungen"
+      }
+    },
+    "service": {
+      "source_intent": "Neighbourhood living guide for punta_del_este.aidy_grill: overall feel + safety/infrastructure/price ratings + tags, synthesized from community-chat mentions of the district.",
+      "kind": "place_guide",
+      "evidence": "telegram_chat_synthesis"
+    }
+  },
+  {
     "card_id": "card.locations_neighborhoods_living.reference.district_punta_del_este_la_barra",
     "topic_id": "topic.locations_neighborhoods_living",
     "content_category": "reference",
@@ -3296,7 +3654,11 @@
       "card.locations_neighborhoods_living.reference.town_punta_del_este_manantiales",
       "card.locations_neighborhoods_living.reference.town_punta_del_este_punta_ballena",
       "card.locations_neighborhoods_living.reference.district_maldonado_maldonado",
-      "card.locations_neighborhoods_living.reference.town_maldonado_san_carlos"
+      "card.locations_neighborhoods_living.reference.town_maldonado_san_carlos",
+      "card.locations_neighborhoods_living.reference.district_punta_del_este_cantegril",
+      "card.locations_neighborhoods_living.reference.district_punta_del_este_pinares",
+      "card.locations_neighborhoods_living.reference.district_punta_del_este_san_rafael",
+      "card.locations_neighborhoods_living.reference.district_punta_del_este_aidy_grill"
     ],
     "prerequisite_card_ids": [],
     "last_updated_from_message_date": "2026-06-21",
@@ -3313,7 +3675,11 @@
         "punta_del_este.manantiales",
         "punta_del_este.punta_ballena",
         "maldonado.maldonado",
-        "maldonado.san_carlos"
+        "maldonado.san_carlos",
+        "punta_del_este.cantegril",
+        "punta_del_este.pinares",
+        "punta_del_este.san_rafael",
+        "punta_del_este.aidy_grill"
       ]
     },
     "text": {
