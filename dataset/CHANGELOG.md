@@ -12,6 +12,15 @@ vendor versions are `kb_dataset_uy <semver>`.
 
 ## Our changes (after taking ownership of the dataset)
 
+### v7.8 — Enrich San Rafael + Aidy Grill PdE cards · 2026-07-26
+- Follow-up on the two thinnest-signal cards from v7.7: researched public neighbourhood guides
+  (InfoCasas/Puntaweb, Uber barrios guide, Plaza Mayor, Samson) to settle the ambiguous
+  safety/infrastructure fields. Both **keep infrastructure = high** — now corroborated by external
+  sources rather than inherited from the Punta del Este mother, so the "fall back to medium" option
+  wasn't triggered. Rewrote both cards' bodies (RU + EN/ES/DE) with the concrete infra detail, bumped
+  confidence (San Rafael medium→high, Aidy Grill low→medium), retuned Aidy Grill's tags, and recorded
+  the web grounding in `service.evidence`. Card count unchanged (414). Detail in `../dataset-patches/CHANGELOG.md`.
+
 ### v7.7 — Punta del Este district cards (+4) · 2026-07-26
 - Refreshed the community export first (incremental `general` fetch, +6,688 messages), then added **4
   Punta del Este barrio cards** under `topic.locations_neighborhoods_living`: **Cantegril**, **Pinares**,

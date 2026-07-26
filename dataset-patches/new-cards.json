@@ -2089,9 +2089,9 @@
     "sensitivity_tags": [
       "practical"
     ],
-    "confidence": "medium",
-    "confidence_score": 0.5,
-    "quality_score": 0.58,
+    "confidence": "high",
+    "confidence_score": 0.7,
+    "quality_score": 0.68,
     "review_reasons": [
       "editorially_authored_card",
       "community_opinion_subjective",
@@ -2141,29 +2141,29 @@
     "text": {
       "ru": {
         "title": "Сан-Рафаэль (San Rafael), Пунта-дель-Эсте: традиционный зелёный жилой район у пляжа со стороны Бравы",
-        "short": "Тихий, зелёный и статусный район у океанского пляжа Брава: улицы для прогулок, годовая/зимняя аренда квартир от ~800 usd. Раньше жаловались на нехватку хорошей клиники поблизости — её открыли.",
-        "body": "Безопасность: высокая · Инфраструктура: высокая · Цены: высокие\n\nСан-Рафаэль — традиционный зелёный жилой район у океанского пляжа Брава (рядом с исторической зоной старого отеля San Rafael). В сообществе его описывают как тихое место, где приятно гулять и бегать; из конкретики — годовая/зимняя аренда 2-комнатных квартир примерно от 800 usd/мес. Район статусный, его упоминают в одном ряду с другими дорогими зонами (например, El Tesoro). Инфраструктура в целом хорошая, но был известный пробел: местные давно жаловались на отсутствие хорошей клиники рядом — именно поэтому там открыли новую больницу, закрыв эту нехватку. Безопасность высокая, цены премиальные.\n\nТеги: сторона Бравы, пляж, зелёный, традиционный, жильё"
+        "short": "Тихий, зелёный и статусный жилой район у океанского пляжа Брава: просторные дома с садами, рядом Punta Shopping, супермаркеты и рестораны, до Av. Gorlero пара минут на авто. Годовая/зимняя аренда 2-комн. квартир от ~800 usd. Развитую инфраструктуру подтверждают публичные справочники по районам.",
+        "body": "Безопасность: высокая · Инфраструктура: высокая · Цены: высокие\n\nСан-Рафаэль — традиционный зелёный жилой район у океанского пляжа Брава, рядом с исторической зоной старого отеля San Rafael (крупный тюдоровский корпус, строился с середины 1940-х). Застройка — просторные дома с садами и соснами, среди которых всё чаще появляются современные жилые башни; в сообществе район описывают как тихий, где приятно гулять и бегать. Инфраструктура развитая, и это подтверждают публичные справочники по районам: рядом Punta Shopping, супермаркеты и рестораны, до торгового центра (Av. Gorlero) — несколько минут на авто, пляж Брава в двух шагах; в самом районе есть капелла и небольшой торговый центр для быстрых покупок, проведены канализация, электричество, вода и подземная оптоволоконная связь. Из конкретики по аренде — годовые/зимние 2-комнатные квартиры примерно от 800 usd/мес; район статусный, его упоминают в одном ряду с другими дорогими зонами (например, El Tesoro). Ранее в сообществе жаловались на нехватку хорошей клиники поблизости — этот пробел закрыли открытием новой больницы. Безопасность высокая, цены премиальные.\n\nТеги: сторона Бравы, пляж, зелёный, традиционный, жильё"
       },
       "en": {
         "title": "San Rafael, Punta del Este: a traditional leafy residential area by the beach on the Brava side",
-        "short": "A quiet, green, prestigious area by the ocean Brava beach: walkable streets, yearly/winter apartment rentals from ~USD 800. Locals used to complain about the lack of a good nearby clinic — one has since opened.",
-        "body": "Safety: high · Infrastructure: high · Prices: high\n\nSan Rafael is a traditional, leafy residential area by the ocean Brava beach (near the historic site of the old San Rafael hotel). The community describes it as a quiet place, pleasant for walking and running; the concrete data point is yearly/winter 2-bedroom rentals from around USD 800/mo. It is a prestigious area, mentioned alongside other expensive zones (e.g. El Tesoro). Infrastructure is generally good, but there was one well-known gap: locals long complained about the absence of a good clinic nearby — which is precisely why a new hospital was opened there to close it. Safety is high and prices are premium.\n\nTags: Brava side, beach, leafy, traditional, residential"
+        "short": "A quiet, green, prestigious residential area by the ocean Brava beach: large houses with gardens, with Punta Shopping, supermarkets and restaurants nearby and Av. Gorlero a couple of minutes away by car. Yearly/winter 2-bed rentals from ~USD 800. Its solid infrastructure is confirmed by public neighborhood guides.",
+        "body": "Safety: high · Infrastructure: high · Prices: high\n\nSan Rafael is a traditional, leafy residential area by the ocean Brava beach, near the historic site of the old San Rafael hotel (a large Tudor-style building begun in the mid-1940s). The building stock is spacious houses with gardens and pines, increasingly joined by modern residential towers; the community describes it as a quiet place, pleasant for walking and running. Its infrastructure is well developed — and public neighborhood guides confirm it: Punta Shopping, supermarkets and restaurants are nearby, the commercial center (Av. Gorlero) is a few minutes away by car, and Brava beach is steps away; the area itself has a chapel and a small shopping center for quick errands, plus sanitation, electricity, water and underground fiber-optic service. On rentals, the concrete data point is yearly/winter 2-bedroom apartments from around USD 800/mo; it is a prestigious area, mentioned alongside other expensive zones (e.g. El Tesoro). The community used to complain about the lack of a good clinic nearby — a gap that was closed when a new hospital opened. Safety is high and prices are premium.\n\nTags: Brava side, beach, leafy, traditional, residential"
       },
       "es": {
         "title": "San Rafael, Punta del Este: una zona residencial tradicional y arbolada junto a la playa del lado de la Brava",
-        "short": "Una zona tranquila, verde y de categoría junto a la playa oceánica de la Brava: calles para caminar, alquileres anuales/de invierno de apartamentos desde ~800 usd. Antes se quejaban de la falta de una buena clínica cerca — ya abrió una.",
-        "body": "Seguridad: alta · Infraestructura: alta · Precios: altos\n\nSan Rafael es una zona residencial tradicional y arbolada junto a la playa oceánica de la Brava (cerca del sitio histórico del viejo hotel San Rafael). La comunidad la describe como un lugar tranquilo, agradable para caminar y correr; el dato concreto son alquileres anuales/de invierno de 2 dormitorios desde unos 800 usd/mes. Es una zona de categoría, mencionada junto a otras zonas caras (p. ej. El Tesoro). La infraestructura en general es buena, pero había un vacío conocido: los vecinos se quejaban desde hacía tiempo de la falta de una buena clínica cerca — por eso justamente se abrió allí un nuevo hospital para cubrirla. La seguridad es alta y los precios son premium.\n\nEtiquetas: lado de la Brava, playa, arbolada, tradicional, residencial"
+        "short": "Una zona residencial tranquila, verde y de categoría junto a la playa oceánica de la Brava: casas amplias con jardines, con Punta Shopping, supermercados y restaurantes cerca y la Av. Gorlero a un par de minutos en auto. Alquileres anuales/de invierno de 2 dormitorios desde ~800 usd. Su buena infraestructura la confirman las guías públicas de barrios.",
+        "body": "Seguridad: alta · Infraestructura: alta · Precios: altos\n\nSan Rafael es una zona residencial tradicional y arbolada junto a la playa oceánica de la Brava, cerca del sitio histórico del viejo hotel San Rafael (un gran edificio estilo Tudor que empezó a construirse a mediados de los años 1940). La edificación son casas amplias con jardines y pinos, a las que se suman cada vez más torres residenciales modernas; la comunidad la describe como un lugar tranquilo, agradable para caminar y correr. Su infraestructura es completa — y las guías públicas de barrios lo confirman: Punta Shopping, supermercados y restaurantes están cerca, el centro comercial (Av. Gorlero) queda a pocos minutos en auto y la playa Brava a pasos; el propio barrio tiene una capilla y un pequeño centro comercial para compras rápidas, además de saneamiento, electricidad, agua y fibra óptica subterránea. En alquileres, el dato concreto son apartamentos de 2 dormitorios anuales/de invierno desde unos 800 usd/mes; es una zona de categoría, mencionada junto a otras zonas caras (p. ej. El Tesoro). La comunidad se quejaba antes de la falta de una buena clínica cerca — un vacío que se cubrió con la apertura de un nuevo hospital. La seguridad es alta y los precios son premium.\n\nEtiquetas: lado de la Brava, playa, arbolada, tradicional, residencial"
       },
       "de": {
         "title": "San Rafael, Punta del Este: ein traditionelles, begrüntes Wohnviertel am Strand auf der Brava-Seite",
-        "short": "Eine ruhige, grüne und angesehene Gegend am ozeanischen Brava-Strand: Straßen zum Spazieren, Jahres-/Wintermieten für Wohnungen ab ~800 USD. Früher beklagte man das Fehlen einer guten Klinik in der Nähe — inzwischen wurde eine eröffnet.",
-        "body": "Sicherheit: hoch · Infrastruktur: hoch · Preise: hoch\n\nSan Rafael ist ein traditionelles, begrüntes Wohnviertel am ozeanischen Brava-Strand (nahe dem historischen Standort des alten Hotels San Rafael). Die Community beschreibt es als ruhigen Ort, angenehm zum Spazieren und Laufen; der konkrete Datenpunkt sind Jahres-/Wintermieten für 2-Zimmer-Wohnungen ab rund 800 USD/Monat. Es ist eine angesehene Gegend, die in einem Atemzug mit anderen teuren Zonen genannt wird (z. B. El Tesoro). Die Infrastruktur ist insgesamt gut, doch es gab eine bekannte Lücke: Einheimische beklagten lange das Fehlen einer guten Klinik in der Nähe — genau deshalb wurde dort ein neues Krankenhaus eröffnet, um sie zu schließen. Die Sicherheit ist hoch und die Preise sind premium.\n\nSchlagwörter: Brava-Seite, Strand, begrünt, traditionell, Wohnen"
+        "short": "Eine ruhige, grüne und angesehene Wohngegend am ozeanischen Brava-Strand: großzügige Häuser mit Gärten, mit Punta Shopping, Supermärkten und Restaurants in der Nähe und der Av. Gorlero ein paar Autominuten entfernt. Jahres-/Wintermieten für 2-Zimmer-Wohnungen ab ~800 USD. Die gute Infrastruktur bestätigen öffentliche Stadtteil-Guides.",
+        "body": "Sicherheit: hoch · Infrastruktur: hoch · Preise: hoch\n\nSan Rafael ist ein traditionelles, begrüntes Wohnviertel am ozeanischen Brava-Strand, nahe dem historischen Standort des alten Hotels San Rafael (ein großes Gebäude im Tudor-Stil, dessen Bau Mitte der 1940er begann). Die Bebauung besteht aus großzügigen Häusern mit Gärten und Pinien, ergänzt durch zunehmend moderne Wohntürme; die Community beschreibt es als ruhigen Ort, angenehm zum Spazieren und Laufen. Die Infrastruktur ist gut ausgebaut — und öffentliche Stadtteil-Guides bestätigen das: Punta Shopping, Supermärkte und Restaurants sind nah, das Handelszentrum (Av. Gorlero) ist ein paar Autominuten entfernt und der Brava-Strand nur wenige Schritte; das Viertel selbst hat eine Kapelle und ein kleines Einkaufszentrum für schnelle Besorgungen sowie Kanalisation, Strom, Wasser und unterirdisches Glasfasernetz. Bei den Mieten ist der konkrete Datenpunkt: Jahres-/Wintermieten für 2-Zimmer-Wohnungen ab rund 800 USD/Monat; es ist eine angesehene Gegend, die in einem Atemzug mit anderen teuren Zonen genannt wird (z. B. El Tesoro). Die Community beklagte früher das Fehlen einer guten Klinik in der Nähe — eine Lücke, die mit der Eröffnung eines neuen Krankenhauses geschlossen wurde. Die Sicherheit ist hoch und die Preise sind premium.\n\nSchlagwörter: Brava-Seite, Strand, begrünt, traditionell, Wohnen"
       }
     },
     "service": {
       "source_intent": "Neighbourhood living guide for punta_del_este.san_rafael: overall feel + safety/infrastructure/price ratings + tags, synthesized from community-chat mentions of the district.",
       "kind": "place_guide",
-      "evidence": "telegram_chat_synthesis"
+      "evidence": "telegram_chat_synthesis + public neighbourhood guides (web research, 2026-07)"
     }
   },
   {
@@ -2179,14 +2179,13 @@
     "sensitivity_tags": [
       "practical"
     ],
-    "confidence": "low",
-    "confidence_score": 0.4,
-    "quality_score": 0.5,
+    "confidence": "medium",
+    "confidence_score": 0.6,
+    "quality_score": 0.6,
     "review_reasons": [
       "editorially_authored_card",
       "community_opinion_subjective",
-      "conditions_change_over_time",
-      "limited_source_evidence"
+      "conditions_change_over_time"
     ],
     "subtopic_ids": [
       "subtopic.locations_neighborhoods_living.reference"
@@ -2222,38 +2221,39 @@
       "infrastructure_level": "high",
       "price_level": "high",
       "tags": [
-        "brava-side",
         "beach",
         "residential",
-        "apartments"
+        "apartments",
+        "well-connected",
+        "near-peninsula"
       ]
     },
     "text": {
       "ru": {
-        "title": "Айди-Гриль (Aidy Grill), Пунта-дель-Эсте: жилая пляжная зона со стороны Бравы у Биаррица",
-        "short": "Жилая зона у океанского побережья Брава, рядом с Биаррицем; в объявлениях попадаются меблированные квартиры (например, 2-комн. ~60 м² за ~900 usd). Данных по району в чатах немного.",
-        "body": "Безопасность: высокая · Инфраструктура: высокая · Цены: высокие\n\nАйди-Гриль — жилая зона со стороны океанского побережья Брава, рядом с районом Биарриц; название идёт от известного старого ресторана. В сообществе о ней упоминают редко: из конкретики попадались объявления об аренде меблированных квартир (например, 2 спальни, ~60 м², около 900 usd/мес). Отдельных отзывов о безопасности, инфраструктуре и ценах именно по этой зоне в чатах мало, поэтому оценки здесь взяты по Пунте в целом — безопасно, хорошо обеспечено, цены премиальные. Перед арендой уточняйте детали на месте.\n\nТеги: сторона Бравы, пляж, жильё, квартиры"
+        "title": "Айди-Гриль (Aidy Grill), Пунта-дель-Эсте: удобно расположенная жилая зона между Мансой и Бравой, рядом с Полуостровом",
+        "short": "Хорошо связанная жилая зона между пляжами Манса (~400–500 м) и Брава, у Полуострова: смесь домов и жилых башен, рядом Punta Shopping, супермаркет Disco, рестораны и казино Enjoy. В справочниках район описывают как спокойный и безопасный. Аренда меблированных квартир — например, 2-комн. ~60 м² около 900 usd/мес.",
+        "body": "Безопасность: высокая · Инфраструктура: высокая · Цены: высокие\n\nАйди-Гриль — удобно расположенная жилая зона между океанским пляжем Брава и заливным пляжем Манса (до Мансы порядка 400–500 м), рядом с Полуостровом; название идёт от известной старой парильи Aidy Grill. Застройка смешанная — дома, невысокие и высотные жилые здания, включая статусные башни (Icon Brava, Wind Tower, Torres Tiburón и др.). В прошлый раз данных по району в чатах было мало, поэтому оценки сверены с публичными справочниками по районам: их авторы описывают Айди-Гриль как спокойный и безопасный жилой район с зелёными улицами и отличной транспортной связью (прямой выезд на Мальдонадо). Инфраструктура развитая: рядом Punta Shopping и супермаркет Disco, аптеки, бутики, множество ресторанов (Muelle 3, Parrilla La Cava, Mi Sushi, Box Garden), площадь Plaza México и казино Enjoy Punta del Este. Район входит в число востребованных, цены премиальные. Из конкретики по аренде попадались меблированные квартиры (например, 2 спальни, ~60 м², около 900 usd/мес). Перед арендой уточняйте детали на месте.\n\nТеги: пляж, жильё, квартиры, транспортная связь, рядом с Полуостровом"
       },
       "en": {
-        "title": "Aidy Grill, Punta del Este: a residential beach zone on the Brava side near Biarritz",
-        "short": "A residential zone by the ocean Brava coast, next to Biarritz; listings show furnished apartments (e.g. a 2-bed ~60 m² around USD 900). The chats say little about the zone itself.",
-        "body": "Safety: high · Infrastructure: high · Prices: high\n\nAidy Grill is a residential zone on the ocean (Brava) side, next to the Biarritz area; the name comes from a well-known old restaurant. The community mentions it only rarely: the concrete data that turns up is rental listings for furnished apartments (e.g. a 2-bedroom, ~60 m², around USD 900/mo). There is little community feedback on safety, infrastructure or prices for this specific zone, so the ratings here are taken from Punta as a whole — safe, well-served, premium prices. Confirm the details on the ground before renting.\n\nTags: Brava side, beach, residential, apartments"
+        "title": "Aidy Grill, Punta del Este: a well-connected residential zone between Mansa and Brava, next to the Península",
+        "short": "A well-connected residential zone between Playa Mansa (~400–500 m) and Playa Brava, by the Península: a mix of houses and residential towers, with Punta Shopping, Supermercado Disco, restaurants and the Enjoy casino nearby. Guides describe it as calm and safe. Furnished-apartment rentals run e.g. a 2-bed ~60 m² around USD 900/mo.",
+        "body": "Safety: high · Infrastructure: high · Prices: high\n\nAidy Grill is a well-located residential zone between the ocean Brava beach and the bay-side Mansa beach (about 400–500 m to Mansa), next to the Península; the name comes from a well-known old grill, Aidy Grill. The building stock is mixed — houses, low-rise and high-rise blocks, including prestigious towers (Icon Brava, Wind Tower, Torres Tiburón and others). Last time the chats said little about the zone, so the ratings here have now been checked against public neighborhood guides: they describe Aidy Grill as a calm, safe residential area with leafy streets and excellent connectivity (a direct route to Maldonado). Infrastructure is well developed: Punta Shopping and Supermercado Disco are nearby, along with pharmacies, boutiques, many restaurants (Muelle 3, Parrilla La Cava, Mi Sushi, Box Garden), Plaza México and the Enjoy Punta del Este casino. It ranks among the sought-after zones and prices are premium. On rentals, the concrete data point is furnished apartments (e.g. a 2-bedroom, ~60 m², around USD 900/mo). Confirm the details on the ground before renting.\n\nTags: beach, residential, apartments, well-connected, near the Península"
       },
       "es": {
-        "title": "Aidy Grill, Punta del Este: una zona residencial de playa del lado de la Brava, cerca de Biarritz",
-        "short": "Una zona residencial junto a la costa oceánica de la Brava, al lado de Biarritz; los avisos muestran apartamentos amueblados (p. ej. 2 dormitorios ~60 m² por unos 900 usd). Los chats dicen poco sobre la zona en sí.",
-        "body": "Seguridad: alta · Infraestructura: alta · Precios: altos\n\nAidy Grill es una zona residencial del lado del océano (Brava), junto a la zona de Biarritz; el nombre viene de un conocido restaurante antiguo. La comunidad la menciona pocas veces: lo concreto que aparece son avisos de alquiler de apartamentos amueblados (p. ej. 2 dormitorios, ~60 m², unos 900 usd/mes). Hay pocos comentarios sobre seguridad, infraestructura o precios específicos de esta zona, así que las valoraciones se toman de Punta en general — segura, bien servida, precios premium. Confirmá los detalles en el lugar antes de alquilar.\n\nEtiquetas: lado de la Brava, playa, residencial, apartamentos"
+        "title": "Aidy Grill, Punta del Este: una zona residencial bien conectada entre la Mansa y la Brava, junto a la Península",
+        "short": "Una zona residencial bien conectada entre la Playa Mansa (~400–500 m) y la Playa Brava, junto a la Península: mezcla de casas y torres, con Punta Shopping, Supermercado Disco, restaurantes y el casino Enjoy cerca. Las guías la describen como tranquila y segura. Alquileres de apartamentos amueblados, p. ej. 2 dormitorios ~60 m² por unos 900 usd/mes.",
+        "body": "Seguridad: alta · Infraestructura: alta · Precios: altos\n\nAidy Grill es una zona residencial bien ubicada entre la playa oceánica Brava y la playa de bahía Mansa (a unos 400–500 m de la Mansa), junto a la Península; el nombre viene de una conocida parrilla antigua, Aidy Grill. La edificación es mixta — casas, edificios bajos y torres altas, incluidas torres de categoría (Icon Brava, Wind Tower, Torres Tiburón y otras). La vez anterior los chats decían poco sobre la zona, así que las valoraciones se cotejaron con guías públicas de barrios: describen a Aidy Grill como una zona residencial tranquila y segura, de calles arboladas y excelente conectividad (salida directa a Maldonado). La infraestructura es completa: cerca están Punta Shopping y el Supermercado Disco, además de farmacias, boutiques, muchos restaurantes (Muelle 3, Parrilla La Cava, Mi Sushi, Box Garden), la Plaza México y el casino Enjoy Punta del Este. Está entre las zonas más buscadas y los precios son premium. En alquileres, el dato concreto son apartamentos amueblados (p. ej. 2 dormitorios, ~60 m², unos 900 usd/mes). Confirmá los detalles en el lugar antes de alquilar.\n\nEtiquetas: playa, residencial, apartamentos, bien conectada, junto a la Península"
       },
       "de": {
-        "title": "Aidy Grill, Punta del Este: eine Wohn- und Strandzone auf der Brava-Seite nahe Biarritz",
-        "short": "Eine Wohnzone an der ozeanischen Brava-Küste, neben Biarritz; Anzeigen zeigen möblierte Wohnungen (z. B. 2 Zimmer ~60 m² für ca. 900 USD). Die Chats sagen wenig über die Zone selbst.",
-        "body": "Sicherheit: hoch · Infrastruktur: hoch · Preise: hoch\n\nAidy Grill ist eine Wohnzone auf der Ozeanseite (Brava), neben dem Gebiet Biarritz; der Name stammt von einem bekannten alten Restaurant. Die Community erwähnt sie nur selten: Konkret tauchen vor allem Mietanzeigen für möblierte Wohnungen auf (z. B. 2 Schlafzimmer, ~60 m², rund 900 USD/Monat). Zu Sicherheit, Infrastruktur oder Preisen speziell dieser Zone gibt es wenig Rückmeldungen, daher sind die Bewertungen hier von Punta insgesamt übernommen — sicher, gut versorgt, Premiumpreise. Klären Sie die Details vor der Anmietung vor Ort.\n\nSchlagwörter: Brava-Seite, Strand, Wohnen, Wohnungen"
+        "title": "Aidy Grill, Punta del Este: eine gut angebundene Wohnzone zwischen Mansa und Brava, neben der Península",
+        "short": "Eine gut angebundene Wohnzone zwischen der Playa Mansa (~400–500 m) und der Playa Brava, neben der Península: eine Mischung aus Häusern und Wohntürmen, mit Punta Shopping, Supermercado Disco, Restaurants und dem Enjoy-Casino in der Nähe. Guides beschreiben sie als ruhig und sicher. Möblierte Mietwohnungen, z. B. 2 Zimmer ~60 m² für rund 900 USD/Monat.",
+        "body": "Sicherheit: hoch · Infrastruktur: hoch · Preise: hoch\n\nAidy Grill ist eine gut gelegene Wohnzone zwischen dem ozeanischen Brava-Strand und dem Buchtstrand Mansa (rund 400–500 m bis zur Mansa), neben der Península; der Name stammt von einer bekannten alten Grillstube, Aidy Grill. Die Bebauung ist gemischt — Häuser, niedrige und hohe Gebäude, darunter angesehene Türme (Icon Brava, Wind Tower, Torres Tiburón u. a.). Beim letzten Mal sagten die Chats wenig über die Zone, daher wurden die Bewertungen nun mit öffentlichen Stadtteil-Guides abgeglichen: Sie beschreiben Aidy Grill als ruhiges, sicheres Wohnviertel mit begrünten Straßen und ausgezeichneter Anbindung (direkte Ausfahrt nach Maldonado). Die Infrastruktur ist gut ausgebaut: Punta Shopping und der Supermercado Disco sind nah, dazu Apotheken, Boutiquen, viele Restaurants (Muelle 3, Parrilla La Cava, Mi Sushi, Box Garden), die Plaza México und das Casino Enjoy Punta del Este. Sie zählt zu den gefragten Zonen, die Preise sind Premium. Bei den Mieten ist der konkrete Datenpunkt: möblierte Wohnungen (z. B. 2 Schlafzimmer, ~60 m², rund 900 USD/Monat). Klären Sie die Details vor der Anmietung vor Ort.\n\nSchlagwörter: Strand, Wohnen, Wohnungen, gut angebunden, nahe der Península"
       }
     },
     "service": {
       "source_intent": "Neighbourhood living guide for punta_del_este.aidy_grill: overall feel + safety/infrastructure/price ratings + tags, synthesized from community-chat mentions of the district.",
       "kind": "place_guide",
-      "evidence": "telegram_chat_synthesis"
+      "evidence": "telegram_chat_synthesis + public neighbourhood guides (web research, 2026-07)"
     }
   },
   {

@@ -3,6 +3,32 @@
 Newest first. Each entry: what changed, why, and the raw dataset version it was authored
 against. See `README.md` for the reproducibility model.
 
+## 2026-07-26 — Enrich San Rafael + Aidy Grill with web-corroborated infrastructure/safety
+
+Followed up on the two thinnest-signal cards from the batch below. Dug beyond the chat into public
+neighbourhood guides (InfoCasas/Puntaweb, the Uber PdE-barrios guide, Plaza Mayor and Samson real-estate
+barrio pages) to settle the ambiguous fields — the follow-up ask was: *if still not confident, set
+infrastructure = medium for both*. External sources were clear and consistent, so **both keep
+infrastructure = high (no medium fallback needed)**, now grounded in real evidence rather than inherited
+from the PdE mother:
+
+- **`district_punta_del_este_san_rafael`** (high / high / high) — guides confirm developed infra: near
+  Punta Shopping, supermarkets and restaurants, minutes from Av. Gorlero, Brava beach steps away; a
+  chapel + small shopping centre in-barrio; sanitation, electricity, water, underground fibre. Bodies
+  rewritten in all four locales; `confidence` medium→**high** (0.5→0.7, quality 0.58→0.68).
+- **`district_punta_del_este_aidy_grill`** (high / high / high) — guides describe it as a *residential
+  and safe* zone between Playa Mansa (~400–500 m) and Brava, next to the Península, with tree-lined
+  streets and excellent connectivity (direct route to Maldonado): Punta Shopping, Supermercado Disco,
+  pharmacies, boutiques, many restaurants, the Enjoy casino, Plaza México; mixed houses + towers.
+  Bodies rewritten; `confidence` low→**medium** (0.4→0.6, quality 0.5→0.6); dropped the
+  `limited_source_evidence` review reason; `tags` retuned (`brava-side`→`well-connected`/`near-peninsula`,
+  reflecting its position between both beaches rather than purely Brava-side).
+- `service.evidence` on both updated to `telegram_chat_synthesis + public neighbourhood guides (web
+  research, 2026-07)`.
+- `district_meta` ratings, `overview` linkage, and card counts unchanged; only these two cards' text +
+  metadata changed. Verified `--dry-run` clean (414 cards); deployed as **v7.8**; confirmed live all
+  four locales carry the rating header + the enriched infra detail (`Punta Shopping`) in `search_text`.
+
 ## 2026-07-26 — Punta del Este district cards: Cantegril, Pinares, San Rafael, Aidy Grill
 
 Refreshed the community export (incremental `general` fetch → +6,688 messages, corpus now ~155k),
