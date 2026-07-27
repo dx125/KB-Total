@@ -1,7 +1,7 @@
 // UI chrome strings (separate from the dataset content, which is localized in the DB).
 // EN is the fallback for any missing key, mirroring the backend locale rule.
 
-export const SUPPORTED_LOCALES = ['ru', 'en', 'es', 'de'] as const;
+export const SUPPORTED_LOCALES = ['ru', 'en', 'es', 'de', 'pt'] as const;
 export type Locale = (typeof SUPPORTED_LOCALES)[number];
 export const DEFAULT_LOCALE: Locale = 'ru';
 
@@ -10,6 +10,7 @@ export const LOCALE_LABELS: Record<Locale, string> = {
   en: 'English',
   es: 'Español',
   de: 'Deutsch',
+  pt: 'Português',
 };
 
 type StringKey =
@@ -318,7 +319,68 @@ const de: Dict = {
   browseByTopic: 'Nach Thema',
 };
 
-const DICTS: Record<Locale, Dict> = { en, ru, es, de };
+const pt: Dict = {
+  appTitle: 'Base de Conhecimento do Uruguai',
+  appSubtitle: 'Conhecimento prático de mudança, extraído de chats da comunidade.',
+  searchPlaceholder: 'Buscar na base de conhecimento…',
+  searchInTopic: 'Buscar neste tema…',
+  topicsHeading: 'Temas',
+  allTopics: 'Todos os temas',
+  backToTopics: '← Todos os temas',
+  cards: 'cartões',
+  messages: 'mensagens',
+  results: 'resultados',
+  noResults: 'Nada encontrado',
+  noResultsHint: 'Tente outras palavras-chave ou explore os temas abaixo.',
+  searching: 'Buscando…',
+  loading: 'Carregando…',
+  updated: 'Atualizado',
+  confidence: 'Confiança',
+  staleness: 'Risco de desatualização',
+  needsReview: 'Precisa de revisão',
+  needsReviewNote: 'Esta informação não foi verificada legalmente. Confirme com uma fonte oficial ou especialista.',
+  readMore: 'Ler mais',
+  readLess: 'Mostrar menos',
+  language: 'Idioma',
+  configError: 'O Supabase não está configurado.',
+  configErrorHint: 'Copie .env.example para .env na raiz do projeto e defina VITE_SUPABASE_URL e VITE_SUPABASE_ANON_KEY.',
+  errorTitle: 'Algo deu errado',
+  clear: 'Limpar',
+  signIn: 'Entrar',
+  signUp: 'Criar conta',
+  signOut: 'Sair',
+  email: 'E-mail',
+  password: 'Senha',
+  authSubtitle: 'Entre para buscar na base de conhecimento.',
+  signUpCheckEmail: 'Conta criada. Se a confirmação por e-mail estiver ativada, verifique sua caixa de entrada.',
+  switchToSignUp: 'Não tem conta? Crie uma',
+  switchToSignIn: 'Já tem conta? Entrar',
+  sessionLoading: 'Verificando sessão…',
+  showInternal: 'Mostrar cartões internos / não revisados',
+  internalBadge: 'Interno',
+  statusReview: 'Precisa de revisão',
+  statusExpert: 'Precisa de revisão especializada',
+  needsExpertNote: 'Não verificado — tema sensível aguardando revisão especializada. Confirme com uma fonte oficial ou especialista.',
+  limitedEvidence: 'Evidência limitada',
+  limitedEvidenceNote: 'Este cartão tem pouco respaldo nas mensagens de origem. Trate-o como uma indicação, não como resposta definitiva.',
+  relatedInfo: 'Termos e organizações relacionados',
+  noRelated: 'Nenhum termo relacionado.',
+  entitiesLabel: 'Organizações',
+  glossaryLabel: 'Termos',
+  resourcesLabel: 'Recursos oficiais',
+  navKnowledge: 'Base de conhecimento',
+  navFaq: 'Perguntas e respostas',
+  faqSubtitle: 'Respostas às perguntas mais frequentes de quem chega, por tema.',
+  faqTopicsHeading: 'Temas de perguntas e respostas',
+  searchFaqPlaceholder: 'Buscar em perguntas e respostas…',
+  searchInFaqTopic: 'Buscar neste tema de perguntas e respostas…',
+  backToFaqTopics: '← Todos os temas de perguntas e respostas',
+  questions: 'perguntas',
+  mostAsked: 'Mais perguntadas',
+  browseByTopic: 'Navegar por tema',
+};
+
+const DICTS: Record<Locale, Dict> = { en, ru, es, de, pt };
 
 export function t(locale: string, key: StringKey): string {
   const dict = DICTS[locale as Locale] ?? en;

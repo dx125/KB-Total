@@ -1,7 +1,7 @@
 {
   "dataset": "kb_dataset_uy",
   "description": "Uruguay relocation knowledge base. Resulting dataset = a read-only raw vendor dataset (DATASET_DIR) replayed through git-owned patch layers by scripts/deploy.mjs into Supabase Postgres. RU is the editorial source of truth; EN/ES/DE are authored alongside.",
-  "generated_at": "2026-07-26T18:40:43.646Z",
+  "generated_at": "2026-07-27T04:47:05.938Z",
   "built_by": "scripts/deploy.mjs (raw + patch layers -> atomic full-replace into Postgres)",
   "manifest_generated_by": "scripts/build-manifest.mjs",
   "pipeline": [
@@ -36,21 +36,21 @@
     {
       "file": "dataset-patches/card-overrides.json",
       "present": true,
-      "sha256": "658f511f1b8e042dbc3e21fef7609bb877aa669a25139467ce4757e89fe31c82",
-      "entries": 265,
+      "sha256": "c37b17931f25177601a3893013d68a7ed835982d0fed9bfff444a667069886d2",
+      "entries": 268,
       "kind": "card_overrides"
     },
     {
       "file": "dataset-patches/new-cards.json",
       "present": true,
-      "sha256": "33d48b15ee0050223cef421fae52727fd0d6de02f4bb79e3fa2f0fdfffea8d3e",
+      "sha256": "295a4ceaf155ed0cff7dc23faf3dc5daa627671c663daf94c276f1763cd0e422",
       "entries": 64,
       "kind": "new_cards"
     },
     {
       "file": "dataset-patches/faq.json",
       "present": true,
-      "sha256": "543d82cfc155d1c24e41929c510197e16cf0d272c5d0d5027a9a31ad74276e8c",
+      "sha256": "5753e6ac9321e49aefb7d885b6e635e445bd69a03ff1aaccaa93522d571374f6",
       "topics": 19,
       "answer_cards": 85,
       "kind": "faq"
@@ -58,7 +58,7 @@
     {
       "file": "dataset-patches/questions.json",
       "present": true,
-      "sha256": "31ef4ed8c60119a6f78f4e987e7a642caf6283a2951d3885e78f0603f3eb9344",
+      "sha256": "2d2b4d43d476711cbf2f22e678da3afa35cc124d8d97ddf19131134d4755520e",
       "questions": 85,
       "kind": "questions"
     }
@@ -99,6 +99,10 @@
     {
       "file": "supabase/migrations/0009_questions.sql",
       "sha256": "8ed834ed9f5b4e366242b8ee96c1081bc5ca17a653561309f84868c4e29d153f"
+    },
+    {
+      "file": "supabase/migrations/0010_add_pt_locale.sql",
+      "sha256": "db19600876d688ea9fc278f2263ece98007db9a8920991b0606a925795970e60"
     }
   ],
   "service_metadata": "Each editorial card/topic carries a `service` block (source_intent + kind + evidence) describing what it answers / how to regenerate it. Vendor cards derive from the raw claims/clean_messages evidence layer.",

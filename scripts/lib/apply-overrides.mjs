@@ -30,7 +30,7 @@
 import { readFileSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 
-export const OVERRIDE_LOCALES = ['en', 'es', 'de'];
+export const OVERRIDE_LOCALES = ['en', 'es', 'de', 'pt'];
 
 export function md5h(s) {
   return createHash('md5').update((s ?? '').trim()).digest('hex').slice(0, 8);

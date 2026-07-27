@@ -11,7 +11,7 @@
 // =============================================================================
 import { readFileSync, existsSync } from 'node:fs';
 
-const LOCALES = ['ru', 'en', 'es', 'de'];
+const LOCALES = ['ru', 'en', 'es', 'de', 'pt'];
 
 export function applyQuestions({ cards, questionsPath }) {
   const stats = { added: 0, droppedNoCard: [] };

@@ -133,6 +133,10 @@
         "de": {
           "title": "Wohnung mieten — FAQ",
           "description": "Wie man mietet, Mietgarantie, Kaution und gastos comunes."
+        },
+        "pt": {
+          "title": "Aluguel de imóveis — perguntas frequentes",
+          "description": "Como alugar um apartamento, garantia de aluguel, depósito e gastos comunes."
         }
       },
       "service": {
@@ -161,6 +165,10 @@
         "de": {
           "title": "Immobilienkauf — FAQ",
           "description": "Die Rolle des escribano, Kaufkosten und Hypotheken für Ausländer."
+        },
+        "pt": {
+          "title": "Compra de imóveis — perguntas frequentes",
+          "description": "O papel do escribano, despesas na compra e financiamento imobiliário para estrangeiros."
         }
       },
       "service": {
@@ -301,6 +309,10 @@
         "de": {
           "title": "Wo wohnen & Stadtviertel — FAQ",
           "description": "Welche Stadt und welches barrio, Sicherheit und wo Russischsprachige sich niederlassen."
+        },
+        "pt": {
+          "title": "Onde morar e bairros — perguntas frequentes",
+          "description": "Qual cidade e bairro escolher, segurança e onde a comunidade de língua russa se estabelece."
         }
       },
       "service": {
@@ -1324,6 +1336,11 @@
           "title": "Wie miete ich eine Wohnung und was wird meist verlangt?",
           "short": "Meist braucht man eine Mietgarantie, eine Kaution (in der Regel ein Monat) und einen Einkommensnachweis; der Vertrag ist schriftlich.",
           "body": "Eine normale Langzeitmiete ist ein schriftlicher Vertrag (contrato de alquiler) und braucht fast immer eine Garantie (garantía) — über die staatliche ANDA/Contaduría, eine Versicherungspolice oder einen Eigentümer-Bürgen. Zusätzlich zahlt man eine Kaution (meist ein Monat) und weist Einkommen nach. Ausländern ohne lokale Garantie wird oft eine Miete über eine Versicherungsgarantie oder eine höhere Kaution angeboten. Kurze, möblierte Mieten (monatsweise) sind ohne Garantie leichter, aber teurer."
+        },
+        "pt": {
+          "title": "Como alugar um apartamento e o que costumam pedir?",
+          "short": "Na maioria das vezes pedem garantia de aluguel, depósito (geralmente 1 mês) e comprovação de renda; o contrato é feito por escrito.",
+          "body": "O aluguel padrão de longo prazo é fechado com um contrato por escrito (contrato de alquiler) e quase sempre exige uma garantia (garantía) — ela pode vir do órgão estatal ANDA/Contaduría, de uma seguradora ou de um fiador proprietário de imóvel. Além disso, paga-se um depósito (geralmente de 1 mês) e pede-se comprovação de renda. Para o estrangeiro sem garantia local, costuma-se oferecer aluguel via garantia por seguradora ou um depósito maior. Um aluguel curto e mobiliado (por alguns meses) é mais fácil de conseguir sem garantia, mas sai mais caro."
         }
       },
       "service": {
@@ -1360,6 +1377,11 @@
           "title": "Was ist die Mietgarantie und welche Optionen gibt es?",
           "short": "Die Garantie ist eine Sicherheit für den Vermieter; Hauptformen sind staatlich (ANDA/Contaduría), Versicherung und ein Eigentümer-Bürge.",
           "body": "Die garantía schützt den Vermieter vor Zahlungsausfall. Übliche Formen: staatliche Garantie (Contaduría General de la Nación für Angestellte oder ANDA), eine Versicherungsgarantie einer Privatfirma (man zahlt einen Prozentsatz für die Einrichtung) und ein Bürge, der in Uruguay Eigentum besitzt. Ausländer ohne lokalen Bürgen nutzen meist die Versicherungsgarantie oder eine höhere Kaution. Kosten und Verfügbarkeit hängen vom Einkommen und einem lokalen Bürgen ab."
+        },
+        "pt": {
+          "title": "O que é a garantia de aluguel e quais são as opções?",
+          "short": "A garantia é uma segurança para o proprietário; os principais tipos são: estatal (ANDA/Contaduría), por seguradora e fiador proprietário de imóvel.",
+          "body": "A garantía protege o proprietário em caso de inadimplência. As formas mais comuns são: garantia estatal (Contaduría General de la Nación para assalariados, ou ANDA), garantia por seguradora privada (você paga uma taxa pela emissão) e o aval de um proprietário de imóvel no Uruguai. Para estrangeiros sem fiador local, geralmente funcionam a garantia por seguradora ou um depósito maior. O custo e a disponibilidade dependem da sua renda e de ter ou não um fiador local."
         }
       },
       "service": {
@@ -1396,6 +1418,11 @@
           "title": "Wie hoch ist die Miete und was sind gastos comunes?",
           "short": "Zur Miete kommen gastos comunes (Hausunterhalt) und Nebenkosten; die echte Summe liegt deutlich über dem Grundpreis.",
           "body": "Neben der Miete erheben Mehrfamilienhäuser gastos comunes — eine Umlage für den Hausunterhalt (Reinigung, Aufzug, Sicherheit, Pool usw.), die erheblich sein kann. Dazu kommen Nebenkosten: Strom (UTE), Wasser (OSE), Gas (oft Flaschengas supergás) und Internet. Prüfe, ob die gastos comunes im angegebenen Preis enthalten sind. Die Preise variieren stark nach Stadt und barrio; Montevideo und Punta del Este sind teurer, Vororte und andere Städte günstiger."
+        },
+        "pt": {
+          "title": "Quanto custa o aluguel e o que está incluído nos gastos comunes?",
+          "short": "Ao valor do aluguel somam-se os gastos comunes (manutenção do prédio) e as contas de consumo; o valor final fica bem acima da taxa básica.",
+          "body": "Além do aluguel em si, em prédios de apartamentos paga-se os gastos comunes — uma taxa para a manutenção do edifício (limpeza, elevador, segurança, piscina, etc.), que pode ser bem significativa. Somam-se ainda as contas de consumo: eletricidade (UTE), água (OSE), gás (muitas vezes em botijão, supergás) e internet. Confirme se os gastos comunes já estão incluídos no preço anunciado. Os preços variam bastante conforme a cidade e o bairro; Montevidéu e Punta del Este são mais caros, os subúrbios e outras cidades são mais baratos."
         }
       },
       "service": {
@@ -1432,6 +1459,11 @@
           "title": "Kann ich als Ausländer ohne Bürgen mieten?",
           "short": "Ja — über eine Versicherungsgarantie, eine höhere Kaution oder eine kurze möblierte Miete mit leichteren Anforderungen.",
           "body": "Ein Ausländer ohne lokalen Bürgen hat mehrere Wege: eine Versicherungsgarantie abschließen (eine Privatfirma bürgt gegen Gebühr), eine höhere Kaution statt einer Garantie vereinbaren oder mit einer kurzfristigen möblierten Miete beginnen, bei der meist keine Garantie nötig ist. Mit Cédula und lokalem Einkommen öffnen sich die üblichen Langzeitoptionen. Ein mit Neuankömmlings-Mieten erfahrener Makler (inmobiliaria) hilft."
+        },
+        "pt": {
+          "title": "É possível alugar sem fiador, sendo estrangeiro?",
+          "short": "Sim — por meio de garantia via seguradora, um depósito maior ou um aluguel curto e mobiliado, onde as exigências são mais leves.",
+          "body": "Para o estrangeiro sem fiador local, há alguns caminhos: contratar uma garantia via seguradora (uma empresa privada assume o papel de fiadora mediante uma taxa), negociar um depósito maior no lugar da garantia, ou começar com um aluguel curto e mobiliado, onde geralmente não se exige garantia. Conforme você obtém a cédula e passa a ter renda local, as opções padrão de aluguel de longo prazo se abrem. Ajuda contar com uma imobiliária (inmobiliaria) que já tenha experiência com aluguel para recém-chegados."
         }
       },
       "service": {
@@ -1466,6 +1498,11 @@
           "title": "Wo suche ich eine Mietwohnung?",
           "short": "Die wichtigsten Seiten sind MercadoLibre, Gallito und InfoCasas, dazu Agenturen (inmobiliarias) und russischsprachige Chats.",
           "body": "Mietanzeigen findet man auf MercadoLibre, Gallito und InfoCasas; viele Objekte laufen über Agenturen (inmobiliarias), die eine Gebühr nehmen, aber bei Vertrag und Garantie helfen. Ein Teil des Angebots, besonders möbliert und für Neuankömmlinge, taucht in russischsprachigen Chats und Gruppen auf. Vergleiche den Preis mit gastos comunes und barrio; besichtige persönlich oder per Video und sei vorsichtig mit Vorauszahlungen an Fremde."
+        },
+        "pt": {
+          "title": "Onde procurar imóveis para alugar?",
+          "short": "Os principais sites são MercadoLibre, Gallito e InfoCasas, além de imobiliárias (inmobiliarias) e grupos de chat em russo.",
+          "body": "Os anúncios de aluguel são vistos no MercadoLibre, no Gallito e no InfoCasas; muitas ofertas passam por imobiliárias (inmobiliarias), que cobram comissão, mas ajudam com o contrato e a garantia. Parte das moradias, especialmente mobiliadas e voltadas a recém-chegados, aparece em grupos e chats em russo. É útil comparar o preço junto com os gastos comunes e o bairro; o ideal é ver o apartamento pessoalmente ou por vídeo, tomando cuidado com pagamentos antecipados para desconhecidos."
         }
       },
       "service": {
@@ -1503,6 +1540,11 @@
           "title": "Wie kaufe ich eine Immobilie und warum brauche ich einen escribano?",
           "short": "Ein escribano (Notar) muss den Kauf abwickeln: Er prüft den Titel und erstellt die escritura; selbst ein nichtansässiger Ausländer darf kaufen.",
           "body": "Der Immobilienkauf läuft über einen escribano — einen Notar, der den Eigentumstitel, die Schulden- und Lastenfreiheit prüft und die escritura (den Kaufvertrag) erstellt und einträgt. Ein Ausländer darf, auch ohne Aufenthalt, in Uruguay Immobilien kaufen. Üblich ist eine Anzahlung (seña/boleto de reserva) und danach der Abschluss. Plane Zusatzkosten ein: Honorar des escribano, Steuern und Gebühren. Den escribano wählt in der Regel der Käufer."
+        },
+        "pt": {
+          "title": "Como comprar um imóvel e por que é preciso um escribano?",
+          "short": "O negócio é obrigatoriamente conduzido por um escribano (tabelião): ele verifica a regularidade do título e formaliza a escritura; até um estrangeiro não residente pode comprar.",
+          "body": "A compra de um imóvel passa pelo escribano — o tabelião que verifica os direitos sobre o imóvel, a ausência de dívidas e ônus, prepara e registra a escritura (contrato de compra e venda). Um estrangeiro, mesmo sem residência, tem o direito de comprar um imóvel no Uruguai. Normalmente se dá um sinal (seña/boleto de reserva) e depois se fecha o negócio. Preveja despesas adicionais: honorário do escribano, impostos e taxas. Em geral, é o comprador quem escolhe o escribano."
         }
       },
       "service": {
@@ -1539,6 +1581,11 @@
           "title": "Bekommt ein Ausländer oder Ansässiger eine Hypothek?",
           "short": "Hypotheken gibt es (auch über BHU/BROU), doch für Neuankömmlinge sind sie schwer; die meisten kaufen bar.",
           "body": "Hypotheken gibt es in Uruguay — insbesondere über BHU und BROU sowie Privatbanken —, doch die Anforderungen an Einkommen, Bonität und Aufenthaltsdauer sind hoch, sodass Neuankömmlinge sie schwer erhalten. In der Praxis kaufen viele Umziehende bar oder mit aus dem Ausland mitgebrachten Mitteln. Ist eine Hypothek entscheidend, bespreche die Konditionen früh mit Bank und escribano: Zinsen, Kreditwährung und Einkommensnachweise."
+        },
+        "pt": {
+          "title": "Um estrangeiro ou residente pode obter financiamento imobiliário?",
+          "short": "O financiamento existe (inclusive via BHU/BROU), mas é de difícil acesso para quem chegou há pouco tempo; a maioria compra à vista.",
+          "body": "Existe financiamento imobiliário no Uruguai — em particular via BHU e BROU, além de bancos privados —, mas as exigências de renda, histórico de crédito e tempo de residência são rigorosas, o que torna difícil para quem chegou recentemente. Na prática, muitos que se mudam para o país compram o imóvel à vista ou com recursos trazidos do exterior. Se o financiamento for essencial para você, discuta as condições com o banco e o escribano com antecedência: taxas, moeda do empréstimo e exigências de comprovação de renda."
         }
       },
       "service": {
@@ -1575,6 +1622,11 @@
           "title": "Welche Kosten und Steuern fallen beim Immobilienkauf an?",
           "short": "Zum Preis kommen Honorar des escribano, Übertragungssteuer (ITP), Eintragung und Maklerprovision — ein spürbarer Aufschlag.",
           "body": "Über den Kaufpreis hinaus entstehen: Honorar des escribano, die Übertragungssteuer (ITP, von beiden Seiten gezahlt), Eintragungs- und Prüfkosten sowie eine Maklerprovision, wenn der Kauf über eine inmobiliaria läuft. Eigentümer zahlen danach eine jährliche Grundsteuer (Contribución Inmobiliaria) und kommunale Abgaben. Die genauen Prozentsätze hängen vom Preis ab und werden vom escribano berechnet — verlange vor dem Abschluss eine Aufstellung aller Kosten."
+        },
+        "pt": {
+          "title": "Quais são as despesas e impostos na compra de um imóvel?",
+          "short": "Além do preço, preveja o honorário do escribano, o imposto de transferência (ITP), o registro e a comissão da imobiliária — juntos, um acréscimo considerável.",
+          "body": "Além do preço do imóvel, a compra gera: o honorário do escribano, o imposto sobre a transferência do imóvel (ITP, pago por ambas as partes), custos de registro e verificação, e a comissão da imobiliária, se o negócio passar por uma inmobiliaria. Os proprietários pagam um imposto anual sobre o imóvel (Contribución Inmobiliaria) e taxas municipais. Os percentuais exatos dependem do valor e são calculados pelo escribano — peça um orçamento de todas as despesas antes de fechar o negócio."
         }
       },
       "service": {
@@ -2140,6 +2192,11 @@
           "title": "Welches Viertel ist am besten und welche sind sicher?",
           "short": "In Montevideo sind die Küstenviertel Pocitos, Punta Carretas und Carrasco beliebt und relativ sicher; es hängt von Budget und Lebensstil ab.",
           "body": "Neuankömmlinge lassen sich meist in Montevideos Küstenvierteln nieder: Pocitos (Leben an der Rambla, Infrastruktur), Punta Carretas (zentral, sicher, teuer), Carrasco (ruhig, grün, gehoben, weit vom Zentrum), während Cordón/Centro günstiger sind, sich aber je nach Tageszeit unterschiedlich sicher anfühlen. Außerhalb der Hauptstadt wählt man Punta del Este, Maldonado, Atlántida, Colonia und Piriápolis. Wäge Nähe zu Arbeit/Schule, Budget und Atmosphäre ab; ausführliche Karten je barrio gibt es im Bereich Stadtviertel & Wohnen."
+        },
+        "pt": {
+          "title": "Em qual bairro é melhor morar e quais são seguros?",
+          "short": "Em Montevidéu, os bairros litorâneos são populares e relativamente seguros: Pocitos, Punta Carretas, Carrasco; a escolha depende do orçamento e do estilo de vida.",
+          "body": "Na maioria das vezes, os recém-chegados se estabelecem nos bairros litorâneos de Montevidéu: Pocitos (vida junto à rambla, boa infraestrutura), Punta Carretas (central, seguro, caro), Carrasco (tranquilo, verde, premium, longe do centro); Cordón/Centro também são mais baratos, mas a sensação de segurança varia conforme o horário do dia. Além da capital, também se escolhe Punta del Este, Maldonado, Atlántida, Colonia, Piriápolis. Considere a proximidade do trabalho/escola, o orçamento e o clima do lugar; há cartões detalhados de bairros na seção sobre bairros e moradia."
         }
       },
       "service": {
@@ -2174,6 +2231,11 @@
           "title": "Wo lassen sich Russischsprachige nieder?",
           "short": "Die meisten Russischsprachigen sind in Montevideos Küstenvierteln und im Raum Punta del Este / Maldonado.",
           "body": "Spürbare russischsprachige Gemeinschaften gibt es in Montevideo (die Küstenviertel Pocitos, Punta Carretas, Carrasco und Umgebung) und im Ferienraum Punta del Este / Maldonado. Das sind keine Enklaven — die Verteilung ist gestreut, aber dort findet man am leichtesten Bekannte, russischsprachige Fachleute und gegenseitige Hilfe. Kontakte und aktuelle Adressen (Ärzte, Schulen, Dienste) findet man gut in russischsprachigen Chats. Wähle das konkrete barrio dennoch nach Budget und Lebensstil, nicht nur nach der Diaspora."
+        },
+        "pt": {
+          "title": "Onde a comunidade de língua russa se estabelece?",
+          "short": "A maior parte da comunidade de língua russa está nos bairros litorâneos de Montevidéu e na região de Punta del Este/Maldonado.",
+          "body": "Há comunidades de língua russa visíveis em Montevidéu (nos bairros litorâneos Pocitos, Punta Carretas, Carrasco e vizinhos) e na região balneária de Punta del Este/Maldonado. Não são enclaves — a distribuição é dispersa, mas é justamente ali que fica mais fácil encontrar conhecidos, profissionais que falam russo e ajuda mútua. Contatos e endereços atualizados (médicos, escolas, serviços) são mais fáceis de encontrar em grupos e chats em russo. Ainda assim, vale escolher o bairro específico de acordo com seu orçamento e estilo de vida, não só pela presença da diáspora."
         }
       },
       "service": {
@@ -2208,6 +2270,11 @@
           "title": "Welche Stadt soll ich zum Leben wählen?",
           "short": "Montevideo bietet die meiste Infrastruktur und Jobs; Punta del Este ist ein saisonaler Ferienort; kleinere Städte sind günstiger und ruhiger.",
           "body": "Montevideo eignet sich für alle, die Jobs, Schulen, Gesundheitsversorgung und urbanes Umfeld brauchen — hier lebt der Großteil des Landes. Punta del Este und Maldonado bieten Klima und Meer, doch Punta ist sehr saisonal und teuer; Maldonado ist ganzjähriger und günstiger. Kleinere Städte und die Küste (Atlántida, La Paloma, Colonia, Piriápolis) bieten Ruhe und niedrige Preise auf Kosten von weniger Diensten und Jobs. Die Wahl hängt von den Prioritäten ab: Karriere und Service gegen Ruhe und Budget."
+        },
+        "pt": {
+          "title": "Qual cidade escolher para morar?",
+          "short": "Montevidéu — o máximo de infraestrutura e trabalho; Punta del Este — balneário e sazonalidade; cidades menores, mais baratas e tranquilas.",
+          "body": "Montevidéu é indicada para quem precisa de trabalho, escolas, saúde e vida urbana — é onde vive a maior parte do país. Punta del Este e Maldonado são boas pelo clima e pelo mar, mas Punta é muito sazonal e cara; Maldonado é mais estável o ano todo e mais barata. Cidades menores e o litoral (Atlántida, La Paloma, Colonia, Piriápolis) oferecem tranquilidade e preços baixos, ao custo de menos opções de serviços e trabalho. A escolha depende das prioridades: carreira e serviços versus tranquilidade e orçamento."
         }
       },
       "service": {

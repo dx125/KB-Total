@@ -3,6 +3,48 @@
 Newest first. Each entry: what changed, why, and the raw dataset version it was authored
 against. See `README.md` for the reproducibility model.
 
+## 2026-07-27 — Add Portuguese (pt-BR) as a 5th locale
+
+Added Brazilian Portuguese support end-to-end and translated the rent/purchase/locations content
+family plus its FAQ, authored directly from the RU source (the editorial source of truth):
+
+- **Pipeline plumbing**: `pt` added to `OVERRIDE_LOCALES` (`apply-overrides.mjs`) and the `LOCALES`
+  arrays of `apply-new-cards.mjs` / `apply-faq.mjs` / `apply-questions.mjs` — each loop already treated
+  locales as independently optional, so this alone let them pick up `text.pt`/`locales.pt`. In
+  `deploy.mjs`, the raw-vendor-file-loading `LOCALES` array (`ru`/`en`/`es`/`de` — the vendor has no
+  `locale_pt.json` and never will) stays separate from a new `ALL_LOCALES` used only for building
+  translation rows; the per-row loops now skip emitting a `pt` row when a card/subtopic/keyword has no
+  `pt` translation, avoiding ~300+ dead all-null rows for out-of-scope content.
+- **DB migration** `0010_add_pt_locale.sql`: `kb_effective_locale` and `kb_regconfig` now accept/map
+  `pt` (→ Postgres's built-in `portuguese` FTS config), and `profiles.default_locale`'s CHECK
+  constraint now allows `pt`. Applied via `node scripts/migrate.mjs`.
+- **Content translated into pt** (106 cards + 11 answer-cards' question phrasings + 3 FAQ topic
+  blurbs):
+  - `topic.real_estate_rent` — 21 vendor cards, via new `pt` blocks in `card-overrides.json` (20
+    existing override entries + 1 brand-new entry for `ref_garantii_provaidery_alternativy`, which had
+    no prior override).
+  - `topic.real_estate_purchase` — 18 vendor cards, same mechanism (16 existing + 2 new entries).
+  - `topic.locations_neighborhoods_living` vendor cards (12) — `pt` added to their existing overrides.
+  - The 44 editorial district/city cards under `locations_neighborhoods_living` — `text.pt` authored
+    directly in `new-cards.json` (includes the San Rafael + Aidy Grill cards enriched yesterday).
+  - FAQ: `topic.faq_rent` (5 questions) + `topic.faq_realestate_buy` (3) + `topic.faq_locations` (3) —
+    `text.pt` on the 11 answer-cards and the 3 topics in `faq.json`, plus `locales.pt` phrasings for
+    the matching 11 questions in `questions.json` (each phrasing = the translated question title).
+- **Edge Function** `supabase/functions/kb/index.ts`'s `SUPPORTED_LOCALES` updated in code to include
+  `pt`, but **not yet redeployed** — the Supabase CLI in this environment isn't linked to this
+  project, so `?locale=pt` still resolves to `en` at the API layer until someone runs
+  `supabase functions deploy kb` (or pastes the file into the Dashboard editor).
+- **Web app** `web/src/i18n.ts`: `pt` added to `SUPPORTED_LOCALES`/`LOCALE_LABELS`, a full
+  Brazilian-Portuguese UI-chrome dictionary authored and registered.
+- Everything outside this scope (other topics, keyword synonyms, glossary/entity/resource names, the
+  other 16 FAQ topics) has no `pt` row and gracefully falls back to `en` — every RPC already does
+  `coalesce(<locale-row>, <en-row>)`, so this degrades safely rather than erroring.
+- Verified `--dry-run` after each batch (translation count climbed 4620→4729 in exactly the expected
+  increments per batch); deployed as **v7.9** (card count unchanged, 414); confirmed live: sample cards
+  from all 5 content families return correct pt text, `search_cards(locale='pt')` ranks Portuguese
+  results correctly (confirming the `kb_regconfig` FTS config), 3 FAQ topics + 11 question phrasings
+  present.
+
 ## 2026-07-26 — Enrich San Rafael + Aidy Grill with web-corroborated infrastructure/safety
 
 Followed up on the two thinnest-signal cards from the batch below. Dug beyond the chat into public

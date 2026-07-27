@@ -1581,6 +1581,11 @@
       "title": "Tipps zur Wahl eines Stadtviertels",
       "short": "Die Wahl von Stadt und Viertel beeinflusst Miete, Verkehr, Schule, Sicherheit, Feuchtigkeit, Lärm und den Alltag stärker, als Anzeigen vermuten lassen.",
       "body": "• Die ersten Wochen wohnt man besser vorübergehend und schaut sich die Viertel vor Ort an.\n• Prüfe das Gebiet morgens, abends, am Wochenende und bei Regen: der Eindruck ändert sich.\n• Wenn du Kinder hast, beginne mit der Schule/dem Kindergarten, nicht mit der Wohnung: die tägliche Logistik ist wichtiger als die Aussicht.\n• Hast du kein Auto, prüfe Busse, Taxis, die Entfernung zu Geschäften, die mutualista und öffentliche Dienste.\n• Wähle Wohnraum nicht allein nach dem Strand: Feuchtigkeit, Wind und Saisonabhängigkeit können erheblich sein.\n• Kläre in Urlaubsgebieten, was im Winter funktioniert und was nur im Sommer.\n• Prüfe für Remote-Arbeit gesondert das Internet, den Lärm und ob Platz für einen Arbeitsplatz ist."
+    },
+    "pt": {
+      "title": "Dicas para escolher um bairro",
+      "short": "A escolha da cidade e do bairro influencia o aluguel, o transporte, a escola, a segurança, a umidade, o ruído e o dia a dia muito mais do que parece nos anúncios.",
+      "body": "• Nas primeiras semanas, é melhor morar de forma temporária e conhecer os bairros no local.\n• Verifique o bairro de manhã, à noite, no fim de semana e na chuva: a impressão muda.\n• Se tiver filhos, comece pela escola/creche, não pelo apartamento: a logística do dia a dia pesa mais que a vista da janela.\n• Se não tiver carro, verifique ônibus, táxi, distância até mercados, mutualista e serviços públicos.\n• Não escolha a moradia só pela praia: umidade, vento e sazonalidade podem ser bem relevantes.\n• Em cidades turísticas, confirme o que funciona no inverno e o que é só de verão.\n• Para trabalho remoto, verifique à parte a internet, o ruído e se há espaço para um home office."
     }
   },
   "card.locations_neighborhoods_living.advice.kak_vybirat_rayon_dlya_zhizni": {
@@ -1599,6 +1604,11 @@
       "title": "Wie man ein Viertel zum Leben wählt",
       "short": "Wie man ein Viertel zum Leben wählt.",
       "body": "Wie man ein Viertel zum Leben wählt\n\nEin Viertel wählt man nicht nach einer schönen Wohnung, sondern nach dem täglichen Weg. Prüfe den Weg zur Arbeit/Schule, Geschäfte, Apotheken, Verkehr, Parken, Sicherheit am Abend, Lärm, Feuchtigkeit und Internetqualität.\n\nPraktische Schritte:\n• laufe es morgens, abends und an einem Wochenende ab;\n• sieh dir das Gebiet bei Regen und nach Sonnenuntergang an;\n• prüfe, wie man ohne Auto vorankommt;\n• vergleiche gastos comunes, Versorgungskosten und den Zustand der Gebäude;\n• wenn du Kinder hast — schau zuerst auf die Schule/den Kindergarten und den Weg dorthin;\n• wohne vor dem Kauf zur Miete im Gebiet.\n\nMontevideo, Punta, die Küste und das Landesinnere sind verschiedene Lebensszenarien, nicht nur verschiedene Punkte auf der Karte."
+    },
+    "pt": {
+      "title": "Como escolher um bairro para morar",
+      "short": "Como escolher um bairro para morar",
+      "body": "Como escolher um bairro para morar\n\nO bairro não se escolhe por um único apartamento bonito, mas pelo trajeto do dia a dia. Verifique o caminho até o trabalho/escola, mercados, farmácias, transporte, vaga de garagem, segurança à noite, ruído, umidade e a qualidade da internet.\n\nPassos práticos:\n• caminhe pela manhã, à noite e num fim de semana;\n• veja o bairro na chuva e depois do pôr do sol;\n• verifique como se locomover sem carro;\n• compare gastos comunes, contas e o estado dos prédios/casas;\n• se tiver filhos, veja primeiro a escola/creche e o trajeto até lá;\n• antes de comprar, more no bairro alugando um tempo.\n\nMontevidéu, Punta, a costa e o interior são cenários de vida diferentes, não apenas pontos diferentes no mapa."
     }
   },
   "card.locations_neighborhoods_living.checklist.checklist": {
@@ -1617,6 +1627,11 @@
       "title": "Checkliste zur Prüfung des Viertels",
       "short": "Die Wahl von Stadt und Viertel beeinflusst Miete, Verkehr, Schule, Sicherheit, Feuchtigkeit, Lärm und den Alltag stärker, als Anzeigen vermuten lassen.",
       "body": "Notiere vor der Wahl:\n□ den Weg zur Schule/Arbeit/zum Arzt an einem gewöhnlichen Tag;\n□ Geschäfte, Apotheken, Geldautomaten, Haltestellen;\n□ Lärm von Straßen, Bars, Baustellen und Nachbargebäuden;\n□ Sicherheit am Abend und Straßenbeleuchtung;\n□ Parken und die Ausfahrt aus dem Viertel;\n□ Feuchtigkeit, Wind, Nähe zum Meer und Sonne in der Wohnung;\n□ die Verfügbarkeit von Internet der nötigen Qualität;\n□ die Saisonabhängigkeit von Preisen und Infrastruktur;\n□ Transportkosten, wenn das Gebiet günstiger, aber weiter weg ist;\n□ wie sich das Gebiet nach einer Woche anfühlt, nicht am ersten Tag.\n\nPrüfe zusätzlich, wie sich das Gebiet nach Sonnenuntergang und bei schlechtem Wetter anfühlt. Wenn du ohne Auto leben willst, gehe die üblichen Wege zu Fuß: Geschäft, Apotheke, Haltestelle, Schule, Arzt. Für einen Kauf oder eine lange Miete ist es nützlich, mit Nachbarn/dem Concierge über Lärm, undichte Stellen, Sicherheit und den Betrieb des Gebäudes zu sprechen."
+    },
+    "pt": {
+      "title": "Checklist de verificação do bairro",
+      "short": "A escolha da cidade e do bairro influencia o aluguel, o transporte, a escola, a segurança, a umidade, o ruído e o dia a dia muito mais do que parece nos anúncios.",
+      "body": "Antes de escolher, verifique:\n□ o trajeto até a escola/trabalho/médico num dia comum;\n□ mercados, farmácias, caixas eletrônicos, pontos de ônibus;\n□ ruído de ruas, bares, obras e prédios vizinhos;\n□ segurança à noite e iluminação das ruas;\n□ vaga de garagem e saída do bairro;\n□ umidade, vento, proximidade do mar e sol no apartamento;\n□ se há internet com a qualidade necessária;\n□ sazonalidade dos preços e da infraestrutura;\n□ custo de transporte, se o bairro for mais barato mas mais distante;\n□ como o bairro parece depois de uma semana, não no primeiro dia.\n\nVerifique também como o bairro fica depois do pôr do sol e em dias de mau tempo. Se pretende viver sem carro, percorra a pé os trajetos comuns: mercado, farmácia, ponto de ônibus, escola, médico. Para compra ou aluguel de longo prazo, vale a pena conversar com vizinhos/porteiro sobre ruído, vazamentos, segurança e o funcionamento do prédio."
     }
   },
   "card.locations_neighborhoods_living.community_experience.chto_lyudi_chasche_vsego_obsuzhdayut_pro_goroda_i_rayony": {
@@ -1635,6 +1650,11 @@
       "title": "Praktische Erfahrung und Meinungen — Städte, Viertel und die Wahl des Wohnorts",
       "short": "Praktische Erfahrung und Meinungen — Städte und Viertel.",
       "body": "Praktische Erfahrung und Meinungen — Städte und Viertel\n\nAm häufigsten vergleichen Menschen nicht die \"beste Stadt\", sondern einen persönlichen Kompromiss: Infrastruktur gegen Ruhe, Meer gegen Verkehr, Zentrum gegen Raum, Preis gegen Feuchtigkeit und Kosten.\n\nWiederkehrende Schlussfolgerungen:\n• Montevideo ist bequemer für Banken, Ärzte, Schulen und administrative Aufgaben, aber das Viertel entscheidet vieles.\n• Punta und Maldonado sind gut für das Meer und einen ruhigen Rhythmus, aber die Saisonabhängigkeit beeinflusst Preise, Verkehr und die Verfügbarkeit von Diensten.\n• Die Küste und Ciudad de la Costa werden oft wegen der Häuser und der Luft gewählt, aber ohne Auto kann es schwieriger sein.\n• Ein günstiges Gebiet kann wegen Verkehr, Sicherheit oder schlechter Wohnungen teuer werden.\n\nDer beste Test ist, vorübergehend zu wohnen und den echten Alltag zu vergleichen, nicht den Eindruck einer Besichtigung."
+    },
+    "pt": {
+      "title": "Experiência prática e opiniões — Cidades, bairros e a escolha de onde morar",
+      "short": "Experiência prática e opiniões — cidades e bairros",
+      "body": "Experiência prática e opiniões — cidades e bairros\n\nNa maioria das vezes, as pessoas não comparam \"a melhor cidade\", e sim um compromisso pessoal: infraestrutura contra tranquilidade, mar contra transporte, centro contra espaço, preço contra umidade e despesas.\n\nConclusões que se repetem:\n• Montevidéu é mais prático para bancos, médicos, escolas e trâmites administrativos, mas o bairro faz muita diferença.\n• Punta e Maldonado são ótimos para o mar e um ritmo tranquilo, mas a sazonalidade afeta preços, trânsito e a disponibilidade de serviços.\n• A costa e Ciudad de la Costa costumam ser escolhidas por causa das casas e do ar livre, mas sem carro pode ser mais difícil.\n• Um bairro barato pode acabar saindo caro por causa do transporte, da segurança ou de um imóvel ruim.\n\nO melhor teste é morar ali temporariamente e comparar o dia a dia real, não a impressão de uma visita."
     }
   },
   "card.locations_neighborhoods_living.community_experience.community_experience": {
@@ -1653,6 +1673,11 @@
       "title": "Praktische Erfahrung bei der Wahl eines Ortes",
       "short": "Die Wahl von Stadt und Viertel beeinflusst Miete, Verkehr, Schule, Sicherheit, Feuchtigkeit, Lärm und den Alltag stärker, als Anzeigen vermuten lassen.",
       "body": "Eine häufige Erfahrung: Menschen kommen mit der Idee, \"am Meer zu leben\", und ändern dann nach einigen Monaten die Prioritäten. Manchen ist die Schule und ein Arzt in der Nähe wichtiger, manchen Ruhe, manchen das Zu-Fuß-Gehen-Können, manchen Parkplatz und ein Haus. Uruguay ist ruhig, aber der Alltag hängt stark vom konkreten Häuserblock ab.\n\nMontevideo ist bequem wegen der Dienste, Schulen und Medizin, aber teurer und lauter. Die Küste gibt Luft und Raum, kann aber ein Auto erfordern. Punta del Este ist in der Saison angenehm und kann zu anderen Zeiten leer/teuer sein. Städte im Landesinneren sind günstiger, aber die Auswahl an Diensten und russischsprachigem Umfeld ist kleiner.\n\nDie beständigste Schlussfolgerung: erst das Viertel testen, dann einen langen Vertrag unterschreiben oder kaufen."
+    },
+    "pt": {
+      "title": "Experiência prática na escolha do lugar",
+      "short": "A escolha da cidade e do bairro influencia o aluguel, o transporte, a escola, a segurança, a umidade, o ruído e o dia a dia muito mais do que parece nos anúncios.",
+      "body": "Uma experiência comum: as pessoas chegam com a ideia de \"morar perto do oceano\" e depois de alguns meses mudam as prioridades. Para uns, importa mais escola e médico por perto; para outros, o silêncio; para outros, poder ir a pé; para outros, vaga de garagem e uma casa. O Uruguai é tranquilo, mas o dia a dia depende muito do bairro específico.\n\nMontevidéu é prático em serviços, escolas e saúde, mas é mais caro e mais barulhento. A costa oferece ar livre e espaço, mas pode exigir carro. Punta del Este é agradável na temporada e pode ficar vazia/cara em outros períodos. As cidades do interior são mais baratas, mas há menos opções de serviços e de comunidade de língua russa.\n\nA conclusão mais consistente: teste o bairro primeiro, depois assine um contrato longo ou compre."
     }
   },
   "card.locations_neighborhoods_living.overview.overview": {
@@ -1671,6 +1696,11 @@
       "title": "Städte und Stadtviertel: wie man wählt, wo man lebt",
       "short": "Die Wahl von Stadt und Viertel beeinflusst Miete, Verkehr, Schule, Sicherheit, Feuchtigkeit, Lärm und den Alltag stärker, als Anzeigen vermuten lassen.",
       "body": "Die Wahl des Ortes in Uruguay ist nicht nur \"Montevideo oder Punta\". Selbst innerhalb einer Stadt unterscheiden sich die Viertel stark in Verkehr, Lärm, Feuchtigkeit, Sicherheit, Schulen, Geschäften, Stränden, Parken und Saisonabhängigkeit. Daher ist der beste Rat, nicht zu kaufen oder einen langen Vertrag zu unterschreiben, bevor man dort gewohnt oder zumindest das Viertel zu verschiedenen Tageszeiten abgelaufen ist.\n\nIn Montevideo vergleicht man oft Pocitos, Punta Carretas, Parque Rodó, Cordón, Centro/Ciudad Vieja, Malvín, Carrasco und die Küstenzonen. An der Küste und in Punta zählt die Saisonabhängigkeit: im Winter und Sommer kann sich die Stadt wie zwei verschiedene Orte anfühlen. Ciudad de la Costa und Atlántida bieten ein anderes Gleichgewicht von Preis, Raum und Verkehr.\n\nSchau nicht nur auf die Schönheit eines Viertels: prüfe die Wege zur Schule/Arbeit, die Verfügbarkeit von Supermärkten und Ärzten, das Internet, die Feuchtigkeit der Wohnung, den Straßenlärm, die Sicherheit am Abend und wie sich das Gebiet in der Saison verändert."
+    },
+    "pt": {
+      "title": "Cidades e bairros: como escolher onde morar",
+      "short": "A escolha da cidade e do bairro influencia o aluguel, o transporte, a escola, a segurança, a umidade, o ruído e o dia a dia muito mais do que parece nos anúncios.",
+      "body": "A escolha de onde morar no Uruguai não é só \"Montevidéu ou Punta\". Mesmo dentro de uma mesma cidade, os bairros variam muito em transporte, ruído, umidade, segurança, escolas, mercados, praias, vagas de garagem e sazonalidade. Por isso, o melhor conselho é não comprar nem assinar um contrato longo antes de morar ali ou pelo menos caminhar pelo bairro em horários diferentes do dia.\n\nEm Montevidéu, costuma-se comparar Pocitos, Punta Carretas, Parque Rodó, Cordón, Centro/Ciudad Vieja, Malvín, Carrasco e as zonas litorâneas. Na costa e em Punta, a sazonalidade importa muito: no inverno e no verão a cidade pode parecer dois lugares completamente diferentes. Ciudad de la Costa e Atlántida oferecem outro equilíbrio de preço, espaço e transporte.\n\nNão olhe só a beleza do bairro: verifique os trajetos até a escola/trabalho, a proximidade de supermercados e médicos, a internet, a umidade do imóvel, o ruído das ruas, a segurança à noite e como o bairro muda na temporada."
     }
   },
   "card.locations_neighborhoods_living.reference.ref_bezopasnost_i_infrastruktura": {
@@ -1689,6 +1719,11 @@
       "title": "Sicherheit und Infrastruktur: was man wissen muss",
       "short": "Sicherheit und Infrastruktur: was man wissen muss.",
       "body": "Sicherheit und Infrastruktur: was man wissen muss\n\nSicherheit und Infrastruktur prüft man nicht anhand der Gesamtbewertung einer Stadt, sondern anhand des konkreten Häuserblocks und Wegs. Ein Geschäft in der Nähe ersetzt keinen guten Heimweg am Abend.\n\nWann es wichtig ist: Miete, Kauf, die Wahl einer Schule und der Alltag ohne Auto.\n\nWas zu prüfen ist: Beleuchtung, Lärm, den Personenstrom, Verkehr, Parken, die nächsten Apotheken/Geschäfte/Kliniken."
+    },
+    "pt": {
+      "title": "Segurança e infraestrutura: o que é importante saber",
+      "short": "Segurança e infraestrutura: o que é importante saber",
+      "body": "Segurança e infraestrutura: o que é importante saber\n\nSegurança e infraestrutura não se avaliam pelo ranking geral da cidade, mas pelo bairro e trajeto específicos. Ter um mercado por perto não substitui um bom caminho à noite.\n\nQuando isso importa: aluguel, compra, escolha de escola e o dia a dia sem carro.\n\nO que verificar: iluminação, ruído, fluxo de pessoas, transporte, vaga de garagem, farmácias/mercados/clínicas mais próximas."
     }
   },
   "card.locations_neighborhoods_living.reference.ref_montevideo": {
@@ -1707,6 +1742,11 @@
       "title": "Montevideo: was man wissen muss",
       "short": "Montevideo: was man wissen muss.",
       "body": "Montevideo: was man wissen muss\n\nMontevideo ist bequem wegen Infrastruktur, Banken, Ärzten und Schulen, unterscheidet sich aber stark je nach Viertel. Wichtig sind Sicherheit, Verkehr, Lärm, die Nähe zur Rambla und der Zustand des Gebäudes.\n\nWann es wichtig ist: wenn du städtische Dienste, Schulen, Büros, Medizin und öffentlichen Verkehr brauchst.\n\nWas zu prüfen ist: das konkrete Viertel, den Weg, das Parken, die gastos, die Feuchtigkeit und die Abendatmosphäre."
+    },
+    "pt": {
+      "title": "Montevidéu: o que é importante saber",
+      "short": "Montevidéu: o que é importante saber",
+      "body": "Montevidéu: o que é importante saber\n\nMontevidéu é prático em infraestrutura, bancos, médicos e escolas, mas varia bastante entre os bairros. Importam a segurança, o transporte, o ruído, a proximidade da Rambla e o estado do prédio.\n\nQuando isso importa: se você precisa de serviços urbanos, escolas, escritórios, saúde e transporte público.\n\nO que verificar: o bairro específico, o trajeto, a vaga de garagem, os gastos, a umidade e o clima à noite."
     }
   },
   "card.locations_neighborhoods_living.reference.ref_punta_del_este": {
@@ -1725,6 +1765,11 @@
       "title": "Punta del Este: was man wissen muss",
       "short": "Punta del Este: was man wissen muss.",
       "body": "Punta del Este: was man wissen muss\n\nPunta del Este und Maldonado hängen von der Saison ab: im Sommer teurer und lebhafter, im Winter ruhiger, aber ein Teil der Dienste funktioniert anders.\n\nWann es wichtig ist: eine Sommer-/Wintermiete, der Kauf von Urlaubsimmobilien, Remote-Arbeit am Meer.\n\nWas zu prüfen ist: den Jahresvertrag, die Saisonpreise, Heizung/Feuchtigkeit, Verkehr und Infrastruktur außerhalb der Saison."
+    },
+    "pt": {
+      "title": "Punta del Este: o que é importante saber",
+      "short": "Punta del Este: o que é importante saber",
+      "body": "Punta del Este: o que é importante saber\n\nPunta del Este e Maldonado dependem da temporada: no verão ficam mais caras e agitadas, no inverno mais tranquilas, mas parte dos serviços funciona de forma diferente.\n\nQuando isso importa: aluguel de verão/inverno, compra de imóvel de veraneio, trabalho remoto perto do mar.\n\nO que verificar: contrato anual, preços sazonais, aquecimento/umidade, transporte e infraestrutura fora de temporada."
     }
   },
   "card.locations_neighborhoods_living.reference.ref_syudad_de_la_kosta": {
@@ -1743,6 +1788,11 @@
       "title": "Ciudad de la Costa: was man wissen muss",
       "short": "Ciudad de la Costa: was man wissen muss.",
       "body": "Ciudad de la Costa: was man wissen muss\n\nCiudad de la Costa und die Küste zwischen Stadt und Meer werden oft wegen der Häuser, des Raums und eines ruhigeren Rhythmus gewählt, aber ohne Auto kann es unbequem sein.\n\nWann es wichtig ist: Familien, Häuser mit Grundstück, Leben am Wasser, der Umzug aus Montevideo.\n\nWas zu prüfen ist: Verkehr, Schulen, Internet, Sicherheit, Feuchtigkeit und die Verfügbarkeit von Diensten im Winter."
+    },
+    "pt": {
+      "title": "Ciudad de la Costa: o que é importante saber",
+      "short": "Ciudad de la Costa: o que é importante saber",
+      "body": "Ciudad de la Costa: o que é importante saber\n\nCiudad de la Costa e a faixa litorânea entre a cidade e o mar costumam ser escolhidas por causa das casas, do espaço e de um ritmo mais tranquilo, mas sem carro pode ser complicado.\n\nQuando isso importa: famílias, casas com quintal, morar perto da água, mudança vindo de Montevidéu.\n\nO que verificar: transporte, escolas, internet, segurança, umidade e a disponibilidade de serviços no inverno."
     }
   },
   "card.locations_neighborhoods_living.reference.ref_vybor_rayona": {
@@ -1761,6 +1811,11 @@
       "title": "Wahl eines Viertels: was man wissen muss",
       "short": "Wahl eines Viertels: was man wissen muss.",
       "body": "Wahl eines Viertels: was man wissen muss\n\nEin Viertel wählt man nach dem täglichen Weg: Arbeit, Schule, Geschäfte, Verkehr, Strand, Parken und Sicherheit am Abend. Eine gute Wohnung an einem unbequemen Ort verliert schnell.\n\nWann es wichtig ist: eine Langzeitmiete, ein Kauf, eine Familie mit Kindern, Remote-Arbeit und kein Auto.\n\nWas zu prüfen ist: das Gebiet morgens/abends, Lärm, Feuchtigkeit, Infrastruktur, Internet und den realen Weg."
+    },
+    "pt": {
+      "title": "Escolha do bairro: o que é importante saber",
+      "short": "Escolha do bairro: o que é importante saber",
+      "body": "Escolha do bairro: o que é importante saber\n\nO bairro deve ser escolhido em função do trajeto diário: trabalho, escola, mercados, transporte, praia, vaga de garagem e segurança à noite. Um bom apartamento num lugar pouco prático perde rápido o encanto.\n\nQuando isso importa: aluguel de longo prazo, compra, família com filhos, trabalho remoto e ausência de carro.\n\nO que verificar: o bairro de manhã/à noite, ruído, umidade, infraestrutura, internet e o trajeto real."
     }
   },
   "card.locations_neighborhoods_living.warning.warning": {
@@ -1779,6 +1834,11 @@
       "title": "Fehler bei der Wahl einer Stadt oder eines Viertels",
       "short": "Die Wahl von Stadt und Viertel beeinflusst Miete, Verkehr, Schule, Sicherheit, Feuchtigkeit, Lärm und den Alltag stärker, als Anzeigen vermuten lassen.",
       "body": "Ein Fehler ist, ein Viertel nach einem Urlaubseindruck zu wählen. Strand, Aussicht und schöne Straßen ersetzen die tägliche Logistik nicht. Ein weiterer Fehler ist, Mietpreise ohne Verkehr, gastos, Schule und Zeit zu vergleichen.\n\nKaufe keine Immobilie direkt nach dem Umzug: Klima, Feuchtigkeit, Gewohnheiten, Wege und soziale Infrastruktur werden erst mit der Zeit klar. Übertrage die Viertelbewertungen anderer nicht, ohne deine Familie, dein Budget und deinen Lebensstil zu berücksichtigen.\n\nWirkt ein Gebiet \"zu günstig\", prüfe den Grund: Verkehr, Sicherheit, alter Wohnbestand, Feuchtigkeit, Lärm, fehlende Dienste oder saisonale Einschränkungen."
+    },
+    "pt": {
+      "title": "Erros comuns ao escolher cidade ou bairro",
+      "short": "A escolha da cidade e do bairro influencia o aluguel, o transporte, a escola, a segurança, a umidade, o ruído e o dia a dia muito mais do que parece nos anúncios.",
+      "body": "Um erro é escolher o bairro pela impressão de férias. Praia, vista e ruas bonitas não substituem a logística do dia a dia. Outro erro é comparar o preço do aluguel sem considerar transporte, gastos, escola e tempo de deslocamento.\n\nNão é recomendável comprar um imóvel logo depois da mudança: clima, umidade, hábitos, trajetos e infraestrutura social só ficam claros com o tempo. Não copie rankings de bairros de outras pessoas sem considerar sua família, seu orçamento e seu estilo de vida.\n\nSe um bairro parecer \"barato demais\", procure o motivo: transporte, segurança, imóveis antigos, umidade, ruído, falta de serviços ou restrições sazonais."
     }
   },
   "card.money_transfers_currency_crypto.advice.advice": {
@@ -2445,6 +2505,11 @@
       "title": "Tipps für den Immobilienkäufer",
       "short": "Ein Immobilienkauf erfordert deinen eigenen escribano, die Prüfung des Objekts, die Herkunft der Mittel, die Berechnung von Steuern/Gebühren und das Verständnis der Risiken von Häusern, Grundstücken, rural und en pozo.",
       "body": "• Beauftrage deinen eigenen escribano, nicht nur den Spezialisten des Verkäufers oder der Agentur.\n• Kläre vor der Reservierung alle Kosten: ITP, escribano, IVA auf Dienstleistungen, Registrierung, Agenturprovision, Bankgebühren, künftige gastos.\n• Prüfe das Objekt in den Registern, Schulden, Hypothek, Belastungen, das Recht des Verkäufers und ob das tatsächliche Objekt mit den Dokumenten übereinstimmt.\n• Für ein Haus/terreno/rural ziehe zusätzliche Prüfungen hinzu: Grenzen, Bauten, BPS, permisos, Wasser, Strom, Zugang.\n• Bereite die Herkunft der Mittel im Voraus vor: Bank und escribano können Dokumente anfordern.\n• Verwende kein Krypto/Bargeld/ein nicht standardmäßiges Schema, ohne die steuerlichen Folgen zu verstehen.\n• Miete erst das Viertel, dann kaufe."
+    },
+    "pt": {
+      "title": "Dicas para quem vai comprar um imóvel",
+      "short": "A compra de um imóvel exige um escribano próprio, vistoria do imóvel, comprovação da origem dos fundos, cálculo de impostos/comissões e entendimento dos riscos de casa, terreno, rural e compra en pozo.",
+      "body": "• Contrate seu próprio escribano, não apenas o profissional do vendedor ou da imobiliária.\n• Antes de reservar, confirme todas as despesas: ITP, escribano, IVA sobre os serviços, registro, comissão da imobiliária, custos bancários, gastos futuros.\n• Verifique o imóvel nos registros: dívidas, hipoteca, ônus, o direito do vendedor de vender e se o imóvel real corresponde aos documentos.\n• Para casa/terreno/rural, peça verificações extras: limites, construções, BPS, permisos, água, eletricidade, acesso.\n• Prepare a comprovação da origem dos fundos com antecedência: o banco e o escribano podem pedir documentos.\n• Não use cripto/dinheiro em espécie/esquemas não convencionais sem entender as consequências tributárias.\n• Primeiro alugue no bairro, depois compre."
     }
   },
   "card.real_estate_purchase.checklist.checklist": {
@@ -2463,6 +2528,11 @@
       "title": "Objektprüf-Checkliste vor dem Kauf",
       "short": "Ein Immobilienkauf erfordert deinen eigenen escribano, die Prüfung des Objekts, die Herkunft der Mittel, die Berechnung von Steuern/Gebühren und das Verständnis der Risiken von Häusern, Grundstücken, rural und en pozo.",
       "body": "Prüfe mit dem escribano:\n□ Eigentum und die Vollmacht des Verkäufers;\n□ Schulden, Hypothek, Pfändungen, Belastungen;\n□ contribución, tributos, gastos comunes;\n□ ob Fläche und Bauten mit den Dokumenten übereinstimmen;\n□ BPS/permisos für Häuser und Bauarbeiten;\n□ den Zustand von Gebäude, Dach, Fassade, Aufzügen, Gemeinschaftskosten;\n□ Feuchtigkeit, Schimmel, Elektrik, Sanitär, Fenster;\n□ Grenzen und Zugang für terreno/rural;\n□ die Herkunft der Mittel des Käufers;\n□ das Gesamtbudget der Transaktion und der künftigen Instandhaltung.\n\nÜberweise keine großen Summen und unterschreibe keine Verpflichtungen, bevor dein escribano die Risiken erklärt hat."
+    },
+    "pt": {
+      "title": "Checklist de verificação do imóvel antes da compra",
+      "short": "A compra de um imóvel exige um escribano próprio, vistoria do imóvel, comprovação da origem dos fundos, cálculo de impostos/comissões e entendimento dos riscos de casa, terreno, rural e compra en pozo.",
+      "body": "Verifique com o escribano:\n□ a propriedade e os poderes do vendedor para vender;\n□ dívidas, hipoteca, penhoras, ônus;\n□ contribución, tributos, gastos comunes;\n□ se a metragem e as construções correspondem aos documentos;\n□ BPS/permisos para casas e obras;\n□ o estado do prédio, telhado, fachada, elevadores, despesas comuns;\n□ umidade, mofo, parte elétrica, hidráulica, janelas;\n□ limites e acesso, no caso de terreno/rural;\n□ a origem dos fundos do comprador;\n□ o orçamento completo do negócio e da manutenção futura.\n\nNão transfira valores altos nem assine nenhum compromisso antes de o seu escribano explicar os riscos."
     }
   },
   "card.real_estate_purchase.checklist.rashody_pri_pokupke_nedvizhimosti": {
@@ -2481,6 +2551,11 @@
       "title": "Kosten beim Immobilienkauf",
       "short": "Kosten beim Immobilienkauf.",
       "body": "Kosten beim Immobilienkauf\n\n☐ der Objektpreis;\n☐ die Agenturprovision und wer sie zahlt;\n☐ der escribano des Käufers;\n☐ ITP und Registrierungskosten;\n☐ Bankgebühren, Scheck/Überweisung, Compliance;\n☐ Dokumente und Bescheinigungen zum Objekt;\n☐ Schulden bei contribución, gastos comunes, Versorgung;\n☐ künftige Reparaturen, Möbel, Geräte, Feuchtigkeit/Dach/Versorgung;\n☐ Unterhaltskosten: contribución, gastos, Sicherheit, Garten, Pool, Versicherung;\n☐ Steuern und Kosten bei einem künftigen Verkauf oder einer Vermietung.\n\nEin Kauf sollte nicht nach dem Anzeigenpreis, sondern nach der vollen Einstiegssumme und den Eigentumskosten berechnet werden."
+    },
+    "pt": {
+      "title": "Despesas na compra de um imóvel",
+      "short": "Despesas na compra de um imóvel",
+      "body": "Despesas na compra de um imóvel\n\n☐ preço do imóvel;\n☐ comissão da imobiliária e quem paga;\n☐ escribano do comprador;\n☐ ITP e custos de registro;\n☐ tarifas bancárias, cheque/transferência, compliance;\n☐ documentos e certidões do imóvel;\n☐ dívidas de contribución, gastos comunes, contas;\n☐ reformas futuras, móveis, equipamentos, umidade/telhado/redes de serviços;\n☐ custos de manutenção: contribución, gastos, segurança, jardim, piscina, seguro;\n☐ impostos e custos numa futura venda ou locação.\n\nA compra deve ser calculada não pelo preço do anúncio, mas pelo valor total de entrada e pelo custo de manter o imóvel."
     }
   },
   "card.real_estate_purchase.community_experience.community_experience": {
@@ -2499,6 +2574,11 @@
       "title": "Praktische Erfahrung der Käufer",
       "short": "Ein Immobilienkauf erfordert deinen eigenen escribano, die Prüfung des Objekts, die Herkunft der Mittel, die Berechnung von Steuern/Gebühren und das Verständnis der Risiken von Häusern, Grundstücken, rural und en pozo.",
       "body": "Menschen merken oft an, dass der Kauf an der Oberfläche einfacher wirkt, als er in den Details wird. Die schmerzhaftesten Geschichten hängen nicht mit der Transaktion selbst zusammen, sondern mit unzureichend geprüften Objekten: nicht registrierte Bauten, rural, BPS, alte Dokumente, Schulden, Feuchtigkeit, Reparaturen und überschätzte Liquidität.\n\nWohnungen in gut dokumentierten Gebäuden sind meist leichter zu prüfen als Häuser und Grundstücke. Aber selbst eine Wohnung braucht Aufmerksamkeit für gastos comunes, den Gebäudezustand, den Reparaturfonds, Aufzüge, undichte Stellen und Regeln. Der Kauf en pozo kann profitabel sein, erfordert aber Vertrauen in den Bauträger und den Vertrag.\n\nDer allgemeine Eindruck: Immobilien in Uruguay kauft man besser langsam, mit Dokumenten und einer zweiten Meinung bei komplexen Objekten."
+    },
+    "pt": {
+      "title": "Experiência prática de quem já comprou",
+      "short": "A compra de um imóvel exige um escribano próprio, vistoria do imóvel, comprovação da origem dos fundos, cálculo de impostos/comissões e entendimento dos riscos de casa, terreno, rural e compra en pozo.",
+      "body": "As pessoas costumam notar que a compra parece mais simples na superfície do que se revela nos detalhes. As histórias mais dolorosas não estão ligadas ao negócio em si, mas a imóveis mal verificados: construções não registradas, rural, BPS, documentos antigos, dívidas, umidade, reformas e uma avaliação de liquidez equivocada.\n\nApartamentos em prédios bem estabelecidos costumam ser mais fáceis de verificar do que casas e terrenos. Mas mesmo um apartamento exige atenção aos gastos comunes, ao estado do prédio, ao fundo de reserva, aos elevadores, a vazamentos e às regras do condomínio. Comprar en pozo pode ser vantajoso, mas exige confiança na construtora e no contrato.\n\nA impressão geral é: no Uruguai, é melhor comprar imóveis com calma, com a documentação em ordem e uma segunda opinião para imóveis mais complexos."
     }
   },
   "card.real_estate_purchase.instruction.kak_podoyti_k_pokupke_nedvizhimosti": {
@@ -2517,6 +2597,11 @@
       "title": "Wie man den Immobilienkauf angeht",
       "short": "Ein Immobilienkauf erfordert deinen eigenen escribano, die Prüfung des Objekts, die Herkunft der Mittel, die Berechnung von Steuern/Gebühren und das Verständnis der Risiken von Häusern, Grundstücken, rural und en pozo.",
       "body": "1. Lebe im Land und im gewählten Viertel, um den Alltag und das Klima zu verstehen.\n2. Lege den Objekttyp fest: Wohnung, Haus, terreno, rural, en pozo — und die Risikoliste dafür.\n3. Finde deinen escribano, bevor du nennenswertes Geld zahlst.\n4. Bereite die Herkunft der Mittel und den Bankweg der Zahlung vor.\n5. Führe die rechtliche Prüfung durch: Titel, Schulden, Belastungen, Steuern, ob das Objekt mit den Dokumenten übereinstimmt.\n6. Führe die technische Prüfung durch: Feuchtigkeit, Dach, Elektrik, Sanitär, Versorgung, das Gebäude.\n7. Berechne die Gesamtkosten der Transaktion und des künftigen Eigentums.\n8. Unterschreibe erst nach einem schriftlichen Verständnis der Risiken, Fristen und Pflichten der Parteien."
+    },
+    "pt": {
+      "title": "Como se aproximar da compra de um imóvel",
+      "short": "A compra de um imóvel exige um escribano próprio, vistoria do imóvel, comprovação da origem dos fundos, cálculo de impostos/comissões e entendimento dos riscos de casa, terreno, rural e compra en pozo.",
+      "body": "1. Viva no país e no bairro escolhido para entender o dia a dia e o clima.\n2. Defina o tipo de imóvel: apartamento, casa, terreno, rural, en pozo — e a lista de riscos de cada um.\n3. Encontre seu próprio escribano antes de entregar qualquer valor significativo.\n4. Prepare a origem dos fundos e o caminho bancário do pagamento.\n5. Faça a verificação jurídica: título, dívidas, ônus, impostos, correspondência entre o imóvel e os documentos.\n6. Faça a verificação técnica: umidade, telhado, elétrica, hidráulica, redes de serviços, o prédio.\n7. Calcule o custo total do negócio e da posse futura.\n8. Só assine depois de entender por escrito os riscos, os prazos e as obrigações de cada parte."
     }
   },
   "card.real_estate_purchase.instruction.kak_prohodit_pokupka_nedvizhimosti_s_escribano": {
@@ -2535,6 +2620,11 @@
       "title": "Wie ein Immobilienkauf mit escribano abläuft",
       "short": "Wie ein Immobilienkauf mit escribano abläuft.",
       "body": "Wie ein Immobilienkauf mit escribano abläuft\n\nDein eigener escribano schützt den Käufer: er prüft die Register, Dokumente, Schulden, das Recht des Verkäufers und die Abwicklung der Transaktion. Der Spezialist des Verkäufers oder der Agentur ersetzt deinen nicht.\n\nWann es wichtig ist: Kauf einer Wohnung, eines Hauses, Grundstücks, en pozo und jede reserva/compromiso.\n\nWas zu prüfen ist: wer den Käufer vertritt, die Kosten der Dienstleistungen, die Liste der Prüfungen und die Bedingungen für den Ausstieg aus der Transaktion."
+    },
+    "pt": {
+      "title": "Como funciona a compra de um imóvel com escribano",
+      "short": "Como funciona a compra de um imóvel com escribano",
+      "body": "Como funciona a compra de um imóvel com escribano\n\nTer seu próprio escribano protege o comprador: ele verifica registros, documentos, dívidas, o direito do vendedor de vender e a formalização do negócio. O profissional do vendedor ou da imobiliária não substitui o seu.\n\nQuando isso importa: compra de apartamento, casa, terreno, en pozo e qualquer reserva/compromisso.\n\nO que verificar: quem representa o comprador, o custo dos serviços, a lista de verificações e as condições para desistir do negócio."
     }
   },
   "card.real_estate_purchase.overview.overview": {
@@ -2553,6 +2643,11 @@
       "title": "Immobilien kaufen: wie man es ohne zusätzliches Risiko angeht",
       "short": "Ein Immobilienkauf erfordert deinen eigenen escribano, die Prüfung des Objekts, die Herkunft der Mittel, die Berechnung von Steuern/Gebühren und das Verständnis der Risiken von Häusern, Grundstücken, rural und en pozo.",
       "body": "Der Kauf einer Immobilie in Uruguay gilt als relativ überschaubar, aber nur, wenn die Transaktion von deinem escribano geführt und das Objekt vor der Unterschrift geprüft wird. Der Käufer muss nicht nur an den Preis denken: Es gibt Schulden, Titel, Belastungen, die Übereinstimmung der Bauten mit den Dokumenten, contribución, gastos, Agenturprovision, ITP, das Honorar des escribano, Bank-Compliance und die Herkunft der Mittel.\n\nEine Wohnung in einem Gebäude, ein Haus, ein terreno, rural und der Kauf en pozo sind unterschiedliche Risikostufen. Ein Haus und Grundstück erfordern tiefere Prüfungen der Bauten, BPS, permisos, Grenzen, mejoras, Versorgung und möglicher Schulden. Ein Neubau erfordert die Prüfung des Bauträgers, der Fristen und des Vertrags.\n\nDer beste Rat ist, nicht direkt nach der Ankunft zu kaufen. Lebe zuerst im Land und im Viertel, verstehe Klima, Feuchtigkeit, Verkehr, Schulen, Sicherheit, den Mietmarkt und die realen Kosten."
+    },
+    "pt": {
+      "title": "Compra de imóveis: como se aproximar sem risco desnecessário",
+      "short": "A compra de um imóvel exige um escribano próprio, vistoria do imóvel, comprovação da origem dos fundos, cálculo de impostos/comissões e entendimento dos riscos de casa, terreno, rural e compra en pozo.",
+      "body": "A compra de imóveis no Uruguai é considerada relativamente transparente, mas só quando o negócio é conduzido pelo seu próprio escribano e o imóvel é vistoriado antes de assinar. O comprador precisa pensar além do preço: existem dívidas, título, ônus, correspondência entre as construções e os documentos, contribución, gastos, comissão da imobiliária, ITP, honorário do escribano, compliance bancário e a origem dos fundos.\n\nApartamento em prédio, casa própria, terreno, rural e compra en pozo são níveis de risco diferentes. Casa e terreno exigem uma verificação mais profunda de construções, BPS, permisos, limites, mejoras, redes de serviços e possíveis dívidas. Um imóvel na planta exige verificar a construtora, os prazos e o contrato.\n\nO melhor conselho é não comprar logo depois de chegar. Primeiro viva no país e no bairro, entenda o clima, a umidade, o transporte, as escolas, a segurança, o mercado de aluguel e os custos reais."
     }
   },
   "card.real_estate_purchase.reference.ref_nalogi_i_komissii": {
@@ -2571,6 +2666,11 @@
       "title": "Steuern und Gebühren: was man wissen muss",
       "short": "Steuern und Gebühren: was man wissen muss.",
       "body": "Steuern und Gebühren: was man wissen muss\n\nDie Kosten der Transaktion umfassen nicht nur den Objektpreis: ITP, escribano, Registrierung, Agentur, Bankgebühren, Bescheinigungen und künftige Steuern/Unterhalt.\n\nWann es wichtig ist: Objekte vergleichen, ein Budget vorbereiten, über eine Agentur kaufen.\n\nWas zu prüfen ist: wer die Provision zahlt, die Höhe des ITP, IVA auf Dienstleistungen, contribución, gastos comunes und Reparaturen."
+    },
+    "pt": {
+      "title": "Impostos e comissões: o que é importante saber",
+      "short": "Impostos e comissões: o que é importante saber",
+      "body": "Impostos e comissões: o que é importante saber\n\nAs despesas do negócio vão além do preço do imóvel: ITP, escribano, registro, imobiliária, tarifas bancárias, certidões e impostos/manutenção futuros.\n\nQuando isso importa: comparar imóveis, montar o orçamento, comprar por meio de uma imobiliária.\n\nO que verificar: quem paga a comissão, o valor do ITP, o IVA sobre os serviços, contribución, gastos comunes e reformas."
     }
   },
   "card.real_estate_purchase.reference.ref_novostroyki_i_en_pozo": {
@@ -2589,6 +2689,11 @@
       "title": "Neubau und en pozo: was man wissen muss",
       "short": "Neubau und en pozo: was man wissen muss.",
       "body": "Neubau und en pozo: was man wissen muss\n\nEn pozo und Neubauten können am Anfang günstiger sein, erfordern aber die Prüfung des Bauträgers, des Vertrags, der Fristen, der Verzugsstrafen und der Qualität.\n\nWann es wichtig ist: Kauf in einem Projekt, eine Investition, das Warten auf die Fertigstellung.\n\nWas zu prüfen ist: den Ruf des Bauträgers, permisos, den Zahlungsplan, die Indexierung, Garantien und die Liquidität."
+    },
+    "pt": {
+      "title": "Lançamentos e compra en pozo: o que é importante saber",
+      "short": "Lançamentos e compra en pozo: o que é importante saber",
+      "body": "Lançamentos e compra en pozo: o que é importante saber\n\nComprar en pozo ou em lançamentos pode sair mais barato no início, mas exige verificar a construtora, o contrato, os prazos, multas por atraso e a qualidade da obra.\n\nQuando isso importa: compra na planta, investimento, espera pela entrega das chaves.\n\nO que verificar: a reputação da construtora, permisos, cronograma de pagamentos, reajuste, garantias e liquidez do imóvel."
     }
   },
   "card.real_estate_purchase.reference.ref_proishozhdenie_sredstv": {
@@ -2607,6 +2712,11 @@
       "title": "Herkunft der Mittel: was man wissen muss",
       "short": "Herkunft der Mittel: was man wissen muss.",
       "body": "Herkunft der Mittel: was man wissen muss\n\nDie Herkunft der Mittel wird vor der Transaktion vorbereitet. Bank und escribano können Dokumente über einen Verkauf von Vermögen, Gehalt, Dividenden, Geschäft oder Ersparnisse anfordern.\n\nWann es wichtig ist: eine große Überweisung, Immobilienkauf, ein Scheck/Bankabwicklung.\n\nWas zu prüfen ist: die Dokumentenkette, Überweisungen, Apostillen, Steuerbescheinigungen und ob die Beträge übereinstimmen."
+    },
+    "pt": {
+      "title": "Origem dos fundos: o que é importante saber",
+      "short": "Origem dos fundos: o que é importante saber",
+      "body": "Origem dos fundos: o que é importante saber\n\nA comprovação da origem dos fundos é preparada antes do negócio. O banco e o escribano podem pedir documentos sobre venda de bens, salário, dividendos, negócio próprio ou poupança.\n\nQuando isso importa: transferência de valor alto, compra de imóvel, pagamento por cheque/transferência bancária.\n\nO que verificar: a sequência de documentos, transferências, apostilas, certidões fiscais e se os valores conferem entre si."
     }
   },
   "card.real_estate_purchase.reference.ref_proverka_obekta": {
@@ -2625,6 +2735,11 @@
       "title": "Objektprüfung: was man wissen muss",
       "short": "Objektprüfung: was man wissen muss.",
       "body": "Objektprüfung: was man wissen muss\n\nDie Objektprüfung ist eine rechtliche und physische Prüfung: Dokumente, Schulden, Zustand, Versorgung, humedad, gastos und ob das tatsächliche Objekt mit den Unterlagen übereinstimmt.\n\nWann es wichtig ist: Kauf einer Wohnung, eines Hauses, alten Bestands, rural und eines Objekts nach Renovierung.\n\nWas zu prüfen ist: Register, contribución, BPS, permisos, Pläne, Dach, Feuchtigkeit, Strom, Wasser und Gemeinschaftskosten."
+    },
+    "pt": {
+      "title": "Verificação do imóvel: o que é importante saber",
+      "short": "Verificação do imóvel: o que é importante saber",
+      "body": "Verificação do imóvel: o que é importante saber\n\nA verificação do imóvel é uma checagem jurídica e física: documentos, dívidas, estado de conservação, redes de serviços, humedad, gastos e a correspondência entre o imóvel real e os documentos.\n\nQuando isso importa: compra de apartamento, casa, imóveis antigos, rural e imóveis reformados.\n\nO que verificar: registros, contribución, BPS, permisos, plantas, telhado, umidade, elétrica, água e despesas comuns."
     }
   },
   "card.real_estate_purchase.reference.ref_rural_i_zemlya": {
@@ -2643,6 +2758,11 @@
       "title": "Rural und Land: was man wissen muss",
       "short": "Rural und Land: was man wissen muss.",
       "body": "Rural und Land: was man wissen muss\n\nRural und Land sind komplexer als eine Wohnung: Grenzen, Widmung, Zugang, Versorgung, nicht registrierte Bauten und BPS können zu einem ernsten Risiko werden.\n\nWann es wichtig ist: ein Haus außerhalb der Stadt, ein Grundstück, eine chacra, alter Bestand.\n\nWas zu prüfen ist: Grenzen, Dienstbarkeiten, permisos, agua/luz, BPS, mejoras, Wege und der tatsächliche Zustand."
+    },
+    "pt": {
+      "title": "Rural e terreno: o que é importante saber",
+      "short": "Rural e terreno: o que é importante saber",
+      "body": "Rural e terreno: o que é importante saber\n\nRural e terreno são mais complexos que um apartamento: limites, destinação, acesso, redes de serviços, construções não registradas e BPS podem se tornar um risco sério.\n\nQuando isso importa: casa fora da cidade, terreno, chacra, imóveis antigos.\n\nO que verificar: limites, servidões, permisos, agua/luz, BPS, mejoras, estradas de acesso e o estado real do imóvel."
     }
   },
   "card.real_estate_purchase.reference.ref_svoy_escribano": {
@@ -2661,6 +2781,11 @@
       "title": "Dein eigener escribano: was man wissen muss",
       "short": "Dein eigener escribano: was man wissen muss.",
       "body": "Dein eigener escribano: was man wissen muss\n\nDein eigener escribano schützt den Käufer: er prüft die Register, Dokumente, Schulden, das Recht des Verkäufers und die Abwicklung der Transaktion. Der Spezialist des Verkäufers oder der Agentur ersetzt deinen nicht.\n\nWann es wichtig ist: Kauf einer Wohnung, eines Hauses, Grundstücks, en pozo und jede reserva/compromiso.\n\nWas zu prüfen ist: wer den Käufer vertritt, die Kosten der Dienstleistungen, die Liste der Prüfungen und die Bedingungen für den Ausstieg aus der Transaktion."
+    },
+    "pt": {
+      "title": "Escribano próprio: o que é importante saber",
+      "short": "Escribano próprio: o que é importante saber",
+      "body": "Escribano próprio: o que é importante saber\n\nTer seu próprio escribano protege o comprador: ele verifica registros, documentos, dívidas, o direito do vendedor de vender e a formalização do negócio. O profissional do vendedor ou da imobiliária não substitui o seu.\n\nQuando isso importa: compra de apartamento, casa, terreno, en pozo e qualquer reserva/compromisso.\n\nO que verificar: quem representa o comprador, o custo dos serviços, a lista de verificações e as condições para desistir do negócio."
     }
   },
   "card.real_estate_purchase.warning.dom_zemlya_i_rural_pochemu_proverka_slozhnee": {
@@ -2679,6 +2804,11 @@
       "title": "Haus, Land und rural: warum die Prüfung schwieriger ist",
       "short": "Haus, Land und rural: warum die Prüfung schwieriger ist.",
       "body": "Haus, Land und rural: warum die Prüfung schwieriger ist\n\nRural und Land sind komplexer als eine Wohnung: Grenzen, Widmung, Zugang, Versorgung, nicht registrierte Bauten und BPS können zu einem ernsten Risiko werden.\n\nWann es wichtig ist: ein Haus außerhalb der Stadt, ein Grundstück, eine chacra, alter Bestand.\n\nWas zu prüfen ist: Grenzen, Dienstbarkeiten, permisos, agua/luz, BPS, mejoras, Wege und der tatsächliche Zustand."
+    },
+    "pt": {
+      "title": "Casa, terreno e rural: por que a verificação é mais complexa",
+      "short": "Casa, terreno e rural: por que a verificação é mais complexa",
+      "body": "Casa, terreno e rural: por que a verificação é mais complexa\n\nRural e terreno são mais complexos que um apartamento: limites, destinação, acesso, redes de serviços, construções não registradas e BPS podem se tornar um risco sério.\n\nQuando isso importa: casa fora da cidade, terreno, chacra, imóveis antigos.\n\nO que verificar: limites, servidões, permisos, agua/luz, BPS, mejoras, estradas de acesso e o estado real do imóvel."
     }
   },
   "card.real_estate_purchase.warning.riski_pri_pokupke_doma_zemli_i_rural": {
@@ -2697,6 +2827,11 @@
       "title": "Risiken beim Kauf von Haus, Grundstück und rural",
       "short": "Risiken beim Kauf von Haus, Grundstück und rural.",
       "body": "Risiken beim Kauf von Haus, Grundstück und rural\n\nRural und Grundstück sind komplexer als eine Wohnung: Grenzen, Widmung, Zugang, Versorgung, nicht registrierte Bauten und BPS können zu einem ernsten Risiko werden.\n\nWann es wichtig ist: ein Haus außerhalb der Stadt, ein Grundstück, eine chacra, alter Bestand.\n\nWas zu prüfen ist: Grenzen, Dienstbarkeiten, permisos, agua/luz, BPS, mejoras, Wege und der tatsächliche Zustand."
+    },
+    "pt": {
+      "title": "Riscos na compra de casa, terreno e rural",
+      "short": "Riscos na compra de casa, terreno e rural",
+      "body": "Riscos na compra de casa, terreno e rural\n\nRural e terreno são mais complexos que um apartamento: limites, destinação, acesso, redes de serviços, construções não registradas e BPS podem se tornar um risco sério.\n\nQuando isso importa: casa fora da cidade, terreno, chacra, imóveis antigos.\n\nO que verificar: limites, servidões, permisos, agua/luz, BPS, mejoras, estradas de acesso e o estado real do imóvel."
     }
   },
   "card.real_estate_purchase.warning.warning": {
@@ -2715,6 +2850,11 @@
       "title": "Fehler beim Immobilienkauf",
       "short": "Ein Immobilienkauf erfordert deinen eigenen escribano, die Prüfung des Objekts, die Herkunft der Mittel, die Berechnung von Steuern/Gebühren und das Verständnis der Risiken von Häusern, Grundstücken, rural und en pozo.",
       "body": "Fehler: aus Emotion kaufen, am escribano sparen, den Worten des Verkäufers über die Dokumente glauben, rural/terreno nicht tiefer prüfen als eine Wohnung, Reparaturen und Feuchtigkeit unterschätzen.\n\nBetrachte den Anzeigenpreis nicht als die vollen Kaufkosten. Steuern, Gebühren, Registrierung, Spezialistenleistungen, die Bank und Reparaturen können das Budget erheblich verändern. Kaufe kein Objekt, das gegenüber Bank/escribano hinsichtlich der Herkunft der Mittel schwer zu erklären ist.\n\nIst die Transaktion nicht standardmäßig — Krypto, Bargeld, rural, en pozo, ein nicht registriertes Haus, Erbschaft, Anteile — sind zusätzliche Prüfungen und oft eine zweite Meinung nötig."
+    },
+    "pt": {
+      "title": "Erros comuns na compra de imóveis",
+      "short": "A compra de um imóvel exige um escribano próprio, vistoria do imóvel, comprovação da origem dos fundos, cálculo de impostos/comissões e entendimento dos riscos de casa, terreno, rural e compra en pozo.",
+      "body": "Erros comuns: comprar no impulso emocional; economizar no escribano; confiar na palavra do vendedor sobre os documentos; não verificar rural/terreno com a mesma profundidade que um apartamento; subestimar reformas e umidade.\n\nNão trate o preço do anúncio como o custo total da compra. Impostos, comissões, registro, serviços de profissionais, banco e reformas podem mudar bastante o orçamento. Não compre um imóvel cuja origem dos fundos será difícil de explicar ao banco/escribano.\n\nSe o negócio for fora do padrão — cripto, dinheiro em espécie, rural, en pozo, casa não registrada, herança, cotas — é preciso uma verificação extra e, muitas vezes, uma segunda opinião."
     }
   },
   "card.real_estate_rent.advice.40": {
@@ -2736,6 +2876,11 @@
     },
     "ru": {
       "body": "1. Сначала снимите временное жильё (Airbnb или комнату на 1–2 недели) и посмотрите районы и дома вживую: фото скрывают сырость, шум и реальное состояние квартала, а вне сезона цены заметно ниже. Долгий договор подписывайте только после того, как увидели район.\n2. Заранее готовьте подтверждение дохода: выписки за 6 месяцев, рабочий контракт или certificado de ingresos; иностранные документы обычно нужно переводить у официального переводчика. Без этого ни гарантию, ни договор не оформят.\n3. Узнайте, какая гарантия вам реально доступна: собственник соглашается на депозит, страховая гарантия аренды (ANDA/Mapfre, Porto Seguro) или поручитель-владелец недвижимости. Страховые часто отказывают, если доход только за рубежом (например, в РФ) — уточняйте до того, как что-то платить.\n4. Без гарантии закладывайте депозит за несколько месяцев (обычно 2–3) и фиксируйте сумму письменно.\n5. Депозит — не последние месяцы аренды: «прожить» депозит — нарушение договора; платите аренду до конца, депозит возвращают после сдачи квартиры.\n6. Условия возврата депозита фиксируйте письменно: сколько, в какой срок и за что могут удержать (ущерб, долги UTE/OSE/Antel). Именно из-за устных обещаний депозиты и «пропадают».\n7. Резерв/сенью привязывайте к одобрению гарантии: если страховая откажет — деньги должны вернуть. Условие возврата пропишите заранее.\n8. Считайте полную стоимость, а не только alquiler: аренда + gastos comunes + UTE/OSE/Antel + мебель + комиссия + гарантия. Реальная сумма заметно выше, чем в объявлении.\n9. Всегда уточняйте размер gastos comunes: в некоторых домах это большая прибавка к аренде.\n10. Проверяйте, что входит в gastos (консьерж, вода, отопление, бассейн, уборка): иногда почти ничего.\n11. Перед въездом проверьте долги UTE/OSE/Antel: долг прошлого жильца может остаться на счётчике; просите справку об отсутствии долга (libre de deuda).\n12. Не рассчитывайте на мебель в долгосроке: многое сдаётся пустым; письменно уточняйте, что остаётся.\n13. Проверяйте сырость и плесень: частая проблема в старом фонде; смотрите углы, за мебелью, по запаху; в сырые дни бельё в квартире не сохнет.\n14. Смотрите ориентацию окон и солнце: тёмные квартиры с малым солнцем зимой холоднее и сырее; смотрите днём.\n15. Последний этаж проверяйте особенно тщательно: протечки крыши и перегрев летом.\n16. Дом может быть дороже квартиры в обслуживании: сад, бассейн, охрана и ремонт крыши — на вас.\n17. Проверяйте здание, лифты и администрацию: старые лифты часто ломаются; спросите про фонд ремонта (fondo).\n18. Правила про животных, велосипеды и парковку узнавайте заранее: во многих домах животные запрещены; парковка часто платная или отдельная.\n19. С питомцами ищите дольше: вариантов, где их принимают, гораздо меньше.\n20. Не полагайтесь только на агента: его интерес — закрыть сделку; проверяйте факты сами (район, долги, договор), спрашивайте в чатах и смотрите лично.\n21. Учитывайте комиссию риелтора: обычно 1 месяц аренды + 22% IVA. Закладывайте её сразу.\n22. Ищите не только на сайтах: знакомые, чаты, консьерж (encargado/portero) и объявления на месте; лучшие варианты часто не доходят до порталов.\n23. В Пунте проверяйте сезонность: летом цены в разы выше; дешёвая зимняя аренда часто заканчивается к началу сезона.\n24. Не путайте краткосрок, зимнюю и годовую аренду: зимний контракт заканчивается перед сезоном; тип уточняйте письменно.\n25. В дешёвом варианте ищите причину: сырость, шум, район, сезон или мошенник.\n26. Договор переводите и читайте: у официального переводчика, понимая каждый пункт.\n27. При съёме с соседями письменно прописывайте доли, чтобы не отвечать за чужой долг.\n28. Сохраняйте чеки и переписку: это доказательство оплат и договорённостей.\n29. Делайте фото/видео при въезде: датированные доказательства, чтобы депозит не удержали за старый износ.\n30. Делайте опись имущества: список мебели/техники приложением к договору.\n31. Проверяйте интернет до подписания: провайдер и реальная скорость (Antel/dedicado); в некоторых домах связь плохая.\n32. Уточняйте ремонт: кто вызывает мастера и кто платит (обычно мелкое — жилец, крупное — владелец); пропишите в договоре.\n33. Проверяйте шум в разное время суток: трафик, бары, стройка; приезжайте вечером и в выходной.\n34. Считайте транспорт от района: без авто закладывайте время и стоимость автобуса; проверьте реальные маршруты.\n35. Не подписывайте долгий договор без «теста» района: договоры часто на 2 года со штрафом за досрочный выход.\n36. Проверяйте бойлер, кондиционер и давление воды: «тёплые полы» часто есть, но не работают; лично проверьте, что всё включается.\n37. Уточняйте досрочный выход: штраф и за сколько предупредить; в 2-летних контрактах часто есть минимальный срок проживания.\n38. Не отдавайте деньги без документа: мошенники просят «комиссию» до любого договора; платите только против расписки или подписанного договора.\n39. Храните копию подписанного договора.\n40. Непонятный пункт уточняйте до подписи, а не после: особенно индексацию (обычно раз в год), срок и штрафы."
+    },
+    "pt": {
+      "title": "40 dicas práticas para alugar um imóvel",
+      "short": "40 dicas práticas sobre aluguel: busca, garantia, depósito, gastos, estado do imóvel, sazonalidade, contrato e entrada.",
+      "body": "1. Primeiro alugue uma moradia temporária e conheça os bairros no local. 2. Prepare a comprovação de renda com antecedência. 3. Descubra qual garantia está disponível para você. 4. Sem garantia, reserve um depósito de alguns meses. 5. Não trate o depósito como os últimos meses de aluguel. 6. Registre por escrito as condições de devolução do depósito. 7. Vincule a reserva à aprovação da garantia. 8. Calcule o custo total, não só o alquiler. 9. Sempre confirme os gastos comunes. 10. Verifique o que está incluído nos gastos.\n\n11. Antes de entrar, verifique dívidas de UTE/OSE/Antel. 12. Não conte com móveis no aluguel de longo prazo. 13. Verifique umidade e mofo. 14. Observe a orientação das janelas e o sol. 15. Verifique o último andar com atenção redobrada. 16. O prédio pode custar mais que o apartamento em manutenção. 17. Verifique o prédio, os elevadores e a administração. 18. Descubra com antecedência as regras sobre animais, bicicletas e vaga de garagem. 19. Com pets, a busca costuma demorar mais. 20. Não confie só na imobiliária.\n\n21. Leve em conta a comissão da imobiliária. 22. Procure não só nos sites, mas também por conhecidos/portero. 23. Em Punta, verifique a sazonalidade. 24. Não confunda aluguel de curto prazo, de inverno e anual. 25. Se o preço estiver baixo demais, procure o motivo. 26. Traduza e leia o contrato. 27. Ao dividir o imóvel com outras pessoas, deixe as partes de cada um por escrito. 28. Guarde recibos e conversas. 29. Tire fotos/vídeos na entrada. 30. Faça o inventário dos bens.\n\n31. Verifique a internet antes de assinar. 32. Confirme como funcionam os reparos: quem chama o técnico e quem paga. 33. Verifique o ruído em horários diferentes do dia. 34. Calcule o transporte a partir do bairro. 35. Não assine um contrato longo sem testar o bairro. 36. Verifique boiler, ar-condicionado, pressão da água. 37. Confirme as condições de rescisão antecipada. 38. Não entregue dinheiro sem documento. 39. Guarde uma cópia do contrato. 40. Se algum ponto não ficar claro, pergunte antes de assinar, não depois."
     }
   },
   "card.real_estate_rent.advice.advice": {
@@ -2754,6 +2899,11 @@
       "title": "Wichtigste Tipps zum Mieten einer Wohnung",
       "short": "Mieten in Uruguay beruht auf drei Dingen: Garantie/Kaution, den Gesamtkosten inklusive gastos comunes und der Prüfung des Wohnungszustands vor der Unterschrift.",
       "body": "• Unterschreibe keinen Langzeitvertrag direkt nach der Ankunft: teste erst das Viertel und die Wohnung.\n• Rechne die Gesamtkosten: Miete + gastos comunes + UTE/OSE/Antel + Möbel + Provision + Garantie.\n• Bereite den Einkommensnachweis frühzeitig vor: Kontoauszüge, Vertrag, empresa, certificado de ingresos.\n• Ohne garantía ist die Auswahl kleiner; eine Alternative kann eine Kaution von mehreren Monaten sein, aber die Rückzahlungsbedingungen müssen schriftlich festgehalten werden.\n• Kläre vor der Reservierung, ob das Geld zurückkommt, falls die Versicherungsgarantie dich nicht genehmigt.\n• Prüfe Feuchtigkeit, Schimmel, Fenster, Heizung, Boiler, Wasserdruck, Lärm und den Zustand der Elektrik.\n• Mache beim Einzug Fotos/Videos und ein Inventar der Möbel.\n• Bespreche Haustiere, Fahrrad, Auto und Parkplatz vor der Unterschrift."
+    },
+    "pt": {
+      "title": "Principais dicas para alugar um imóvel",
+      "short": "O aluguel no Uruguai gira em torno de três coisas: garantia/depósito, custo total incluindo gastos comunes e a vistoria do apartamento antes de assinar.",
+      "body": "• Não assine um contrato longo logo após o desembarque: primeiro teste o bairro e o imóvel.\n• Calcule o custo total: aluguel + gastos comunes + UTE/OSE/Antel + móveis + comissão + garantia.\n• Prepare com antecedência a comprovação de renda: extratos, contrato, empresa, certificado de ingresos.\n• Sem garantía, as opções diminuem; uma alternativa pode ser um depósito de alguns meses, mas as condições de devolução precisam ficar por escrito.\n• Antes de reservar, confirme se o dinheiro é devolvido caso a seguradora não aprove sua garantia.\n• Verifique umidade, mofo, janelas, aquecimento, boiler, pressão da água, ruído e o estado da elétrica.\n• Tire fotos/vídeos na entrada e faça um inventário dos móveis.\n• Com pets, bicicleta, carro e vaga de garagem, combine tudo antes de assinar."
     }
   },
   "card.real_estate_rent.advice.garantiya_i_depozit_pri_arende": {
@@ -2772,6 +2922,11 @@
       "title": "Garantie und Kaution beim Mieten",
       "short": "Ohne Garantie ist die Wohnungsauswahl kleiner; eine Kaution kann sie ersetzen, muss aber in einem klaren Vertrag mit Rückzahlungsbedingungen geregelt sein.",
       "body": "Eine Langzeitmiete in Uruguay verlangt oft eine garantía: eine Versicherung/Organisation, die für die Zahlungsfähigkeit des Mieters bürgt. Häufig werden Porto Seguro, ANDA, SURA/Mapfre und ähnliche Optionen besprochen. Für die Genehmigung schaut man meist auf Einkommen, Stabilität, Dokumente und das Verhältnis von Miete zu Einkommen.\n\nIst keine Garantie verfügbar, kann der Eigentümer eine Kaution von mehreren Monaten oder eine Vorauszahlung verlangen. Das ist möglich, erfordert aber eine sorgfältige Ausgestaltung. Die Kaution ist eine Sicherheit, keine automatische Zahlung der letzten Monate. Der Vertrag sollte den Betrag nennen, wo die Kaution verwahrt wird, wann sie zurückkommt, wofür Geld einbehalten werden kann, wer alte Rechnungen zahlt und wie der Zustand der Wohnung festgehalten wird.\n\nPraktischer Tipp: Reserviere keine Immobilie, ohne zu wissen, ob deine Garantie akzeptiert wird. Hängt der Abschluss von der Versicherung ab, lege gesondert fest, was mit Reservierung/Provision passiert, falls du abgelehnt wirst."
+    },
+    "pt": {
+      "title": "Garantia e depósito no aluguel",
+      "short": "Sem garantia, as opções de moradia diminuem; o depósito pode substituí-la, mas precisa vir com contrato claro e condições de devolução bem definidas.",
+      "body": "Para o aluguel de longo prazo no Uruguai, geralmente é exigida uma garantía: uma seguradora/organização que ateste a capacidade de pagamento do inquilino. As opções mais discutidas são Porto Seguro, ANDA, SURA/Mapfre e similares. Para a aprovação, normalmente se avalia renda, estabilidade, documentos e a relação entre o valor do aluguel e a renda.\n\nSe a garantia não estiver disponível, o proprietário pode pedir um depósito de alguns meses ou pagamento antecipado. Essa opção é possível, mas exige um contrato bem-feito. O depósito é uma caução, não um pagamento automático dos últimos meses. O contrato deve especificar o valor, onde o depósito fica guardado, quando é devolvido, o que pode ser descontado, quem paga contas antigas e como o estado do apartamento é registrado.\n\nDica prática: não reserve um imóvel sem saber se sua garantia será aceita. Se o negócio depender da aprovação da seguradora, deixe por escrito o que acontece com o sinal/comissão em caso de recusa."
     }
   },
   "card.real_estate_rent.advice.sovety_novichkam_po_arende": {
@@ -2790,6 +2945,11 @@
       "title": "Tipps für Neuankömmlinge zum Mieten",
       "short": "Die Anmietung eines Neuankömmlings gelingt am besten ausgehend von einer vorübergehenden Unterkunft, einer Gesamtkostenberechnung und für die Garantie bereiten Dokumenten.",
       "body": "Wichtigste Tipps — Wohnung mieten\n\n• Beginne mit einer vorübergehenden Unterkunft: Viertel, Feuchtigkeit, Lärm, Verkehr und Gebäudezustand prüft man am besten vor Ort.\n• Rechne die Gesamtkosten: Miete, gastos comunes, UTE, OSE, Internet, Heizung/Klimaanlage, Agenturprovision, Garantie, Kaution, Möbel und Geräte.\n• Ohne garantía ist die Auswahl meist kleiner. Bereite die Dokumente für die Versicherung/ANDA/Porto/SURA/Mapfre frühzeitig vor oder verhandle eine Kaution.\n• Mache vor dem Einzug Fotos und Videos, halte die Zählerstände fest, ein Inventar, etwaige Versorgungsschulden und den Zustand von Wänden/Fenstern/Geräten.\n• Prüfe die Hausregeln: Haustiere, Fahrräder, Lärm, Reparaturen, Parken, Aufzugnutzung und Gemeinschaftsbereiche.\n• In Punta und an der Küste kläre die Saisonabhängigkeit gesondert: Winter-, Sommer- und Jahresmiete sind unterschiedliche Märkte."
+    },
+    "pt": {
+      "title": "Principais dicas — Aluguel de imóveis",
+      "short": "Principais dicas — Aluguel de imóveis",
+      "body": "Principais dicas — Aluguel de imóveis\n\n• Comece com uma moradia temporária: bairro, umidade, ruído, transporte e o estado do prédio são melhores de checar no local.\n• Calcule o custo total: aluguel, gastos comunes, UTE, OSE, internet, aquecimento/ar-condicionado, comissão da imobiliária, garantia, depósito, móveis e eletrodomésticos.\n• Sem garantía, as opções costumam diminuir. Prepare com antecedência os documentos para a seguradora/ANDA/Porto/SURA/Mapfre ou negocie um depósito.\n• Antes de entrar, tire fotos e vídeos, registre a leitura dos medidores, faça o inventário dos bens, verifique dívidas de contas e o estado de paredes/janelas/equipamentos.\n• Verifique as regras do prédio: animais, bicicletas, ruído, reformas, vaga de garagem, uso do elevador e das áreas comuns.\n• Em Punta e na costa, confirme a sazonalidade à parte: aluguel de inverno, de verão e anual são mercados diferentes."
     }
   },
   "card.real_estate_rent.checklist.checklist": {
@@ -2808,6 +2968,11 @@
       "title": "Checkliste des Mieters vor der Vertragsunterzeichnung",
       "short": "Mieten in Uruguay beruht auf drei Dingen: Garantie/Kaution, den Gesamtkosten inklusive gastos comunes und der Prüfung des Wohnungszustands vor der Unterschrift.",
       "body": "Prüfe:\n□ welche Garantie akzeptiert wird: Porto Seguro, ANDA, SURA/Mapfre, Kaution, Vorauszahlung;\n□ den genauen Betrag der gastos comunes und was er enthält;\n□ wer UTE, OSE, Antel, Steuern, Reparaturen und Gerätewartung zahlt;\n□ ob es Versorgungsschulden aus der Zeit vor deinem Einzug gibt;\n□ Vertragslaufzeit, Indexierung, vorzeitiger Auszug, Strafen;\n□ Hausregeln: Haustiere, Parken, Fahrräder, Aufzug, Lärm, Reparaturen;\n□ Zustand von Wänden, Boden, Fenstern, Sanitär, Boiler, Klimaanlagen;\n□ Fensterausrichtung, Sonne, Feuchtigkeit, oberstes Stockwerk, undichte Stellen;\n□ das Inventar und Fotos/Videos;\n□ die Kautionsrückzahlungsbedingungen und das Datum der Schlüsselrückgabe.\n\nUnterschreibe den Vertrag nicht, wenn du die Klausel zu Garantie, Kaution, Kosten oder Reparaturen nicht verstehst."
+    },
+    "pt": {
+      "title": "Checklist do inquilino antes de assinar o contrato",
+      "short": "O aluguel no Uruguai gira em torno de três coisas: garantia/depósito, custo total incluindo gastos comunes e a vistoria do apartamento antes de assinar.",
+      "body": "Verifique:\n□ qual garantia é aceita: Porto Seguro, ANDA, SURA/Mapfre, depósito, pagamento antecipado;\n□ o valor exato dos gastos comunes e o que está incluído;\n□ quem paga UTE, OSE, Antel, impostos, reparos e manutenção dos equipamentos;\n□ se há dívidas de contas anteriores à sua entrada;\n□ prazo do contrato, reajuste, rescisão antecipada, multas;\n□ regras do prédio: animais, vaga de garagem, bicicletas, elevador, ruído, reformas;\n□ estado das paredes, piso, janelas, hidráulica, boiler, ar-condicionado;\n□ orientação das janelas, sol, umidade, último andar, vazamentos;\n□ inventário dos móveis e fotos/vídeos;\n□ condições de devolução do depósito e data de devolução das chaves.\n\nNão assine o contrato se não entender algum ponto sobre garantia, depósito, despesas ou reparos."
     }
   },
   "card.real_estate_rent.checklist.chto_proverit_pered_vezdom_v_kvartiru": {
@@ -2826,6 +2991,11 @@
       "title": "Was vor dem Einzug in eine Wohnung zu prüfen ist",
       "short": "Eine gründliche Besichtigung der Wohnung vor dem Einzug schützt die Kaution und zeigt Feuchtigkeit, Schulden, Mängel und künftige Kosten sofort.",
       "body": "Mache vor dem Einzug eine Besichtigung wie bei einer Objektübergabe, nicht wie eine kurze Besichtigung.\n\nPrüfe den Zustand: Wände, Ecken, Decken, Schimmelspuren, Feuchtigkeitsgeruch, Fenster, Türen, Jalousien, Boden, Steckdosen, den Sicherungskasten, Sanitär, Wasserdruck, Abfluss, Warmwasser, Boiler, Klimaanlagen, Herd, Kühlschrank und Waschmaschine. Schalte die Geräte ein, öffne die Hähne, prüfe die Fenster nach Regen oder frage zumindest nach undichten Stellen.\n\nPrüfe Dokumente und Kosten: die tatsächlichen gastos comunes, die letzten UTE/OSE/Antel-Rechnungen, das Fehlen von Schulden, wer die Übergangszeit zahlt, Hausregeln, Erlaubnis für Haustiere, Parken, Fahrrad, Aufzugnutzung und Gemeinschaftsbereiche.\n\nHalte alles fest: Fotos und Videos jedes Raums, Mängel in Nahaufnahme, Zählerstände, eine Liste von Möbeln und Geräten, die Anzahl der Schlüssel/Fernbedienungen. Sende dies dem Eigentümer oder Makler am Einzugstag und bewahre die Bestätigung auf. Beim Auszug hilft genau diese Festhaltung, die Kaution zurückzubekommen und einen Streit über alte Mängel zu vermeiden."
+    },
+    "pt": {
+      "title": "O que verificar antes de entrar no apartamento",
+      "short": "Uma vistoria detalhada do apartamento antes da entrada protege o depósito e ajuda a identificar logo umidade, dívidas, defeitos e despesas futuras.",
+      "body": "Antes de entrar, faça uma vistoria como se fosse um recebimento formal do imóvel, não uma visita rápida.\n\nVerifique o estado de: paredes, cantos, tetos, sinais de mofo, cheiro de umidade, janelas, portas, persianas, piso, tomadas, quadro elétrico, hidráulica, pressão da água, escoamento, água quente, boiler, ar-condicionado, fogão, geladeira e máquina de lavar. Ligue os equipamentos, abra as torneiras, verifique as janelas depois da chuva ou, no mínimo, pergunte sobre vazamentos.\n\nVerifique documentos e despesas: o valor real dos gastos comunes, as últimas contas de UTE/OSE/Antel, ausência de dívidas, quem paga o período de transição, as regras do prédio, permissão para animais, vaga de garagem, bicicleta, uso do elevador e das áreas comuns.\n\nRegistre tudo: fotos e vídeos de cada cômodo, defeitos em close, leitura dos medidores, lista de móveis e equipamentos, quantidade de chaves/controles. Envie isso ao proprietário ou à imobiliária no dia da entrada e guarde a confirmação. Na saída, é justamente esse registro que ajuda a reaver o depósito e evita discussões sobre defeitos antigos."
     }
   },
   "card.real_estate_rent.checklist.proverka_kvartiry_pered_podpisaniem_dogovora": {
@@ -2844,6 +3014,11 @@
       "title": "Besichtigung der Wohnung vor der Vertragsunterzeichnung",
       "short": "Besichtigung der Wohnung vor der Vertragsunterzeichnung.",
       "body": "Besichtigung der Wohnung vor der Vertragsunterzeichnung\n\n☐ Wände, Decke, Boden, Fenster, Feuchtigkeitsgeruch und Schimmelspuren;\n☐ Warmwasser, Boiler, Sanitär, Druck;\n☐ Elektrik, Steckdosen, Klimaanlagen, Heizung;\n☐ Möbel, Geräte, Schlüssel, Fernbedienungen, Jalousien;\n☐ Zählerstände und UTE/OSE/Antel-Schulden;\n☐ gastos comunes und mögliche Sonderumlagen;\n☐ Hausregeln: Haustiere, Lärm, Fahrräder, Reparaturen, Parken;\n☐ Bedingungen zu Kaution, Reparaturen und Wohnungsrückgabe;\n☐ Fotos/Videos und ein von den Parteien unterschriebenes Inventar.\n\nDie Besichtigung macht man besser vor der Geldübergabe: nach dem Einzug ist Streiten schwerer."
+    },
+    "pt": {
+      "title": "Vistoria do apartamento antes de assinar o contrato",
+      "short": "Vistoria do apartamento antes de assinar o contrato",
+      "body": "Vistoria do apartamento antes de assinar o contrato\n\n☐ paredes, teto, piso, janelas, cheiro de umidade e sinais de mofo;\n☐ água quente, boiler, hidráulica, pressão;\n☐ parte elétrica, tomadas, ar-condicionado, aquecimento;\n☐ móveis, equipamentos, chaves, controles, persianas;\n☐ leitura dos medidores e dívidas de UTE/OSE/Antel;\n☐ gastos comunes e possíveis cobranças extras;\n☐ regras do prédio: animais, ruído, bicicletas, reformas, vaga de garagem;\n☐ condições do depósito, reparos e devolução do imóvel;\n☐ fotos/vídeos e inventário assinado pelas partes.\n\nÉ melhor fazer essa vistoria antes de entregar o dinheiro: depois da mudança fica mais difícil discutir."
     }
   },
   "card.real_estate_rent.community_experience.community_experience": {
@@ -2862,6 +3037,11 @@
       "title": "Wie Menschen den Mietmarkt einschätzen",
       "short": "Mieten in Uruguay beruht auf drei Dingen: Garantie/Kaution, den Gesamtkosten inklusive gastos comunes und der Prüfung des Wohnungszustands vor der Unterschrift.",
       "body": "Die allgemeine Erfahrung ist diese: Gute Wohnungen findet man, aber selten \"über den ersten Link\". Oft muss man Websites, Agenturen, lokale Gruppen, persönliche Empfehlungen und das Ablaufen des Viertels kombinieren. Über Bekannte findet man manchmal Optionen, die bei der Kaution nachgiebiger sind oder ohne das übliche Versicherungsschema auskommen, aber die Absprachen müssen trotzdem schriftlich festgehalten werden.\n\nNeuankömmlinge unterschätzen oft das Startbudget. Selbst wenn die Miete akzeptabel wirkt, braucht man Geld für die Provision, Garantie/Kaution, gastos, den Anschluss der Dienste, Möbel, Geräte, Textilien, Küche und kleine Reparaturen. So kann eine \"günstige Wohnung\" nach dem Einzug teuer werden.\n\nEine wiederkehrende Schlussfolgerung: Besser Zeit in die Prüfung von Wohnung und Vertrag investieren, als später über Feuchtigkeit, Kaution, Nebenkosten oder Hausregeln zu streiten."
+    },
+    "pt": {
+      "title": "Como as pessoas avaliam o mercado de aluguel",
+      "short": "O aluguel no Uruguai gira em torno de três coisas: garantia/depósito, custo total incluindo gastos comunes e a vistoria do apartamento antes de assinar.",
+      "body": "A experiência geral é a seguinte: dá para achar um bom imóvel, mas raramente \"no primeiro link\". Muitas vezes é preciso combinar sites, imobiliárias, grupos locais, indicações pessoais e ir de prédio em prédio. Por meio de conhecidos, às vezes aparecem opções mais flexíveis quanto ao depósito ou sem o esquema padrão de seguradora, mas os combinados ainda precisam ficar registrados.\n\nQuem chega costuma subestimar o orçamento inicial. Mesmo que o aluguel pareça razoável, é preciso dinheiro para comissão, garantia/depósito, gastos, ligação dos serviços, móveis, eletrodomésticos, roupa de cama/mesa, cozinha e pequenos reparos. Por isso um \"apartamento barato\" pode acabar saindo caro depois da mudança.\n\nUma conclusão que se repete: vale mais gastar tempo verificando o apartamento e o contrato do que discutir depois sobre umidade, depósito, contas ou regras do prédio."
     }
   },
   "card.real_estate_rent.community_experience.kak_uchastniki_ocenivayut_rynok_arendy": {
@@ -2880,6 +3060,11 @@
       "title": "Praktische Erfahrung und Meinungen — Wohnung mieten",
       "short": "Praktische Erfahrung und Meinungen — Wohnung mieten.",
       "body": "Praktische Erfahrung und Meinungen — Wohnung mieten\n\nDer allgemeine Eindruck ist dieser: Wohnungen findet man, aber für einen Neuankömmling ist es schwieriger wegen Garantie, Einkommensnachweis, Kaution und der Unkenntnis der Viertel. Die erfolgreichsten Fälle beginnen meist nicht mit der \"schönsten Wohnung\", sondern mit einer vorübergehenden Unterkunft, der Vorbereitung der Dokumente und dem ruhigen Vergleich mehrerer Optionen.\n\nWiederkehrende Schlussfolgerungen:\n• der Anzeigenpreis entspricht nicht den Lebenskosten dort;\n• gastos comunes können die Wirtschaftlichkeit einer Wohnung verändern;\n• eine leere Wohnung erfordert Startausgaben für Möbel und Geräte;\n• Feuchtigkeit und Kälte im Winter sind wichtiger als die Aussicht aus dem Fenster;\n• direkte Kontakte und das Ablaufen des Viertels geben manchmal Optionen, die auf Websites nicht zu finden sind;\n• mündliche Absprachen über Kaution und Reparaturen verwandelt man am besten sofort in schriftliche."
+    },
+    "pt": {
+      "title": "Experiência prática e opiniões — Aluguel de imóveis",
+      "short": "Experiência prática e opiniões — aluguel de imóveis",
+      "body": "Experiência prática e opiniões — aluguel de imóveis\n\nA impressão geral é a seguinte: dá para achar um imóvel, mas para quem está chegando é mais difícil por causa da garantia, da comprovação de renda, do depósito e do desconhecimento dos bairros. Os casos mais bem-sucedidos geralmente não começam pelo \"apartamento mais bonito\", e sim por uma moradia temporária, preparação dos documentos e comparação tranquila entre algumas opções.\n\nConclusões que se repetem:\n• o preço no anúncio não é igual ao orçamento real de moradia;\n• os gastos comunes podem mudar a conta do apartamento;\n• um apartamento vazio exige gastos iniciais com móveis e eletrodomésticos;\n• umidade e frio no inverno pesam mais que a vista da janela;\n• contatos diretos e caminhar pelo bairro às vezes revelam opções que não estão nos sites;\n• combinados verbais sobre depósito e reparos devem virar acordo por escrito o quanto antes."
     }
   },
   "card.real_estate_rent.instruction.kak_iskat_i_oformlyat_arendu_zhilya": {
@@ -2898,6 +3083,11 @@
       "title": "Wie man eine Mietwohnung sucht und abschließt",
       "short": "Mieten in Uruguay beruht auf drei Dingen: Garantie/Kaution, den Gesamtkosten inklusive gastos comunes und der Prüfung des Wohnungszustands vor der Unterschrift.",
       "body": "1. Miete eine vorübergehende Unterkunft und wähle 2–3 Viertel aus, nachdem du sie vor Ort abgelaufen bist.\n2. Bereite die Dokumente vor: Pass/cédula, Einkommensnachweis, Kontoauszüge, Kontakte von Arbeitgeber/contador, Geld für den Start.\n3. Prüfe parallel, welche Garantie dir zur Verfügung steht und wie lange die Genehmigung dauert.\n4. Suche über Infocasas, MercadoLibre, Agenturen, Bekannte, Gruppen und das Ablaufen von Gebäuden mit einem portero.\n5. Prüfe bei der Besichtigung nicht nur das Innere, sondern auch das Gebäude, die Feuchtigkeit, den Lärm, die Dienste, die Regeln und die gastos.\n6. Reserviere nur mit klaren Rückzahlungsbedingungen, wenn der Abschluss von der Garantie abhängt.\n7. Unterschreibe vor dem Einzug den Vertrag, erstelle ein Inventar, Fotos/Videos und halte die Zählerstände fest."
+    },
+    "pt": {
+      "title": "Como procurar e formalizar o aluguel de um imóvel",
+      "short": "O aluguel no Uruguai gira em torno de três coisas: garantia/depósito, custo total incluindo gastos comunes e a vistoria do apartamento antes de assinar.",
+      "body": "1. Alugue uma moradia temporária e escolha 2–3 bairros depois de caminhar por eles no local.\n2. Prepare os documentos: passaporte/cédula, comprovação de renda, extratos, contatos do empregador/contador, dinheiro para o início.\n3. Em paralelo, verifique qual garantia está disponível para você e quanto tempo leva a aprovação.\n4. Procure pelo Infocasas, MercadoLibre, imobiliárias, conhecidos, grupos e visitando prédios com portero.\n5. Na visita, verifique não só o interior, mas também o prédio, a umidade, o ruído, os serviços, as regras e os gastos.\n6. Só reserve com condições de devolução claras, se o negócio depender da garantia.\n7. Antes de entrar, assine o contrato, faça o inventário, fotos/vídeos e registre a leitura dos medidores."
     }
   },
   "card.real_estate_rent.instruction.kak_snyat_dolgosrochnuyu_kvartiru_v_urugvae": {
@@ -2916,6 +3106,11 @@
       "title": "Wie man in Uruguay eine Langzeitwohnung mietet",
       "short": "Eine Schritt-für-Schritt-Route: vorübergehende Unterkunft, Viertel, Garantie, Dokumente, Besichtigung, Reservierung, Vertrag, Einzug.",
       "body": "1. Beginne mit einer vorübergehenden Unterkunft. In eine Langzeitwohnung zieht man besser nach 1–4 Wochen vor Ort: du siehst die Viertel, den Verkehr, die Feuchtigkeit und die echten Preise.\n2. Bereite Dokumente und Geld vor: Pass/cédula, Einkommensnachweis, Kontoauszüge, Vertrag/empresa/certificado de ingresos, den ersten Monat, die Maklerprovision, die Garantie oder Kaution, ein Möbelbudget.\n3. Kläre die Garantie. Finde heraus, ob Porto Seguro, ANDA, SURA/Mapfre für dich passen oder ob eine Kaution nötig ist. Ohne das sind viele gute Optionen nicht verfügbar.\n4. Suche breit: Infocasas, MercadoLibre, Agenturen, Empfehlungen, porteros/Concierges in den gewünschten Gebäuden, lokale Gruppen.\n5. Berechne bei der Besichtigung die Gesamtkosten: alquiler + gastos comunes + UTE/OSE/Antel + Heizung/Klimaanlage + Verkehr + Möbel.\n6. Kläre vor der Reservierung, ob das Geld zurückkommt, falls die Garantie nicht genehmigt wird.\n7. Lies den Vertrag Klausel für Klausel: Laufzeit, Indexierung, vorzeitiger Auszug, Reparaturen, Kaution, gastos, Haustiere, Hausregeln.\n8. Erstelle beim Einzug ein Inventar, Fotos/Videos und Zählerstände."
+    },
+    "pt": {
+      "title": "Como alugar um apartamento de longo prazo no Uruguai",
+      "short": "Um roteiro passo a passo: moradia temporária, bairros, garantia, documentos, visita, reserva, contrato, entrada.",
+      "body": "1. Comece com uma moradia temporária. É melhor partir para o longo prazo depois de 1 a 4 semanas no local: você vai ver os bairros, o transporte, a umidade e os preços reais.\n2. Prepare documentos e dinheiro: passaporte/cédula, comprovação de renda, extratos bancários, contrato/empresa/certificado de ingresos, o primeiro mês, comissão da imobiliária, garantia ou depósito, orçamento para móveis.\n3. Defina a garantia. Verifique se Porto Seguro, ANDA, SURA/Mapfre servem para você, ou se será necessário um depósito. Sem isso, muitas boas opções ficam fora de alcance.\n4. Procure de forma ampla: Infocasas, MercadoLibre, imobiliárias, indicações, portero/porteiros dos prédios de interesse, grupos locais.\n5. Na visita, calcule o custo total: alquiler + gastos comunes + UTE/OSE/Antel + aquecimento/ar-condicionado + transporte + móveis.\n6. Antes de reservar, confirme se o dinheiro é devolvido caso a garantia não seja aprovada.\n7. Leia o contrato item por item: prazo, reajuste, rescisão antecipada, reparos, depósito, gastos, animais, regras do prédio.\n8. Na entrada, faça o inventário, fotos/vídeos e registre a leitura dos medidores."
     }
   },
   "card.real_estate_rent.overview.overview": {
@@ -2934,6 +3129,11 @@
       "title": "Wohnung mieten: wie der Markt funktioniert und wo man anfängt",
       "short": "Mieten in Uruguay beruht auf drei Dingen: Garantie/Kaution, den Gesamtkosten inklusive gastos comunes und der Prüfung des Wohnungszustands vor der Unterschrift.",
       "body": "Mieten ist eines der praktischsten Themen für Neuankömmlinge. Die Besonderheit Uruguays: Ein Langzeitvertrag verlangt oft eine Garantie, einen Einkommensnachweis oder eine hohe Kaution, und die Endkosten setzen sich nicht nur aus dem alquiler zusammen, sondern auch aus gastos comunes, UTE, OSE, Antel, Heizung/Klimaanlage, Möbeln, der Maklerprovision und den Umzugskosten.\n\nEin Neuankömmling fährt besser, wenn er mit einer vorübergehenden Unterkunft für 2–4 Wochen beginnt, um die Stadtviertel zu sehen und den Markt vor Ort zu verstehen. Langzeitwohnungen werden oft leer oder fast leer vermietet, und die Qualität einer Wohnung im Winter kann sich vom Sommereindruck unterscheiden: Feuchtigkeit, Schimmel, Fenster, Ausrichtung, das oberste Stockwerk und die Heizung sind wirklich wichtig.\n\nFür Montevideo, Punta und die Küste gilt eine andere Logik. In Punta del Este kann der Preis im Winter, im Sommer und nach Jahresvertrag radikal unterschiedlich sein. Eine gute Anmietung beginnt nicht mit schönen Fotos, sondern mit der Budgetberechnung, der Dokumentenprüfung und der Festhaltung des Wohnungszustands."
+    },
+    "pt": {
+      "title": "Aluguel de imóveis: como funciona o mercado e por onde começar",
+      "short": "O aluguel no Uruguai gira em torno de três coisas: garantia/depósito, custo total incluindo gastos comunes e a vistoria do apartamento antes de assinar.",
+      "body": "O aluguel é um dos temas mais práticos para quem chega. A particularidade do Uruguai: um contrato de longo prazo costuma exigir uma garantia, comprovação de renda ou um depósito alto, e o custo final não é só o alquiler — soma-se gastos comunes, UTE, OSE, Antel, aquecimento/ar-condicionado, móveis, comissão da imobiliária e despesas de mudança.\n\nPara quem está chegando, o ideal é começar com uma moradia temporária de 2 a 4 semanas, para conhecer os bairros e entender o mercado no local. Apartamentos de longo prazo costumam ser alugados vazios ou quase vazios, e a qualidade do imóvel no inverno pode ser bem diferente da impressão de verão: umidade, mofo, janelas, orientação solar, último andar e aquecimento realmente importam.\n\nPara Montevidéu, Punta e a costa a lógica é diferente. Em Punta del Este, o preço no inverno, no verão e num contrato anual pode variar radicalmente. Um bom aluguel não começa com fotos bonitas, e sim com um cálculo de orçamento, checagem de documentos e registro do estado do apartamento."
     }
   },
   "card.real_estate_rent.reference.ref_dogovor_i_vezd": {
@@ -2952,6 +3152,11 @@
       "title": "Vertrag und Einzug: was man wissen muss",
       "short": "Vertrag und Einzug: was man wissen muss.",
       "body": "Vertrag und Einzug: was man wissen muss\n\nDer Vertrag sollte Laufzeit, Preis, Indexierung, gastos, Kaution/Garantie, Reparaturen, Haftung für Defekte, vorzeitigen Auszug und die Rückgabe der Wohnung erklären.\n\nVor dem Einzug:\n• mache Fotos und Videos der Wohnung;\n• halte die UTE/OSE-Zähler und etwaige Schulden fest;\n• erstelle ein Inventar von Möbeln, Geräten, Schlüsseln und Mängeln;\n• kläre die Hausregeln;\n• bewahre Vertrag, Belege, Schriftverkehr und die Kontakte des Eigentümers/Maklers auf.\n\nJe ausführlicher das Einzugsprotokoll, desto leichter lässt sich beim Auszug über die Kaution streiten."
+    },
+    "pt": {
+      "title": "Contrato e entrada no imóvel: o que é importante saber",
+      "short": "Contrato e entrada no imóvel: o que é importante saber",
+      "body": "Contrato e entrada no imóvel: o que é importante saber\n\nO contrato deve deixar claro o prazo, o preço, o reajuste, os gastos, o depósito/garantia, os reparos, a responsabilidade por defeitos, a saída antecipada e a devolução do imóvel.\n\nAntes de entrar:\n• tire fotos e vídeos do apartamento;\n• registre os medidores de UTE/OSE e eventuais dívidas;\n• faça um inventário de móveis, equipamentos, chaves e defeitos;\n• confirme as regras do prédio;\n• guarde o contrato, recibos, conversas e os contatos do proprietário/imobiliária.\n\nQuanto mais detalhado for o registro de entrada, mais fácil fica discutir o depósito na saída."
     }
   },
   "card.real_estate_rent.reference.ref_garantiya_i_depozit": {
@@ -2970,6 +3175,11 @@
       "title": "Garantie und Kaution: was man wissen muss",
       "short": "Garantie und Kaution: was man wissen muss.",
       "body": "Garantie und Kaution: was man wissen muss\n\nFür eine Langzeitmiete ist oft eine Garantie nötig: eine Versicherung, ANDA/Porto/SURA/Mapfre oder ein anderer Mechanismus, den der Eigentümer akzeptiert. Gibt es keine Garantie, kann eine Kaution von mehreren Monaten verlangt werden.\n\nPrüfe:\n• welches Einkommen die Garantie akzeptiert;\n• ob ein certificado de ingresos, contrato, Kontoauszüge oder empresa-Dokumente nötig sind;\n• wo die Kaution verwahrt wird und wie sie zurückkommt;\n• ob man die Kaution in den letzten Monaten \"abwohnen\" kann — meist nicht;\n• was für Reparaturen, Versorgungsschulden und Schäden einbehalten wird.\n\nAlle Kautionsrückzahlungsbedingungen hält man am besten vor der Geldübergabe schriftlich fest."
+    },
+    "pt": {
+      "title": "Garantia e depósito: o que é importante saber",
+      "short": "Garantia e depósito: o que é importante saber",
+      "body": "Garantia e depósito: o que é importante saber\n\nPara o aluguel de longo prazo, geralmente é preciso uma garantia: uma seguradora, ANDA/Porto/SURA/Mapfre ou outro mecanismo aceito pelo proprietário. Se não houver garantia, pode ser pedido um depósito de alguns meses.\n\nVerifique:\n• quais tipos de renda a garantia aceita;\n• se é preciso certificado de ingresos, contrato, extratos ou documentos da empresa;\n• onde o depósito fica guardado e como é devolvido;\n• se dá para \"consumir\" o depósito nos últimos meses — normalmente não;\n• o que pode ser descontado por reparos, dívidas de contas e danos.\n\nTodas as condições de devolução do depósito devem ficar por escrito antes de entregar o dinheiro."
     }
   },
   "card.real_estate_rent.reference.ref_gastos_comunes": {
@@ -2988,6 +3198,11 @@
       "title": "Gastos comunes: was man wissen muss",
       "short": "Gastos comunes: was man wissen muss.",
       "body": "Gastos comunes: was man wissen muss\n\nGastos comunes sind die monatlichen gemeinsamen Kosten des Gebäudes. Sie können Concierge, Reinigung, Aufzüge, Sicherheit, Verwaltung, Pool, Fitnessraum und die Instandhaltung der Gemeinschaftsbereiche umfassen.\n\nWas zu prüfen ist:\n• der tatsächliche Durchschnittsbetrag der letzten Monate;\n• was enthalten ist und was separat gezahlt wird;\n• ob es Sonderumlagen für Reparaturen gab;\n• ob sich der Betrag saisonal ändert;\n• wie die gastos gezahlt werden und wer für Schulden haftet.\n\nNiedrige Miete mit hohen gastos ist oft teurer als eine teurere Wohnung mit klaren Kosten."
+    },
+    "pt": {
+      "title": "Gastos comunes: o que é importante saber",
+      "short": "Gastos comunes: o que é importante saber",
+      "body": "Gastos comunes: o que é importante saber\n\nGastos comunes são as despesas comuns mensais do prédio. Podem incluir porteiro, limpeza, elevadores, segurança, administração, piscina, academia e manutenção das áreas comuns.\n\nO que verificar:\n• o valor médio real dos últimos meses;\n• o que está incluído e o que é pago à parte;\n• se houve cobranças extras para reformas;\n• se o valor muda por temporada;\n• como os gastos são pagos e quem responde por dívidas.\n\nUm aluguel baixo com gastos altos muitas vezes acaba saindo mais caro que um apartamento mais caro com despesas claras."
     }
   },
   "card.real_estate_rent.reference.ref_poisk_zhilya": {
@@ -3006,6 +3221,11 @@
       "title": "Wohnungssuche: was man wissen muss",
       "short": "Wohnungssuche: was man wissen muss.",
       "body": "Wohnungssuche: was man wissen muss\n\nDie wichtigsten Kanäle sind Anzeigenseiten, Agenturen, lokale Gruppen, Bekannte und das Ablaufen des Viertels. Gute Optionen bleiben nicht immer lange online, daher ist es wichtig, Budget, Viertel, Garantie und Dokumentensatz im Voraus zu kennen.\n\nWas hilft:\n• vorübergehende Unterkunft für die ersten Wochen;\n• eine Liste von Vierteln und Anforderungen an die Wohnung;\n• für die Garantie/Kaution bereite Dokumente;\n• schnelle Besichtigung und schriftliche Festhaltung der Bedingungen;\n• Gespräch mit dem portero/der Hausverwaltung, wenn du ein bestimmtes Gebäude suchst.\n\nReserviere keine Immobilie, ohne zu verstehen, was passiert, wenn die Garantie abgelehnt wird oder sich die Bedingungen ändern."
+    },
+    "pt": {
+      "title": "Busca de moradia: o que é importante saber",
+      "short": "Busca de moradia: o que é importante saber",
+      "body": "Busca de moradia: o que é importante saber\n\nOs principais canais são sites de anúncios, imobiliárias, grupos locais, conhecidos e caminhar pelo bairro. Boas opções nem sempre ficam muito tempo online, por isso é importante já ter claro o orçamento, o bairro, a garantia e os documentos necessários.\n\nO que ajuda:\n• uma moradia temporária para as primeiras semanas;\n• uma lista de bairros e requisitos para o apartamento;\n• documentos prontos para a garantia/depósito;\n• visita rápida e registro por escrito das condições combinadas;\n• conversar com o portero/a administração do prédio, se estiver procurando um imóvel específico.\n\nNão reserve um imóvel sem entender o que acontece se a garantia for recusada ou as condições mudarem."
     }
   },
   "card.real_estate_rent.reference.ref_sezonnost": {
@@ -3024,6 +3244,11 @@
       "title": "Saisonabhängigkeit: was man wissen muss",
       "short": "Saisonabhängigkeit: was man wissen muss.",
       "body": "Saisonabhängigkeit: was man wissen muss\n\nIn Urlaubsgebieten, besonders Punta del Este und Maldonado, sind Winter-, Sommer- und Jahresmiete unterschiedliche Märkte. Ein Preis \"pro Monat\" kann sich auf die Nebensaison beziehen, während die Immobilie im Sommer teurer oder nicht verfügbar ist.\n\nWas zu klären ist:\n• ob der Preis ganzjährig gilt;\n• ob man dort von Dezember bis Februar wohnen kann;\n• wer in der Saison gastos und Nebenkosten zahlt;\n• ob es im Winter Heizung und Schutz vor Feuchtigkeit gibt;\n• wie belebt das Viertel außerhalb der Saison ist.\n\nVor einer Jahresentscheidung ist es nützlich, zu verschiedenen Zeiten am Ort zu wohnen."
+    },
+    "pt": {
+      "title": "Sazonalidade: o que é importante saber",
+      "short": "Sazonalidade: o que é importante saber",
+      "body": "Sazonalidade: o que é importante saber\n\nEm cidades turísticas, especialmente Punta del Este e Maldonado, o aluguel de inverno, de verão e anual são mercados diferentes. O preço \"por mês\" pode se referir à baixa temporada, e no verão o imóvel pode ficar mais caro ou indisponível.\n\nO que confirmar:\n• se o preço vale o ano todo;\n• se dá para morar lá entre dezembro e fevereiro;\n• quem paga os gastos e as contas na temporada;\n• se há aquecimento e proteção contra umidade no inverno;\n• o quanto o bairro é movimentado fora de temporada.\n\nAntes de uma decisão para o ano todo, vale a pena morar no local em períodos diferentes."
     }
   },
   "card.real_estate_rent.reference.ref_sostoyanie_zhilya": {
@@ -3042,6 +3267,11 @@
       "title": "Zustand der Wohnung: was man wissen muss",
       "short": "Zustand der Wohnung: was man wissen muss.",
       "body": "Zustand der Wohnung: was man wissen muss\n\nIn Uruguay muss der Zustand der Wohnung im Winter besonders sorgfältig geprüft werden: Feuchtigkeit, Schimmel, Kälte, schlechte Fenster und undichte Stellen können selbst eine schöne Wohnung verderben.\n\nPrüfe:\n• den Feuchtigkeitsgeruch, Ecken, Decke, Wände hinter den Möbeln;\n• Fenster, Spalten, Ausrichtung zur Sonne;\n• Boiler, Warmwasser, Druck, Sanitär;\n• Klimaanlagen/Heizung und die Klimakosten;\n• das oberste Stockwerk und das Dach;\n• Elektrik, Steckdosen, Geräte und Möbel.\n\nDer Zustand ist wichtiger als eine schöne Aussicht: fremde Feuchtigkeit zu sanieren ist meist teuer und unangenehm."
+    },
+    "pt": {
+      "title": "Estado do imóvel: o que é importante saber",
+      "short": "Estado do imóvel: o que é importante saber",
+      "body": "Estado do imóvel: o que é importante saber\n\nNo Uruguai, o estado do imóvel precisa ser verificado com atenção especial no inverno: umidade, mofo, frio, janelas ruins e vazamentos podem estragar até um apartamento bonito.\n\nVerifique:\n• cheiro de umidade, cantos, teto, paredes atrás dos móveis;\n• janelas, frestas, orientação em relação ao sol;\n• boiler, água quente, pressão, hidráulica;\n• ar-condicionado/aquecimento e o custo de climatização;\n• último andar e telhado;\n• parte elétrica, tomadas, equipamentos e móveis.\n\nO estado do imóvel importa mais que uma vista bonita: resolver a umidade de um imóvel alheio costuma ser caro e desagradável."
     }
   },
   "card.real_estate_rent.warning.sezonnaya_arenda_i_punta_del_este": {
@@ -3060,6 +3290,11 @@
       "title": "Saisonmiete und Punta del Este",
       "short": "In Punta sind Winter-, Sommer- und Jahresmiete unterschiedliche Märkte; ein Preis lässt sich nicht zwischen Saisons übertragen.",
       "body": "Punta del Este und die Küste folgen einer Saisonlogik. Der Monatspreis im Winter, der Sommerpreis und der Jahresvertragspreis können sich so stark unterscheiden, dass sie nicht direkt vergleichbar sind. Eine in der Nebensaison verfügbare Wohnung kann im Januar nicht verfügbar sein oder zu einem völlig anderen Satz vermietet werden.\n\nKläre vor dem Vertrag: die Laufzeit, ob die Sommersaison enthalten ist, ob verlängert werden kann, was im Dezember–Februar passiert, ob gastos, Internet, Möbel, Bettwäsche, Parkplatz und Gebäudedienste enthalten sind. Für Remote-Arbeit prüfe, wie das Viertel außerhalb der Saison lebt: Geschäfte, Ärzte, Verkehr, Lärm, Sicherheit und Internet.\n\nWähle Punta nicht nach einem Urlaubseindruck. Zum Wohnen ist es wichtig, Winter, Wind, Feuchtigkeit, leere Straßenzüge und die Abhängigkeit vom Auto zu verstehen. Wenn du ein Jahr planst, wohne besser zu verschiedenen Zeiten dort oder beginne mit einem kurzen Vertrag."
+    },
+    "pt": {
+      "title": "Aluguel sazonal e Punta del Este",
+      "short": "Em Punta, o aluguel de inverno, de verão e o anual são mercados diferentes; não dá para comparar o preço de uma temporada com o de outra.",
+      "body": "Punta del Este e a costa funcionam numa lógica sazonal. O preço mensal no inverno, o preço no verão e o preço de um contrato anual podem ser tão diferentes que não dá para compará-los diretamente. Um apartamento disponível fora de temporada pode ficar indisponível em janeiro, ou ser alugado por uma taxa completamente diferente.\n\nAntes de fechar contrato, confirme: o prazo, se o verão está incluído, se dá para renovar, o que acontece entre dezembro e fevereiro, se gastos, internet, móveis, roupa de cama, vaga de garagem e serviços do prédio estão inclusos. Para trabalho remoto, verifique como o bairro funciona fora de temporada: mercados, médicos, transporte, ruído, segurança e internet.\n\nNão escolha Punta com base na impressão de férias. Para morar ali de verdade, é importante entender o inverno, o vento, a umidade, os quarteirões vazios e a dependência do carro. Se o plano é ficar o ano todo, o melhor é morar em períodos diferentes antes ou começar com um contrato curto."
     }
   },
   "card.real_estate_rent.warning.warning": {
@@ -3078,6 +3313,11 @@
       "title": "Fehler beim Mieten einer Wohnung",
       "short": "Mieten in Uruguay beruht auf drei Dingen: Garantie/Kaution, den Gesamtkosten inklusive gastos comunes und der Prüfung des Wohnungszustands vor der Unterschrift.",
       "body": "Häufige Fehler: nur auf den alquiler-Preis schauen; gastos comunes ignorieren; die Feuchtigkeit im Winter nicht prüfen; ohne Verständnis der garantía unterschreiben; die Kaution als die letzten Mietmonate betrachten; den Zustand der Wohnung beim Einzug nicht festhalten.\n\nEin weiterer Fehler ist das Verwechseln der Märkte. Kurzzeit, Wintermiete, Sommermiete in Punta und ein Jahresvertrag sind unterschiedliche Produkte. Ein \"Nebensaison\"-Preis bedeutet nicht, dass die Immobilie im Sommer zu denselben Bedingungen verfügbar ist.\n\nVertraue dem Makler oder dem Eigentümer nicht völlig bei Dingen, die für dich persönlich entscheidend sind. Wenn ein Haustier, Parkplatz, ein Aufzug, ein Fahrrad, Internet, Ruhe oder die Möglichkeit eines vorzeitigen Auszugs wichtig sind, muss das vor der Zahlung vereinbart werden."
+    },
+    "pt": {
+      "title": "Erros comuns ao alugar um imóvel",
+      "short": "O aluguel no Uruguai gira em torno de três coisas: garantia/depósito, custo total incluindo gastos comunes e a vistoria do apartamento antes de assinar.",
+      "body": "Erros frequentes: olhar só o preço do alquiler; ignorar os gastos comunes; não verificar a umidade no inverno; assinar sem entender a garantía; achar que o depósito cobre os últimos meses de aluguel; não registrar o estado do apartamento na entrada.\n\nOutro erro é misturar mercados. Aluguel de curto prazo, aluguel de inverno, aluguel de verão em Punta e contrato anual são produtos diferentes. O preço \"fora de temporada\" não significa que o imóvel estará disponível no verão nas mesmas condições.\n\nNão confie cegamente na imobiliária ou no proprietário em questões que são críticas para você. Se pet, vaga de garagem, elevador, bicicleta, internet, silêncio ou a possibilidade de sair antes do prazo forem importantes, isso precisa ficar combinado antes do pagamento."
     }
   },
   "card.repairs_services_household.advice.advice": {
@@ -4770,6 +5010,30 @@
       "title": "Fehler bei der Gestaltung von Arbeit und Einkommen",
       "short": "Arbeit und Einkommen in Uruguay sind nicht nur für sich genommen wichtig: sie hängen mit Banken, Steuern, Aufenthalt, Miete und dem Nachweis der Zahlungsfähigkeit zusammen.",
       "body": "Der Hauptfehler ist zu denken, dass \"Geld auf dem Konto\" gleich \"nachgewiesenes Einkommen\" ist. Für die Bank, eine Versicherungsgarantie, den Aufenthalt oder die Miete zählen die Quelle, die Regelmäßigkeit und die Dokumente.\n\nRiskante Szenarien: Einkommen auf das Konto einer anderen Person erhalten, häufig die Zahler ohne Verträge wechseln, persönliche Überweisungen mit der Bezahlung von Arbeit vermischen, keine Rechnungen aufbewahren, die Steuerresidenz nicht verstehen, eine Firma ohne Verständnis von BPS/Fonasa eröffnen.\n\nIst das Einkommen unregelmäßig oder ausländisch, mache es im Voraus erklärbar: ein Vertrag, Kontoauszüge, Briefe, ein Steuermodell. Sonst taucht das Problem im ungünstigsten Moment auf — bei der Miete, bei der Bank oder während eines Migrationsverfahrens."
+    }
+  },
+  "card.real_estate_rent.reference.ref_garantii_provaidery_alternativy": {
+    "ru_body_hash": "0bf072f7",
+    "pt": {
+      "title": "Garantia de aluguel: tipos, provedores e alternativas",
+      "short": "Quais são os tipos de garantia para aluguel de longo prazo, como funciona a aprovação e o que fazer sem garantia.",
+      "body": "Para o aluguel de longo prazo, o proprietário quase sempre pede uma garantía — uma comprovação de que o aluguel será pago. As principais opções discutidas são:\n\n• Seguro-fiança (seguro de alquiler): Porto Seguro, SURA, Mapfre e similares. A empresa verifica renda, estabilidade e documentos e, mediante um prêmio, atua como garantidora. O prêmio é um pagamento à parte (uma fração do aluguel mensal), e a seguradora pode aprovar parcialmente ou recusar de acordo com seu próprio score.\n• ANDA e organizações parecidas — uma garantia por associação/filiação.\n• Garantia de proprietário (garantía de propietario): quem serve de fiador é o dono de outro imóvel no Uruguai.\n• Depósito ou pagamento antecipado no lugar da garantia: o proprietário recebe um depósito de alguns meses. É uma opção viável, mas as condições de devolução precisam ficar por escrito.\n\nA aprovação geralmente depende da relação entre o valor do aluguel e a renda: as seguradoras querem ver uma renda bem acima do aluguel (nas discussões, cita-se como referência algo em torno de três vezes o valor do aluguel, mas o coeficiente exato e o score variam de empresa para empresa — confirme antes). Prepare com antecedência o certificado de ingresos, extratos, contrato ou notas fiscais, comprovação de empresa. Se o negócio depender da aprovação da seguradora, deixe por escrito, à parte, o que acontece com o sinal e a comissão em caso de recusa."
+    }
+  },
+  "card.real_estate_purchase.reference.ref_rashody_pokupki_itp_escribano": {
+    "ru_body_hash": "661810f5",
+    "pt": {
+      "title": "Despesas na compra de um imóvel: ITP, escribano e comissões",
+      "short": "O que compõe as despesas únicas além do preço do imóvel e por que o escribano é obrigatório. Os valores são aproximados — confirme para o seu negócio específico.",
+      "body": "Além do preço do imóvel, a compra gera despesas únicas. Referências vindas das discussões (confirme os valores exatos com o escribano para o seu negócio específico):\n\n• ITP (impuesto a las transmisiones patrimoniales) — imposto sobre a transferência do imóvel, cerca de 2% do valor cadastral para cada parte: comprador e vendedor pagam 2% cada um.\n• Honorário do tabelião (escribano) — cerca de 3% do preço mais IVA de 22% sobre o honorário; somam-se ainda contribuições obrigatórias (Montepío, Caja Notarial/Gremial) e custos de registro.\n• Comissão da imobiliária (inmobiliaria) — cerca de 3% mais IVA, se a compra for feita por meio de um corretor.\n\nExiste um benefício: na compra do primeiro imóvel abaixo de um teto estabelecido, é possível se enquadrar na isenção de ITP — verifique o teto e as condições com antecedência. Lançamento, imóvel usado e compra \"na planta\" (en pozo, muitas vezes por meio de um fideicomiso) são calculados separadamente: cada um tem despesas e riscos diferentes.\n\nO principal: o escribano é obrigatório no Uruguai e protege o comprador — ele verifica a propriedade, dívidas e ônus. Contrate seu próprio escribano, não apenas o indicado pelo vendedor, e peça com antecedência um orçamento por escrito de todas as despesas."
+    }
+  },
+  "card.real_estate_purchase.reference.ref_proishozhdenie_sredstv_bank": {
+    "ru_body_hash": "9412284a",
+    "pt": {
+      "title": "Origem dos fundos e o banco na compra de um imóvel",
+      "short": "Por que na compra e em transferências grandes perguntam sobre a origen de fondos e como se preparar para isso.",
+      "body": "Na compra de imóveis e em transferências de valores altos no Uruguai, quase sempre se pergunta sobre a origem dos fundos (origen de fondos). Isso envolve tanto o banco por onde o dinheiro passa quanto o tabelião que formaliza o negócio. Sem um histórico claro do dinheiro, a transferência ou o negócio podem atrasar.\n\nO que costuma ser preparado com antecedência: extratos de conta, documentos de venda de bens anteriores (imóveis, cotas, ações), contratos e notas fiscais de renda, documentos fiscais, comprovação de poupança. Quanto maior o valor e mais \"distante\" a origem, mais detalhadas são as perguntas de compliance.\n\nPassos práticos: pergunte com antecedência ao banco específico quais documentos ele aceita e com que rapidez é preciso responder às solicitações; discuta a estratégia com o escribano e o contador antes de transferir; não fracione nem transfira valores altos \"no escuro\". Para comprovar renda em uma compra, para o banco ou para a residência, às vezes é preciso um certificado de ingresos emitido pelo escribano ou contador."
     }
   }
 }

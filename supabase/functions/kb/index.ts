@@ -20,7 +20,7 @@
 //
 // Locale resolution (per request)
 // -------------------------------
-//   1. explicit ?locale=  (ru|en|es|de; anything else → en)
+//   1. explicit ?locale=  (ru|en|es|de|pt; anything else → en)
 //   2. the user's stored profile.default_locale
 //   3. 'ru' (project default)
 //
@@ -44,7 +44,7 @@ const db = createClient(SUPABASE_URL, SERVICE_ROLE_KEY, {
   auth: { persistSession: false, autoRefreshToken: false },
 });
 
-const SUPPORTED_LOCALES = ['ru', 'en', 'es', 'de'];
+const SUPPORTED_LOCALES = ['ru', 'en', 'es', 'de', 'pt'];
 const DEFAULT_LOCALE = 'ru';
 
 const CORS = {

@@ -12,6 +12,18 @@ vendor versions are `kb_dataset_uy <semver>`.
 
 ## Our changes (after taking ownership of the dataset)
 
+### v7.9 — Add Portuguese (pt-BR) as a 5th locale · 2026-07-27
+- Added Brazilian Portuguese end-to-end: deploy-pipeline plumbing (`deploy.mjs` + the `apply-*.mjs`
+  patch-layer scripts), a DB migration (`0010_add_pt_locale.sql` — `kb_effective_locale`,
+  `kb_regconfig`, `profiles.default_locale`), and the web app's i18n. Translated 106 cards + 11 FAQ
+  question phrasings + 3 FAQ topic blurbs: the full `real_estate_rent` (21) and `real_estate_purchase`
+  (18) topics, all `locations_neighborhoods_living` cards (12 vendor + 44 editorial district/city
+  cards), and the matching FAQ (`faq_rent`/`faq_realestate_buy`/`faq_locations`, 11 answer-cards).
+  Everything outside this scope falls back to `en` (every RPC already does
+  `coalesce(<locale>, <en>)`). The Edge Function's locale list was updated in code but still needs a
+  manual `supabase functions deploy kb` to go live. Card count unchanged (414). Detail in
+  `../dataset-patches/CHANGELOG.md`.
+
 ### v7.8 — Enrich San Rafael + Aidy Grill PdE cards · 2026-07-26
 - Follow-up on the two thinnest-signal cards from v7.7: researched public neighbourhood guides
   (InfoCasas/Puntaweb, Uber barrios guide, Plaza Mayor, Samson) to settle the ambiguous

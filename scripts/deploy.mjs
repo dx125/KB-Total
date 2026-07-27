@@ -35,6 +35,10 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 loadEnv({ path: join(HERE, '..', '.env') }); // single project-root .env
 
 const LOCALES = ['ru', 'en', 'es', 'de'];
+// pt has no raw vendor file — it exists only via the patch layers (overrides/
+// new-cards/faq/questions). Used below ONLY for building translation rows,
+// never for loading locale_<l>.json from the read-only vendor DATASET_DIR.
+const ALL_LOCALES = [...LOCALES, 'pt'];
 
 // --- CLI args ----------------------------------------------------------------
 const args = process.argv.slice(2);
@@ -210,24 +214,33 @@ const topicTrRows = [];
 const subtopicTrRows = [];
 const keywordTrRows = [];
 const cardTrRows = [];
-for (const locale of LOCALES) {
-  const L = locales[locale];
+for (const locale of ALL_LOCALES) {
+  const L = locales[locale] ?? {}; // locales.pt is only lazily created by the patch layers
   for (const [topic_id, v] of Object.entries(L.topics ?? {}))
     topicTrRows.push({ topic_id, locale, title: v.title ?? null, description: v.description ?? null });
-  for (const id of subtopicIds)
-    subtopicTrRows.push({ subtopic_id: id, locale, title: L.subtopics?.[id]?.title ?? null });
+  for (const id of subtopicIds) {
+    const title = L.subtopics?.[id]?.title ?? null;
+    if (locale === 'pt' && title == null) continue; // pt subtopic names aren't authored — fall back to en
+    subtopicTrRows.push({ subtopic_id: id, locale, title });
+  }
   for (const id of keywordIds) {
     const e = L.keywords?.[id];
-    keywordTrRows.push({ keyword_id: id, locale, term: typeof e === 'string' ? e : e?.title ?? null });
+    const term = typeof e === 'string' ? e : e?.title ?? null;
+    if (locale === 'pt' && term == null) continue; // pt keyword synonyms aren't authored — fall back to en
+    keywordTrRows.push({ keyword_id: id, locale, term });
   }
 
   const text = L.cards ?? {};
   for (const c of cards) {
+    const title = text[c.title_i18n_key] ?? null;
+    // pt is only translated for a subset of cards (rent/purchase/locations +
+    // their FAQ) — skip rather than insert a dead all-null row for the rest.
+    if (locale === 'pt' && title == null) continue;
     const kwText = [...new Set((c.keyword_ids ?? []).flatMap((id) => kwForms(L, id)))].join(' ');
     cardTrRows.push({
       card_id: c.card_id,
       locale,
-      title: text[c.title_i18n_key] ?? null,
+      title,
       short_body: text[c.short_body_i18n_key] ?? null,
       body: text[c.body_i18n_key] ?? null,
       search_text: c.search_i18n_key ? text[c.search_i18n_key] ?? null : null,

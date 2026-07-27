@@ -23,7 +23,7 @@
 // =============================================================================
 import { readFileSync, existsSync } from 'node:fs';
 
-const LOCALES = ['ru', 'en', 'es', 'de'];
+const LOCALES = ['ru', 'en', 'es', 'de', 'pt'];
 
 // card.<rest>  ->  cards.<rest>
 const keyBase = (cardId) => 'cards.' + cardId.replace(/^card\./, '');

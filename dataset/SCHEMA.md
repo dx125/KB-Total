@@ -30,11 +30,16 @@ RLS is on for every table with no anon/authenticated grants — only `service_ro
   `first_seen_message_date`, `last_updated_from_message_date`, `source_stats` (jsonb), `version`.
 - **`card_subtopics`** / **`card_keywords`** — link tables.
 
-### Localization (per `(entity, locale)`, locales `ru`/`en`/`es`/`de`)
+### Localization (per `(entity, locale)`, locales `ru`/`en`/`es`/`de`/`pt`)
 - **`topic_translations`** (`title`, `description`), **`subtopic_translations`**, **`keyword_translations`**.
 - **`card_translations`** — `title`, `short_body`, `body`, `search_text`, `keywords_text`,
   `search_vector` (weighted per-locale `tsvector`, filled by trigger). RU is the editorial source;
-  EN/ES/DE fall back to EN per-row at read time.
+  EN/ES/DE/PT fall back to EN per-row at read time.
+- **`pt`** (Brazilian Portuguese, added v7.9) has no raw vendor locale file — it exists only via the
+  patch layers (`card-overrides.json`/`new-cards.json`/`faq.json`/`questions.json`), currently covering
+  the rent/purchase/locations topics + their FAQ. Everywhere else it falls back to EN. See
+  `supabase/migrations/0010_add_pt_locale.sql` for the DB-side gates (`kb_effective_locale`,
+  `kb_regconfig`, `profiles.default_locale`).
 
 ### Search / related context
 - **`search_aliases`** — synonym/cross-lingual expansion (glossary + entity surface forms).
