@@ -3,6 +3,35 @@
 Newest first. Each entry: what changed, why, and the raw dataset version it was authored
 against. See `README.md` for the reproducibility model.
 
+## 2026-07-28 — Correct + expand the Buenos Aires trip card (v8.1)
+
+User fact-check caught a wrong claim in the card added earlier the same day: it said vehicle
+ferries "depart mainly from Colonia (not Montevideo)". Web-verified against multiple independent
+sources (Wikipedia's Buquebus fleet table, Argentine press coverage of the Buquebus fleet, and
+Buquebus's own terminal/embarkation pages) that this is false — Buquebus's two largest ferries,
+the **Francisco** (~950–1,000 passengers, ~135–150 cars) and the **Silvia Ana L** (up to 1,200
+passengers, 220 cars), both run the **direct Montevideo–Buenos Aires crossing** with a vehicle
+hold, several times a day, in addition to the Colonia line. Rewrote the routing claims accordingly
+in all 4 languages (intro paragraph, the "ferry with a car" section, the land-bridge time
+comparison, and the closing recommendation).
+
+While verifying, also researched and added (per user request) fuller insurance detail:
+- **Vehicle insurance**: clarified that the Mercosur "Carta Verde" cross-border certificate is
+  legally mandatory to cross with a car (not just "recognized in Argentina" as originally worded),
+  and that it covers third-party liability only — travelers with their own comprehensive/CASCO
+  coverage should separately confirm it's valid abroad.
+- **Personal travel insurance**: added that since **2025-07-01** (Argentina's Decreto 366/2025),
+  every entering foreigner — including Uruguayan citizens/residents, even for a same-day trip —
+  must hold valid travel medical insurance (emergency care, hospitalization, evacuation/
+  repatriation), checked at border control including the ferry terminals, showable digitally, with
+  entry refusable without it. This applies regardless of which transport option is chosen, so it's
+  in the shared "documents and practical tips" section, not just the car-ferry section.
+- A brief general note on Argentina's historically confusing exchange-rate situation (official vs.
+  street cash rates).
+
+`service.evidence` updated to record the web verification; `service.note` documents the correction.
+No change to card/translation counts (415 cards, content-only fix). Detail in the card body itself.
+
 ## 2026-07-28 — Uruguay → Buenos Aires trip comparison card
 
 Added one new editorial reference card, `card.transport_driving_car.reference.ref_poezdka_v_buenos_ayres`

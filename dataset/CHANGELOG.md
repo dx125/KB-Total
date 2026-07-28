@@ -12,6 +12,16 @@ vendor versions are `kb_dataset_uy <semver>`.
 
 ## Our changes (after taking ownership of the dataset)
 
+### v8.1 — Correct + expand the Buenos Aires trip card · 2026-07-28
+- User fact-check caught a wrong claim from v8.0: vehicle ferries do **not** run only from
+  Colonia — Buquebus's largest ferries (Francisco, Silvia Ana L) run the direct Montevideo–Buenos
+  Aires crossing with a vehicle hold too, several times a day. Corrected in all 4 languages, and
+  used the same research pass to add fuller detail on vehicle insurance (the Mercosur "Carta
+  Verde" is mandatory and liability-only) and Argentina's mandatory travel medical insurance for
+  all entering foreigners (Decreto 366/2025, in effect since 2025-07-01, applies to Uruguayans too,
+  checked at the ferry terminals). Card/translation counts unchanged (415 cards). Detail in
+  `../dataset-patches/CHANGELOG.md`.
+
 ### v8.0 — Uruguay → Buenos Aires trip comparison card · 2026-07-28
 - Added one editorial reference card under `topic.transport_driving_car`: a full comparison of
   getting from Uruguay to Buenos Aires, with and without a car — direct fast ferry vs. bus+ferry via
