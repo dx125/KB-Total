@@ -12,6 +12,17 @@ vendor versions are `kb_dataset_uy <semver>`.
 
 ## Our changes (after taking ownership of the dataset)
 
+### v8.0 — Uruguay → Buenos Aires trip comparison card · 2026-07-28
+- Added one editorial reference card under `topic.transport_driving_car`: a full comparison of
+  getting from Uruguay to Buenos Aires, with and without a car — direct fast ferry vs. bus+ferry via
+  Colonia, the vehicle ferry (which only runs from Colonia), the short Montevideo–Buenos Aires flight,
+  and driving fully overland via the three international bridges (Fray Bentos/Paysandú/Salto).
+  Includes approximate price ranges (explicitly marked as indicative, since fares/schedules change
+  often) and practical notes: documents, the integrated border checkpoint at the ferry terminals,
+  vehicle insurance, cross-border rental-car restrictions, and booking tips. RU source + EN/ES/DE (no
+  `pt` — outside that locale's v7.9 scope, falls back to `en`). Card count 414 → 415. Detail in
+  `../dataset-patches/CHANGELOG.md`.
+
 ### v7.9 — Add Portuguese (pt-BR) as a 5th locale · 2026-07-27
 - Added Brazilian Portuguese end-to-end: deploy-pipeline plumbing (`deploy.mjs` + the `apply-*.mjs`
   patch-layer scripts), a DB migration (`0010_add_pt_locale.sql` — `kb_effective_locale`,

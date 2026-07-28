@@ -3,6 +3,39 @@
 Newest first. Each entry: what changed, why, and the raw dataset version it was authored
 against. See `README.md` for the reproducibility model.
 
+## 2026-07-28 — Uruguay → Buenos Aires trip comparison card
+
+Added one new editorial reference card, `card.transport_driving_car.reference.ref_poezdka_v_buenos_ayres`
+(`new-cards.json`, RU/EN/ES/DE — RU is the editorial source): a full practical comparison of the ways
+to get from Uruguay to Buenos Aires, since none of the existing 21 `transport_driving_car` cards
+covered this cross-border trip. Covers, with and without a car:
+
+- **Ferry** — the direct high-speed Montevideo–Buenos Aires crossing (~2h15) vs. the cheaper
+  bus+ferry-via-Colonia combo (~4–4.5h total); Buquebus vs. its budget competitor Colonia Express.
+- **Vehicle ferry** — car crossings run from Colonia (not Montevideo), arrival-time/customs and limited
+  per-sailing vehicle capacity in high season, plus the separate passenger fare per occupant.
+- **Plane** — the short Montevideo (Carrasco)–Buenos Aires (Aeroparque) hop (~50 min flight, but total
+  door-to-door often comparable to the fast ferry once airport time is added).
+- **Bus** — the overland leg to any of the three river bridges; there is no ferry-free direct
+  Montevideo–Buenos Aires bus route on the short Colonia corridor.
+- **Fully overland by car** — via the Fray Bentos, Paysandú, or Salto bridges: no vehicle-ferry fare
+  or capacity limit, but roughly 8–10h driving vs. ~2.5h to the port + the Colonia crossing; mainly
+  worth it if continuing further into Argentina.
+- Approximate price ranges for each option (explicitly framed as indicative — schedules/fares change
+  with season and advance-purchase, so the card tells the reader to confirm on the carrier's site),
+  plus practical/document notes: Mercosur ID vs. passport requirements, the integrated border-control
+  checkpoint at the ferry terminals, vehicle documents/insurance (`Carta Verde`), cross-border
+  rental-car restrictions, booking-ahead advice, and pet travel.
+
+Tagged with `subtopic.transport_driving_car.reference` (the topic's existing reference-card subtopic,
+already used by its other 5 reference cards) and a mix of previously-unused-but-already-translated
+vendor keywords (`kw.transport`, `kw.perelet`, `kw.avtobusy`) plus 3 new curated tags
+(`kw.curated.buenos_aires`, `kw.curated.parom`, `kw.curated.granica`) for topical search coverage.
+`service.evidence: editorial_general_knowledge` (not chat-grounded — general, well-established public
+travel-planning knowledge for this corridor); `staleness_risk: high` given how often ferry/flight
+prices and schedules change. No `pt` translation — out of the v7.9 Portuguese-locale scope — falls
+back to `en` per the standard locale-fallback design. Card count 414 → 415.
+
 ## 2026-07-27 — Add Portuguese (pt-BR) as a 5th locale
 
 Added Brazilian Portuguese support end-to-end and translated the rent/purchase/locations content
