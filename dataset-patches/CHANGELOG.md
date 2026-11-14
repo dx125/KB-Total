@@ -3,6 +3,45 @@
 Newest first. Each entry: what changed, why, and the raw dataset version it was authored
 against. See `README.md` for the reproducibility model.
 
+## 2026-11-13 — New cards from the post-2026-06-24 chat corpus (v8.3)
+
+Mined the ~27k messages added since the last build (2026-06-24) for information the KB does not
+cover, by term-burst analysis against the card text plus reading the underlying threads, then
+corroborated the time-sensitive facts on the web where possible. Four editorial cards (RU
+authored first, then EN/ES/DE; no `pt` — all are outside the pt-scoped topics) and five FAQ
+answers (four residency, one transport), all `needs_review`/`staleness_risk: high`:
+
+- **`ref_permiso_reingreso`** (+ `faq_residency.q08`) — re-entry permit for `residente en trámite`:
+  online / Migración / Carrasco airport post, **225.60 UI per exit** (confirmed in the Ministerio
+  del Interior residency guide; ~1,490 UYU reported), stamps on exit and return, children, long
+  absences. Official gub.uy trámite requirements checked.
+- **`ref_novaya_seduly`** (+ `faq_residency.q09`) — the new-format cédula issued since 2026-07
+  (DNIC: 8 new security elements, front serial = 2 letters + 6 digits; old cédulas need not be
+  replaced) and the services that initially rejected it (Abitab ID Digital, Prex, Mercado Pago,
+  Santander online, gub.uy higher verification) with workarounds.
+- **`ref_zapis_migraciones`** (+ `faq_residency.q10`) — Migración appointment scarcity in Montevideo
+  vs regional offices, waiting in the country, and Migración's reported refusal of bookings from
+  Russian applicants not yet in Uruguay (quoted reply of 2026-08-03 citing the 2011 visa-waiver
+  agreement). The treaty text/official notice could not be found online — attributed, not asserted.
+- **`ref_obmen_prav_rossiya`** (+ `faq_transport.q09`) — Russian licence exchange: Montevideo now
+  requires a GIBDD certificate with apostille (from 2026-10-21 per chat; consistent with its official
+  guide), plus the Maldonado route (medical, notarised copy + apostille + sworn translation).
+- **`faq_residency.q11_registro_civil_order`** — Registro Civil before/after Migración.
+
+RU texts spell the card as «седула (cédula)» so Cyrillic searches find them (a search for «новая
+седула» found nothing when only the Latin form was used). English searches for the unaccented
+"cedula" still rank weakly — the known platform-wide accent-insensitive-search TODO (`docs/POLISH.md`, I).
+
+Considered and **not** added: the Presidency "proyecto de ley" thread (no content, only "scope
+unknown"), vaccination requirements (no authoritative source in the thread), crypto-card marketing
+forwards (Kolo/Solid/MiniPay — promotional, no community experience), and the bot-generated "Что
+обсуждали участники чата?" digests (contain real names; not used as a source).
+
+`questions.json`: 85 → 90 questions. `build-questions.mjs` gained a small, documented
+`PROBE_OVERRIDES` map for the five new answer-cards — their generic RU title words (e.g.
+"документы", "свидетельства") matched far too many messages (up to 340 vs ~15 real threads), which
+would have put them in the global top 3.
+
 ## 2026-11-13 — Refresh ask_frequency from the updated chat export (v8.2)
 
 Re-fetched the Telegram sources (rent, `russianinuruguay`, `uruguays_chat`, and forum topics

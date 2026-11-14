@@ -50,6 +50,18 @@ const STOP = new Set(
 const QWORDS = ['как', 'где', 'какой', 'какая', 'какие', 'сколько', 'можно ли', 'кто', 'что', 'когда', 'почему', 'зачем', 'нужно ли', 'стоит ли', 'подскажите', 'посоветуйте', 'реально ли', 'есть ли', 'куда', 'подскажете'];
 const isQuestion = (t) => t.includes('?') || QWORDS.some((w) => { const l = t.toLowerCase(); return l.startsWith(w + ' ') || l.includes(' ' + w + ' '); });
 
+// Optional per-card probe override for answer-cards whose RU title is made of generic words
+// (e.g. "документы", "свидетельства") and would otherwise match far too many messages.
+// `terms` are lower-case substrings; `need` = how many must appear (default MIN_HITS rule).
+// Keep this list short — it exists to stop inflated counts, not to hand-tune demand.
+const PROBE_OVERRIDES = {
+  'card.faq_residency.q08_permiso_reingreso': { terms: ['permiso', 'reingreso', 'пермисо', 'реингрес', 'повторный въезд'], need: 2 },
+  'card.faq_residency.q09_new_cedula_format': { terms: ['седул', 'cédula', 'cedula', 'формат', 'образц'], need: 2 },
+  'card.faq_residency.q10_migracion_appointment': { terms: ['запис', 'agenda', 'агенд', 'migraci', 'миграц', 'слот', 'cupos'], need: 2 },
+  'card.faq_residency.q11_registro_civil_order': { terms: ['registro civil', 'регистро сивиль', 'регистро сиви'], need: 1 },
+  'card.faq_transport.q09_licence_exchange_docs': { terms: ['водительск', 'гибдд', 'licencia de conducir', 'обменять права', 'поменять права', 'замена прав', 'обмен прав', 'права на местн'], need: 1 },
+};
+
 function probesFromTitle(title) {
   const toks = (title || '')
     .toLowerCase()
@@ -64,7 +76,11 @@ async function countFrequencies(cards) {
     console.warn(`⚠ messages file not found (${MESSAGES_FILE}); preserving existing ask_frequency values.`);
     return null;
   }
-  const probes = cards.map((c) => ({ id: c.card_id, p: probesFromTitle(c.text?.ru?.title) }));
+  const probes = cards.map((c) => ({
+    id: c.card_id,
+    p: PROBE_OVERRIDES[c.card_id]?.terms ?? probesFromTitle(c.text?.ru?.title),
+    need: PROBE_OVERRIDES[c.card_id]?.need,
+  }));
   const counts = Object.fromEntries(probes.map((x) => [x.id, 0]));
   const rl = readline.createInterface({ input: createReadStream(MESSAGES_FILE), crlfDelay: Infinity });
   let total = 0, q = 0;
@@ -75,9 +91,9 @@ async function countFrequencies(cards) {
     if (!text || text.length < 10 || text.length > 600 || !isQuestion(text)) continue;
     q++;
     const low = text.toLowerCase();
-    for (const { id, p } of probes) {
+    for (const { id, p, need: needOverride } of probes) {
       if (!p.length) continue;
-      const need = Math.min(MIN_HITS, p.length);
+      const need = needOverride ?? Math.min(MIN_HITS, p.length);
       let hits = 0;
       for (const term of p) { if (low.includes(term)) { hits++; if (hits >= need) break; } }
       if (hits >= need) counts[id]++;

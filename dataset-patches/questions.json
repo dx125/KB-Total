@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-14T00:10:12.049Z",
+  "generated_at": "2026-11-14T01:33:50.619Z",
   "source_messages": "D:/Code/MyGitRepos/Settle/tools/telegram-export/exports/general/messages.jsonl",
   "method": "ask_frequency = count of question-like source messages matching >=2 probe terms (1 if a single probe) derived from each answer-card RU title; counts overlap across cards (relative-demand signal). See scripts/build-questions.mjs.",
-  "count": 85,
+  "count": 90,
   "questions": [
     {
       "question_id": "q.faq_banking.q03_what_is_prex",
@@ -82,6 +82,26 @@
         ],
         "de": [
           "Welche Steuern zahlt eine Privatperson in Uruguay?"
+        ]
+      }
+    },
+    {
+      "question_id": "q.faq_residency.q11_registro_civil_order",
+      "answer_card_id": "card.faq_residency.q11_registro_civil_order",
+      "topic_id": "topic.faq_residency",
+      "ask_frequency": 229,
+      "locales": {
+        "ru": [
+          "Когда сдавать свидетельства о рождении и браке в Registro Civil — до или после Migración?"
+        ],
+        "en": [
+          "Should I submit birth/marriage certificates to the Registro Civil before or after Migración?"
+        ],
+        "es": [
+          "¿Debo presentar las partidas de nacimiento y matrimonio en el Registro Civil antes o después de Migración?"
+        ],
+        "de": [
+          "Soll ich Geburts- und Heiratsurkunden vor oder nach Migración beim Registro Civil einreichen?"
         ]
       }
     },
@@ -349,6 +369,26 @@
       }
     },
     {
+      "question_id": "q.faq_transport.q09_licence_exchange_docs",
+      "answer_card_id": "card.faq_transport.q09_licence_exchange_docs",
+      "topic_id": "topic.faq_transport",
+      "ask_frequency": 89,
+      "locales": {
+        "ru": [
+          "Какие документы нужны для обмена российских прав на уругвайские?"
+        ],
+        "en": [
+          "What documents do I need to exchange a Russian driving licence for a Uruguayan one?"
+        ],
+        "es": [
+          "¿Qué documentos necesito para canjear una licencia de conducir rusa por una uruguaya?"
+        ],
+        "de": [
+          "Welche Unterlagen brauche ich, um einen russischen Führerschein in einen uruguayischen umzutauschen?"
+        ]
+      }
+    },
+    {
       "question_id": "q.faq_documents.q03_apostille_validity",
       "answer_card_id": "card.faq_documents.q03_apostille_validity",
       "topic_id": "topic.faq_documents",
@@ -489,6 +529,26 @@
       }
     },
     {
+      "question_id": "q.faq_residency.q10_migracion_appointment",
+      "answer_card_id": "card.faq_residency.q10_migracion_appointment",
+      "topic_id": "topic.faq_residency",
+      "ask_frequency": 76,
+      "locales": {
+        "ru": [
+          "Как записаться в Migración на подачу резиденции и можно ли записываться до приезда в Уругвай?"
+        ],
+        "en": [
+          "How do I book the Migración appointment for residency, and can I book before I arrive in Uruguay?"
+        ],
+        "es": [
+          "¿Cómo me agendo en Migración para presentar la residencia y puedo agendarme antes de llegar a Uruguay?"
+        ],
+        "de": [
+          "Wie buche ich den Migración-Termin für die Aufenthaltserlaubnis, und geht das schon vor der Ankunft in Uruguay?"
+        ]
+      }
+    },
+    {
       "question_id": "q.faq_banking.q08_optimal_card_setup",
       "answer_card_id": "card.faq_banking.q08_optimal_card_setup",
       "topic_id": "topic.faq_banking",
@@ -525,6 +585,46 @@
         ],
         "de": [
           "Wie kaufe ich eine SIM und richte Mobilfunk ein?"
+        ]
+      }
+    },
+    {
+      "question_id": "q.faq_residency.q08_permiso_reingreso",
+      "answer_card_id": "card.faq_residency.q08_permiso_reingreso",
+      "topic_id": "topic.faq_residency",
+      "ask_frequency": 50,
+      "locales": {
+        "ru": [
+          "Можно ли выезжать из Уругвая, пока рассматривается резиденция (permiso de reingreso)?"
+        ],
+        "en": [
+          "Can I leave Uruguay while my residency application is pending (permiso de reingreso)?"
+        ],
+        "es": [
+          "¿Puedo salir de Uruguay mientras se tramita mi residencia (permiso de reingreso)?"
+        ],
+        "de": [
+          "Darf ich Uruguay verlassen, solange mein Aufenthaltsantrag läuft (permiso de reingreso)?"
+        ]
+      }
+    },
+    {
+      "question_id": "q.faq_residency.q09_new_cedula_format",
+      "answer_card_id": "card.faq_residency.q09_new_cedula_format",
+      "topic_id": "topic.faq_residency",
+      "ask_frequency": 46,
+      "locales": {
+        "ru": [
+          "Нужно ли менять старую седулу (cédula) на новый формат и почему новую не принимают некоторые сервисы?"
+        ],
+        "en": [
+          "Do I need to replace my old cédula with the new format, and why do some services reject the new one?"
+        ],
+        "es": [
+          "¿Debo cambiar mi cédula anterior por el nuevo formato y por qué algunos servicios rechazan la nueva?"
+        ],
+        "de": [
+          "Muss ich meine alte cédula gegen das neue Format tauschen, und warum lehnen manche Dienste die neue ab?"
         ]
       }
     },

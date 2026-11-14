@@ -12,6 +12,15 @@ vendor versions are `kb_dataset_uy <semver>`.
 
 ## Our changes (after taking ownership of the dataset)
 
+### v8.3 — New cards from the post-2026-06-24 chat corpus · 2026-11-13
+- +4 editorial cards and +5 FAQ answers (415 → 424 cards, 85 → 90 questions): permiso de reingreso,
+  the new-format cédula and which services reject it, Migración appointment scarcity / filing from
+  abroad (Russian nationals), Russian driving-licence exchange (Montevideo vs Maldonado), and Registro
+  Civil sequencing. RU authored, EN/ES/DE translated; fee/design facts web-corroborated, the rest
+  flagged `needs_review`.
+- `build-questions.mjs`: documented `PROBE_OVERRIDES` for the new answer-cards so generic titles don't
+  inflate `ask_frequency`.
+
 ### v8.2 — Refresh question ask_frequency from the updated chat export · 2026-11-13
 - Re-exported all Telegram sources (now 179,486 general messages) and rebuilt `questions.json`:
   `ask_frequency` changed on 63 of 85 questions (total 3,797 → 4,472); content unchanged.

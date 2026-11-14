@@ -5732,5 +5732,323 @@
       "evidence": "editorial_general_knowledge + web verification of Buquebus vehicle-ferry routing and Argentina entry-insurance requirements (2026-07)",
       "note": "Prices and schedules are indicative and change often with season/booking date — always confirm on the carrier's own site before booking. Corrected 2026-07-28 after user fact-check: Buquebus runs vehicle ferries (Francisco/Silvia Ana L) directly Montevideo–Buenos Aires, not only via Colonia. Also expanded with vehicle-insurance (Carta Verde, liability-only) and Argentina's mandatory travel medical insurance (Decreto 366/2025, in effect since 2025-07-01) detail — confirm current rules before traveling since both areas can change."
     }
+  },
+  {
+    "card_id": "card.residency_cedula_immigration.reference.ref_permiso_reingreso",
+    "topic_id": "topic.residency_cedula_immigration",
+    "content_category": "reference",
+    "card_type": "summary",
+    "visibility": "public",
+    "status": "active",
+    "needs_review": true,
+    "staleness_risk": "high",
+    "sensitivity_level": "medium",
+    "sensitivity_tags": [
+      "legal",
+      "practical"
+    ],
+    "confidence": "medium",
+    "confidence_score": 0.55,
+    "quality_score": 0.6,
+    "review_reasons": [
+      "editorially_authored_card",
+      "rules_change_over_time",
+      "community_reports_not_officially_confirmed"
+    ],
+    "subtopic_ids": [
+      "subtopic.residency_cedula_immigration.reference"
+    ],
+    "keyword_ids": [
+      "kw.curated.migraciones",
+      "kw.curated.cedula",
+      "kw.curated.pravovoy_status"
+    ],
+    "glossary_term_ids": [
+      "term.cedula",
+      "term.migraciones",
+      "term.residencia"
+    ],
+    "entity_ids": [
+      "entity.migraciones",
+      "entity.gubuy"
+    ],
+    "resource_ids": [
+      "resource.entity.migraciones",
+      "resource.entity.gubuy"
+    ],
+    "related_card_ids": [
+      "card.faq_residency.q08_permiso_reingreso",
+      "card.residency_cedula_immigration.reference.ref_podacha_na_rezidenciyu",
+      "card.residency_cedula_immigration.reference.ref_c_dula",
+      "card.residency_cedula_immigration.instruction.kak_podhodit_k_rezidencii_i_c_dula_poshagovo"
+    ],
+    "last_updated_from_message_date": "2026-11-13",
+    "service": {
+      "source_intent": "How does a foreigner with a pending residency application (residente en trámite) leave Uruguay and come back: what the permiso de reingreso is, how/where to get it, cost, stamps, children, long absences.",
+      "kind": "reference",
+      "evidence": "telegram_chat_synthesis (2026-10..11 threads) + web verification of the fee (Ministerio del Interior residency guide, 225.60 UI) and the official gub.uy trámite requirements (2026-11)",
+      "note": "Fee is quoted in UI, so the peso amount drifts with the UI rate (~1,490 UYU reported 2026-11). Airport/online details are community-reported, not an official promise — confirm on gub.uy (trámite \"Permiso de reingreso\") before travelling."
+    },
+    "text": {
+      "ru": {
+        "title": "Permiso de reingreso: как выехать и вернуться, пока резиденция рассматривается",
+        "short": "Если вы подали на резиденцию, но ещё не получили её, для выезда и возвращения нужно разрешение на повторный въезд (permiso de reingreso): 225,60 UI за каждый выезд, его оформляют онлайн, в Migración или на посту в аэропорту.",
+        "body": "Что это\n• Permiso de reingreso — разрешение на повторный въезд для тех, кто уже подал на резиденцию, но ещё её не получил (статус «residente en trámite», седула / cédula en trámite) и хочет выехать из страны и вернуться. Это не виза: оно нужно только на время рассмотрения дела.\n• До подачи, пока вы просто турист, разрешение не нужно: выезжать и въезжать можно по обычным правилам для туристов (90 дней с возможностью продления ещё на 90).\n\nКак оформить\n• Онлайн: на gub.uy есть отдельный trámite «Permiso de reingreso». По официальному описанию нужны загранпаспорт (или проездной документ), cédula «en trámite», заявление/нота; при подаче через представителя — доверенность. После оплаты и принятия заявления Dirección Nacional de Migración присылает разрешение на email.\n• Лично — в офисе Migración.\n• В аэропорту Карраско: по опыту участников, разрешение выдают на миграционном посту до регистрации на рейс — обычно 5–30 минут, если нет очереди. Отдельное заявление и номер рейса не просили, достаточно назвать время вылета. Если прийти за сутки до вылета, могут отправить оформлять в городской офис Migración.\n\nСтоимость\n• 225,60 UI за каждый выезд (по официальным материалам Министерства внутренних дел). В ноябре 2026 участники называли около 1 490 UYU; курс UI меняется, сверяйтесь с актуальной суммой.\n• По онлайн-заявке ссылка на оплату в кабинете может не появляться: участники сообщали, что оплатить можно прямо в Migración. Заявка может «висеть» несколько дней — подавайте заранее.\n\nПри вылете и возвращении\n• Предъявляйте распечатанный permiso вместе с cédula и загранпаспортом: пограничник ставит на нём штамп с датой выезда, а при возвращении — ещё один.\n• Можно ли вылетать с permiso, если cédula ещё нет, а есть только сертификат, подтверждённого ответа нет — уточните в Migración заранее.\n\nДети\n• Если ребёнок с cédula en trámite выезжает вместе с обоими родителями, permiso de menor не нужен, но permiso de reingreso нужен и ему.\n• Если едет только один родитель или другой взрослый, по сообщению участника нужен permiso de menor (запись на gub.uy, второй родитель подписывает его в Migración) и свежее свидетельство о рождении с апостилем. Условия уточняйте заранее.\n\nДолгое отсутствие\n• Чёткого предельного срока отсутствия для residente en trámite участники не называли, но Migración может запросить дополнительные документы или вызвать на уведомление. Следите за почтой и при долгом отъезде рассмотрите доверенность на представителя.\n• Стоимость и порядок могут меняться — сверяйтесь с gub.uy."
+      },
+      "en": {
+        "title": "Permiso de reingreso: leaving and returning while your residency is pending",
+        "short": "If you have applied for residency but do not have it yet, you need a re-entry permit (permiso de reingreso) to leave and come back: 225.60 UI per exit, issued online, at Migración or at the airport post.",
+        "body": "What it is\n• The permiso de reingreso is a re-entry permit for people who have already applied for residency but not received it yet (\"residente en trámite\", cédula en trámite) and want to leave the country and return. It is not a visa: you only need it while your application is being processed.\n• Before you apply, while you are simply a tourist, you do not need it: you enter and leave under the normal tourist rules (90 days, extendable by another 90).\n\nHow to get it\n• Online: gub.uy has a dedicated procedure called \"Permiso de reingreso\". According to the official description you need a passport (or travel document), the \"en trámite\" cédula and a written request; a power of attorney if a representative files for you. After payment and acceptance, the Dirección Nacional de Migración emails the permit to you.\n• In person at a Migración office.\n• At Carrasco airport: community reports say the permit is issued at the migration post before check-in — usually 5–30 minutes when there is no queue. People were not asked for a separate application or the flight number; telling them the departure time was enough. If you come a day before the flight, you may be sent to the city Migración office instead.\n\nCost\n• 225.60 UI per exit (per official Ministry of the Interior material). In November 2026 people quoted about 1,490 UYU; the UI rate changes, so check the current amount.\n• For online applications, members reported that a payment link may not appear in your account and that you can pay directly at Migración. An application can sit for several days, so apply well in advance.\n\nWhen leaving and returning\n• Show the printed permit together with your cédula and passport: the border officer stamps it with the exit date, and again on your return.\n• Whether you can fly with the permit if you have only the certificate and not the cédula yet has no confirmed answer — ask Migración beforehand.\n\nChildren\n• If a child with a cédula en trámite travels with both parents, a permiso de menor is not needed, but the child needs a permiso de reingreso too.\n• If only one parent or another adult travels with the child, one member reported needing a permiso de menor (booked on gub.uy; the other parent signs it at Migración) and a recent birth certificate with an apostille. Confirm the conditions in advance.\n\nLong absences\n• Members did not name a firm maximum absence for a residente en trámite, but Migración may ask for extra documents or summon you. Watch your email and consider a power of attorney for a representative if you will be away long.\n• Fees and procedures change — check gub.uy."
+      },
+      "es": {
+        "title": "Permiso de reingreso: salir y volver mientras se tramita la residencia",
+        "short": "Si solicitó la residencia pero aún no la tiene, necesita el permiso de reingreso para salir y volver: 225,60 UI por cada salida, se tramita en línea, en Migración o en el puesto del aeropuerto.",
+        "body": "Qué es\n• El permiso de reingreso es la autorización para volver a entrar al país de quienes ya solicitaron la residencia pero aún no la recibieron («residente en trámite», cédula en trámite) y quieren salir y regresar. No es una visa: solo hace falta mientras se tramita el expediente.\n• Antes de solicitar la residencia, mientras es solo turista, no lo necesita: entra y sale con las reglas normales de turista (90 días, prorrogables por otros 90).\n\nCómo tramitarlo\n• En línea: gub.uy tiene un trámite específico «Permiso de reingreso». Según la descripción oficial se necesitan pasaporte (o documento de viaje), la cédula «en trámite» y una nota; carta poder si lo gestiona un representante. Tras el pago y la aceptación, la Dirección Nacional de Migración envía el permiso por correo electrónico.\n• En persona, en una oficina de Migración.\n• En el aeropuerto de Carrasco: según la comunidad, el permiso se emite en el puesto migratorio antes del check-in, normalmente en 5–30 minutos si no hay cola. No pidieron una solicitud aparte ni el número de vuelo; bastó decir la hora de salida. Si se llega un día antes del vuelo, pueden derivar a la oficina de Migración de la ciudad.\n\nCosto\n• 225,60 UI por cada salida (según material oficial del Ministerio del Interior). En noviembre de 2026 se mencionaban unos 1.490 pesos; el valor de la UI cambia, verifique el monto actual.\n• En las solicitudes en línea, integrantes del chat informaron que puede no aparecer un enlace de pago en la cuenta y que se puede pagar directamente en Migración. La solicitud puede demorar varios días, así que presente con anticipación.\n\nAl salir y al volver\n• Presente el permiso impreso junto con la cédula y el pasaporte: el funcionario de frontera le pone un sello con la fecha de salida y otro al regresar.\n• Si se puede volar con el permiso teniendo solo el certificado y todavía no la cédula, no hay respuesta confirmada: consulte antes en Migración.\n\nNiños\n• Si un menor con cédula en trámite viaja con ambos padres, no hace falta permiso de menor, pero el menor también necesita permiso de reingreso.\n• Si viaja solo uno de los padres u otro adulto, un integrante informó que hace falta permiso de menor (se agenda en gub.uy; el otro progenitor lo firma en Migración) y una partida de nacimiento reciente con apostilla. Confirme las condiciones con anticipación.\n\nAusencias largas\n• No se mencionó un plazo máximo firme de ausencia para un residente en trámite, pero Migración puede pedir documentos adicionales o citarlo. Revise su correo y, si va a estar fuera mucho tiempo, considere una carta poder para un representante.\n• Costos y procedimientos cambian: verifique en gub.uy."
+      },
+      "de": {
+        "title": "Permiso de reingreso: Aus- und Wiedereinreise, solange die Aufenthaltserlaubnis läuft",
+        "short": "Wer eine Aufenthaltserlaubnis beantragt, aber noch nicht erhalten hat, braucht zum Aus- und Wiedereinreisen die Wiedereinreisegenehmigung (permiso de reingreso): 225,60 UI pro Ausreise, online, bei Migración oder am Flughafenschalter.",
+        "body": "Was es ist\n• Das permiso de reingreso ist eine Wiedereinreisegenehmigung für Personen, die die Aufenthaltserlaubnis bereits beantragt, aber noch nicht erhalten haben („residente en trámite“, cédula en trámite) und aus- und wieder einreisen wollen. Es ist kein Visum: Man braucht es nur, solange der Antrag bearbeitet wird.\n• Vor der Antragstellung, solange man nur Tourist ist, braucht man es nicht: Ein- und Ausreise laufen nach den normalen Touristenregeln (90 Tage, um weitere 90 verlängerbar).\n\nSo bekommt man es\n• Online: gub.uy bietet dafür ein eigenes Verfahren „Permiso de reingreso“. Laut offizieller Beschreibung braucht man Reisepass (oder Reisedokument), die cédula „en trámite“ und ein formloses Gesuch; bei Antragstellung durch einen Vertreter eine Vollmacht. Nach Zahlung und Annahme schickt die Dirección Nacional de Migración die Genehmigung per E-Mail.\n• Persönlich in einem Büro der Migración.\n• Am Flughafen Carrasco: Nach Berichten aus der Community wird die Genehmigung am Migrationsschalter vor dem Check-in ausgestellt – meist in 5–30 Minuten, wenn keine Schlange ist. Ein separater Antrag oder die Flugnummer wurden nicht verlangt; es genügte, die Abflugzeit zu nennen. Wer erst einen Tag vor dem Flug kommt, wird möglicherweise ins städtische Migración-Büro geschickt.\n\nKosten\n• 225,60 UI pro Ausreise (laut offiziellen Unterlagen des Innenministeriums). Im November 2026 wurden etwa 1.490 UYU genannt; der UI-Kurs ändert sich, den aktuellen Betrag bitte prüfen.\n• Bei Online-Anträgen berichteten Mitglieder, dass im Konto möglicherweise kein Zahlungslink erscheint und man direkt bei Migración zahlen kann. Ein Antrag kann mehrere Tage liegen – also rechtzeitig stellen.\n\nBei Ausreise und Rückkehr\n• Die ausgedruckte Genehmigung zusammen mit cédula und Reisepass vorzeigen: Der Grenzbeamte stempelt sie mit dem Ausreisedatum und bei der Rückkehr noch einmal.\n• Ob man mit der Genehmigung fliegen kann, wenn man erst das Zertifikat und noch keine cédula hat, ist nicht bestätigt – vorher bei Migración nachfragen.\n\nKinder\n• Reist ein Kind mit cédula en trámite mit beiden Eltern, ist kein permiso de menor nötig, aber auch das Kind braucht ein permiso de reingreso.\n• Reist nur ein Elternteil oder eine andere erwachsene Person mit, braucht man laut einem Mitglied ein permiso de menor (Termin über gub.uy; der andere Elternteil unterschreibt es bei Migración) und eine aktuelle Geburtsurkunde mit Apostille. Bedingungen vorab klären.\n\nLange Abwesenheit\n• Eine feste Höchstdauer der Abwesenheit für einen residente en trámite wurde nicht genannt, aber Migración kann zusätzliche Unterlagen verlangen oder vorladen. E-Mails im Blick behalten und bei langer Reise eine Vollmacht für einen Vertreter erwägen.\n• Gebühren und Abläufe ändern sich – auf gub.uy prüfen."
+      }
+    }
+  },
+  {
+    "card_id": "card.residency_cedula_immigration.reference.ref_novaya_seduly",
+    "topic_id": "topic.residency_cedula_immigration",
+    "content_category": "reference",
+    "card_type": "summary",
+    "visibility": "public",
+    "status": "active",
+    "needs_review": true,
+    "staleness_risk": "high",
+    "sensitivity_level": "medium",
+    "sensitivity_tags": [
+      "practical",
+      "legal"
+    ],
+    "confidence": "medium",
+    "confidence_score": 0.55,
+    "quality_score": 0.6,
+    "review_reasons": [
+      "editorially_authored_card",
+      "rules_change_over_time",
+      "community_reports_not_officially_confirmed"
+    ],
+    "subtopic_ids": [
+      "subtopic.residency_cedula_immigration.reference"
+    ],
+    "keyword_ids": [
+      "kw.curated.cedula",
+      "kw.curated.dokument",
+      "kw.curated.karta"
+    ],
+    "glossary_term_ids": [
+      "term.cedula",
+      "term.dnic",
+      "term.gubuy"
+    ],
+    "entity_ids": [
+      "entity.dnic",
+      "entity.abitab",
+      "entity.antel",
+      "entity.gubuy"
+    ],
+    "resource_ids": [
+      "resource.entity.dnic",
+      "resource.entity.abitab",
+      "resource.entity.antel",
+      "resource.entity.gubuy"
+    ],
+    "related_card_ids": [
+      "card.faq_residency.q09_new_cedula_format",
+      "card.residency_cedula_immigration.reference.ref_c_dula",
+      "card.bank_accounts_cards.reference.bank_prex"
+    ],
+    "last_updated_from_message_date": "2026-11-13",
+    "service": {
+      "source_intent": "What changed with the new-format Uruguayan cédula issued since July 2026 and which services (Abitab ID Digital, Prex, Mercado Pago, Santander, gub.uy) had trouble accepting it, with workarounds.",
+      "kind": "reference",
+      "evidence": "telegram_chat_synthesis (2026-07..10 threads) + web verification: DNIC announced the new design (8 security elements; front serial = 2 letters + 6 digits; existing valid cédulas need not be renewed)",
+      "note": "Compatibility problems were reported July–October 2026 and are expected to be fixed over time (\"in a couple of months\"). The missing back code is community/DNIC-explained, not confirmed in the official release — re-check before relying on any workaround."
+    },
+    "text": {
+      "ru": {
+        "title": "Седула (cédula) нового образца: что изменилось и где её пока не принимают",
+        "short": "С июля 2026 DNIC выдаёт седулу (cédula) нового формата; старые менять не нужно. На обороте нет прежнего 6-значного кода, из-за чего часть сервисов (Abitab ID Digital, Prex, Mercado Pago, gub.uy) сначала её не принимала — есть обходные пути.",
+        "body": "Что изменилось\n• С июля 2026 Dirección Nacional de Identificación Civil (DNIC) выдаёт седулу (cédula) нового дизайна/формата: официально — новые элементы защиты (8 штук) и серийный номер на лицевой стороне из 8 символов (2 буквы и 6 цифр).\n• Действующие старые cédula менять не нужно — менять их, пока не потеряли и не истёк срок, не требуется. По сообщениям участников, с середины июля отделения DNIC постепенно переходят на новый формат, и старый там уже не выдают.\n• На обороте новой cédula нет прежнего 6-символьного кода: по объяснению DNIC, его заменяет номер на лицевой стороне.\n\nГде возникали проблемы (по сообщениям июля–октября 2026)\n• Abitab ID Digital: онлайн-регистрация не принимала новую cédula; в июле в отделениях Abitab сотрудники сначала не знали, что делать, затем научились создавать ID Digital вручную после проверки личности (активация через 30–60 минут).\n• Prex и Mercado Pago: в июле не принимали cédula нового формата; в августе в Mercado Pago проверка проходила лишь после многих попыток сменить ракурс, особенно для обратной стороны.\n• Santander (онлайн): в августе требовал код с оборота, которого на новой cédula нет.\n• gub.uy: повышенный уровень верификации с новой cédula давал ошибки (сообщения до конца октября).\n\nЧто делать\n• Личный визит работает лучше онлайна: по сообщениям участников, в банках и отделениях счёт на cédula нового формата при личном присутствии открывают без проблем.\n• Для повышенного уровня на gub.uy участники называли три пути: считыватель (ридер) для cédula; Abitab ID Digital с подтверждением личности в любом отделении Abitab; TuID с подтверждением в офисе Antel.\n• Если вам не нужно срочно получать новую cédula (старая не потеряна и срок не истёк), торопиться с обменом не обязательно.\n• Участники ожидают, что сервисы со временем обновятся; ситуация меняется быстро — проверяйте актуальность перед визитом."
+      },
+      "en": {
+        "title": "The new-format cédula: what changed and where it still causes trouble",
+        "short": "Since July 2026 the DNIC issues a redesigned cédula; old ones do not need replacing. The back no longer has the old 6-character code, so some services (Abitab ID Digital, Prex, Mercado Pago, gub.uy) initially rejected it — there are workarounds.",
+        "body": "What changed\n• Since July 2026 the Dirección Nacional de Identificación Civil (DNIC) has been issuing a redesigned cédula: officially it adds new security features (8 of them) and a serial number on the front of 8 characters (2 letters and 6 digits).\n• Valid old cédulas do not need to be replaced — there is no need to swap one unless it is lost or due for renewal. Members report that from mid-July DNIC offices are moving to the new format one by one and no longer issue the old one.\n• The back of the new cédula has no 6-character code any more: according to DNIC's explanation, the number on the front replaces it.\n\nWhere problems appeared (reports July–October 2026)\n• Abitab ID Digital: online registration rejected the new cédula; in July Abitab staff at first did not know what to do, then learned to create an ID Digital manually after an identity check (activation after 30–60 minutes).\n• Prex and Mercado Pago: in July they did not accept the new-format cédula; in August Mercado Pago's check only passed after many attempts at changing the camera angle, especially for the back.\n• Santander (online): in August it asked for the code on the back, which the new cédula does not have.\n• gub.uy: the higher verification level with the new cédula gave errors (reports until late October).\n\nWhat to do\n• Going in person works better than online: members report that banks and branches open accounts on a new-format cédula without problems when you are there.\n• For the higher level on gub.uy, members named three routes: a card reader for the cédula; Abitab ID Digital with identity confirmation at any Abitab branch; or TuID with confirmation at an Antel office.\n• If you do not urgently need a new cédula (the old one is not lost and not expired), there is no need to rush to exchange it.\n• Members expect services to update over time; the situation changes quickly — re-check before you go."
+      },
+      "es": {
+        "title": "La cédula de nuevo formato: qué cambió y dónde todavía da problemas",
+        "short": "Desde julio de 2026 la DNIC emite una cédula de nuevo diseño; las anteriores no hace falta cambiarlas. El dorso ya no tiene el código de 6 caracteres, por lo que algunos servicios (Abitab ID Digital, Prex, Mercado Pago, gub.uy) al principio no la aceptaban: hay alternativas.",
+        "body": "Qué cambió\n• Desde julio de 2026 la Dirección Nacional de Identificación Civil (DNIC) emite una cédula de nuevo diseño: oficialmente suma nuevos elementos de seguridad (8) y un número de serie en el frente de 8 caracteres (2 letras y 6 números).\n• Las cédulas anteriores vigentes no hace falta cambiarlas: no es necesario canjearlas salvo pérdida o vencimiento. Según integrantes del chat, desde mediados de julio las oficinas de la DNIC pasan una a una al nuevo formato y ya no entregan el anterior.\n• El dorso de la nueva cédula ya no tiene el código de 6 caracteres: según explicó la DNIC, lo reemplaza el número del frente.\n\nDónde hubo problemas (reportes de julio a octubre de 2026)\n• Abitab ID Digital: el registro en línea rechazaba la nueva cédula; en julio el personal de Abitab al principio no sabía qué hacer y luego aprendió a crear el ID Digital manualmente tras verificar la identidad (se activa a los 30–60 minutos).\n• Prex y Mercado Pago: en julio no aceptaban la cédula de nuevo formato; en agosto la verificación de Mercado Pago solo pasó tras muchos intentos cambiando el ángulo, sobre todo en el dorso.\n• Santander (en línea): en agosto pedía el código del dorso, que la nueva cédula no tiene.\n• gub.uy: el nivel de verificación avanzado con la nueva cédula daba errores (reportes hasta fines de octubre).\n\nQué hacer\n• Ir en persona funciona mejor que en línea: según integrantes del chat, bancos y sucursales abren cuentas con la cédula de nuevo formato sin problemas cuando uno está presente.\n• Para el nivel avanzado de gub.uy se mencionaron tres vías: un lector de cédula; Abitab ID Digital con confirmación de identidad en cualquier sucursal de Abitab; o TuID con confirmación en una oficina de Antel.\n• Si no necesita con urgencia una cédula nueva (la anterior no se perdió ni venció), no hay apuro en canjearla.\n• Se espera que los servicios se actualicen con el tiempo; la situación cambia rápido: verifique antes de ir."
+      },
+      "de": {
+        "title": "Die neue cédula: was sich geändert hat und wo sie noch Probleme macht",
+        "short": "Seit Juli 2026 stellt die DNIC eine neu gestaltete cédula aus; alte müssen nicht getauscht werden. Auf der Rückseite fehlt der frühere 6-stellige Code, weshalb einige Dienste (Abitab ID Digital, Prex, Mercado Pago, gub.uy) sie zunächst ablehnten – es gibt Umwege.",
+        "body": "Was sich geändert hat\n• Seit Juli 2026 stellt die Dirección Nacional de Identificación Civil (DNIC) eine neu gestaltete cédula aus: offiziell mit neuen Sicherheitsmerkmalen (8) und einer Seriennummer auf der Vorderseite mit 8 Zeichen (2 Buchstaben und 6 Ziffern).\n• Gültige alte cédulas müssen nicht ersetzt werden – ein Tausch ist nur bei Verlust oder Ablauf nötig. Mitglieder berichten, dass die DNIC-Stellen seit Mitte Juli nach und nach auf das neue Format umstellen und das alte nicht mehr ausgeben.\n• Auf der Rückseite der neuen cédula gibt es den früheren 6-stelligen Code nicht mehr: Laut Erklärung der DNIC ersetzt ihn die Nummer auf der Vorderseite.\n\nWo es Probleme gab (Berichte Juli bis Oktober 2026)\n• Abitab ID Digital: Die Online-Registrierung lehnte die neue cédula ab; im Juli wusste das Abitab-Personal zunächst nicht weiter, lernte dann aber, die ID Digital nach einer Identitätsprüfung manuell anzulegen (Aktivierung nach 30–60 Minuten).\n• Prex und Mercado Pago: Im Juli akzeptierten sie die cédula im neuen Format nicht; im August bestand sie die Prüfung bei Mercado Pago erst nach vielen Versuchen mit wechselndem Kamerawinkel, besonders bei der Rückseite.\n• Santander (online): verlangte im August den Code von der Rückseite, den die neue cédula nicht hat.\n• gub.uy: Die höhere Verifizierungsstufe mit der neuen cédula lieferte Fehler (Berichte bis Ende Oktober).\n\nWas tun\n• Persönlich funktioniert besser als online: Laut Mitgliedern eröffnen Banken und Filialen Konten mit der neuen cédula problemlos, wenn man vor Ort ist.\n• Für die höhere Stufe bei gub.uy wurden drei Wege genannt: ein Kartenleser für die cédula; Abitab ID Digital mit Identitätsbestätigung in einer beliebigen Abitab-Filiale; oder TuID mit Bestätigung in einem Antel-Büro.\n• Wenn Sie keine neue cédula dringend brauchen (die alte ist nicht verloren und nicht abgelaufen), müssen Sie nicht eilig tauschen.\n• Mitglieder erwarten, dass die Dienste mit der Zeit nachziehen; die Lage ändert sich schnell – vor dem Besuch erneut prüfen."
+      }
+    }
+  },
+  {
+    "card_id": "card.residency_cedula_immigration.reference.ref_zapis_migraciones",
+    "topic_id": "topic.residency_cedula_immigration",
+    "content_category": "reference",
+    "card_type": "summary",
+    "visibility": "public",
+    "status": "active",
+    "needs_review": true,
+    "staleness_risk": "high",
+    "sensitivity_level": "medium",
+    "sensitivity_tags": [
+      "legal",
+      "practical"
+    ],
+    "confidence": "medium",
+    "confidence_score": 0.55,
+    "quality_score": 0.6,
+    "review_reasons": [
+      "editorially_authored_card",
+      "rules_change_over_time",
+      "community_reports_not_officially_confirmed"
+    ],
+    "subtopic_ids": [
+      "subtopic.residency_cedula_immigration.reference"
+    ],
+    "keyword_ids": [
+      "kw.curated.migraciones",
+      "kw.curated.cedula",
+      "kw.curated.pravovoy_status"
+    ],
+    "glossary_term_ids": [
+      "term.migraciones",
+      "term.residencia",
+      "term.cedula"
+    ],
+    "entity_ids": [
+      "entity.migraciones",
+      "entity.gubuy"
+    ],
+    "resource_ids": [
+      "resource.entity.migraciones",
+      "resource.entity.gubuy"
+    ],
+    "related_card_ids": [
+      "card.faq_residency.q10_migracion_appointment",
+      "card.faq_residency.q03_first_cedula_wait",
+      "card.residency_cedula_immigration.reference.ref_podacha_na_rezidenciyu",
+      "card.residency_cedula_immigration.instruction.kak_podhodit_k_rezidencii_i_c_dula_poshagovo"
+    ],
+    "last_updated_from_message_date": "2026-11-13",
+    "service": {
+      "source_intent": "How booking the Migración residency-filing appointment works in practice in late 2026: scarce Montevideo slots, regional offices, waiting in the country, and the reported refusal of bookings from applicants who are abroad (Russian nationals, citing the 2011 visa-waiver agreement).",
+      "kind": "reference",
+      "evidence": "telegram_chat_synthesis (2026-07..11 threads, incl. a Migración reply quoted verbatim on 2026-08-03 and slot-monitoring posts); the treaty text itself and any official Migración notice were not found online",
+      "note": "Slot availability changes daily and the abroad-applicant rule is known only from a quoted Migración reply — verify with Migración/gub.uy before booking travel around it. The \"wait in the country on tourist status\" point is peer advice, not an official statement."
+    },
+    "text": {
+      "ru": {
+        "title": "Запись в Migración на подачу резиденции: дефицит слотов и подача из-за границы",
+        "short": "В конце 2026 записи в Migración в Монтевидео расписаны на месяцы вперёд, свободные слоты чаще в региональных офисах; кроме того, Migración отклоняет запись, если заявитель-россиянин ещё не въехал в Уругвай.",
+        "body": "Как устроена запись\n• Подача на резиденцию идёт по предварительной записи (agenda) в Migración — онлайн, на выбранный офис и время.\n• Временная седула (cédula) выдаётся только после визита в Migración: по сообщениям участников, получить её раньше нельзя.\n\nСлоты в 2026 году\n• По сообщениям августа–ноября 2026, в центральном офисе Монтевидео свободных слотов часто нет вовсе; ближайшие даты — на месяцы вперёд. Участники ловят отмены, отслеживая слоты круглосуточно или через ботов-мониторинги в чате.\n• Свободные слоты чаще встречаются в региональных офисах: Колония, Пириаполис, Фрай-Бентос, Артигас, Кармело, Дурасно, Мальдонадо. Запись в региональный офис означает, что подавать документы вам придётся именно там. Пример: в середине ноября 2026 ближайшие свободные даты в Колонии были в апреле 2027 года, в Пириаполисе — в декабре–январе.\n• Помните, что ловля слотов сотрудники Migración замечают; не стоит записываться и массово отменять записи.\n\nНужно ли ждать в стране и что с туристическим сроком\n• Участники чата советовали спокойно жить в Уругвае в ожидании визита и не продлевать туристическое пребывание отдельно. Это мнение участников, а не официальное разъяснение: формально безвизовый срок — 90 дней (с продлением ещё на 90), поэтому при долгом ожидании уточните в Migración.\n• Если уезжать из страны после подачи, нужен permiso de reingreso (отдельная карточка).\n\nПодача из-за границы: россияне\n• 3 августа 2026 в чате опубликовали ответ Migración на отклонённую заявку на запись: заявку не принимают, если заявитель ещё не въехал в Уругвай. Основание — соглашение от 26 сентября 2011 года между Уругваем и Россией об отмене визовых требований: по его статье 1 граждане, желающие остаться или проживать более 90 дней либо работать, должны оформить соответствующую визу в соответствии с законодательством страны въезда.\n• Практический вывод для россиян: запись на подачу резиденции оформляйте, уже находясь в Уругвае. Для граждан других стран это правило в чате не подтверждалось.\n• Текст соглашения и официальное разъяснение Migración мы не нашли в открытых источниках; ориентируйтесь на актуальный ответ Migración."
+      },
+      "en": {
+        "title": "Booking the Migración residency-filing appointment: scarce slots and applying from abroad",
+        "short": "In late 2026 the Migración appointments in Montevideo are booked months ahead and free slots are more often found at regional offices; also, Migración rejects bookings from Russian applicants who have not yet entered Uruguay.",
+        "body": "How booking works\n• Filing for residency is by prior appointment (agenda) at Migración — online, for a chosen office and time.\n• The temporary cédula is only issued after your visit to Migración: according to members, you cannot get it earlier.\n\nSlots in 2026\n• According to reports from August–November 2026, the central Montevideo office often has no free slots at all; the nearest dates are months away. People catch cancellations by watching slots around the clock or through slot-monitoring bots in the chat.\n• Free slots are more often found at regional offices: Colonia, Piriápolis, Fray Bentos, Artigas, Carmelo, Durazno, Maldonado. Booking a regional office means you must file your documents there. Example: in mid-November 2026 the nearest free dates in Colonia were in April 2027, in Piriápolis in December–January.\n• Note that Migración staff notice slot-hunting; avoid booking and mass-cancelling appointments.\n\nDo you have to wait in the country, and what about the tourist stay\n• Chat members advised simply living in Uruguay while waiting for the visit, without separately extending the tourist stay. This is members' opinion, not an official statement: formally the visa-free period is 90 days (extendable by another 90), so if you will wait long, check with Migración.\n• If you leave the country after filing, you need a permiso de reingreso (separate card).\n\nApplying from abroad: Russian nationals\n• On 3 August 2026 a Migración reply to a rejected appointment request was posted in the chat: the request is not accepted if the applicant has not yet entered Uruguay. The stated basis is the 26 September 2011 agreement between Uruguay and Russia on visa exemption: under its Article 1, nationals who wish to stay or reside more than 90 days, or to work, must obtain the corresponding visa under the law of the entry state.\n• Practical takeaway for Russians: book the residency-filing appointment only once you are already in Uruguay. The chat did not confirm the same rule for other nationalities.\n• We could not find the agreement text or an official Migración notice in open sources; rely on a current Migración reply."
+      },
+      "es": {
+        "title": "Agenda en Migración para presentar la residencia: pocos cupos y solicitud desde el exterior",
+        "short": "A fines de 2026 las agendas de Migración en Montevideo están ocupadas por meses y los cupos libres aparecen más en oficinas del interior; además, Migración rechaza agendas de solicitantes rusos que aún no ingresaron a Uruguay.",
+        "body": "Cómo funciona la agenda\n• La presentación de la residencia se hace con agenda previa en Migración: en línea, para una oficina y horario elegidos.\n• La cédula provisoria se entrega solo después de la visita a Migración: según integrantes del chat, no se puede obtener antes.\n\nCupos en 2026\n• Según reportes de agosto a noviembre de 2026, en la oficina central de Montevideo muchas veces no hay cupos libres; las fechas más próximas están a meses. La gente aprovecha cancelaciones vigilando los cupos todo el día o mediante bots de monitoreo en el chat.\n• Los cupos libres aparecen más en oficinas del interior: Colonia, Piriápolis, Fray Bentos, Artigas, Carmelo, Durazno, Maldonado. Agendarse en una oficina del interior implica presentar los documentos allí. Ejemplo: a mediados de noviembre de 2026 las fechas libres más cercanas en Colonia eran en abril de 2027, y en Piriápolis en diciembre–enero.\n• Tenga en cuenta que el personal de Migración nota la caza de cupos; evite agendar y cancelar en masa.\n\n¿Hay que esperar en el país? ¿Y el plazo de turista?\n• Integrantes del chat aconsejaron vivir tranquilamente en Uruguay hasta la visita, sin prorrogar aparte la estadía turística. Es una opinión de integrantes, no una declaración oficial: formalmente el plazo sin visa es de 90 días (prorrogable por otros 90), así que si la espera es larga consulte en Migración.\n• Si sale del país después de presentar, necesita permiso de reingreso (ficha aparte).\n\nSolicitud desde el exterior: nacionales de Rusia\n• El 3 de agosto de 2026 se publicó en el chat una respuesta de Migración a una solicitud de agenda rechazada: no se acepta si el solicitante aún no ingresó a Uruguay. La base indicada es el acuerdo del 26 de setiembre de 2011 entre Uruguay y Rusia sobre exoneración de visa: según su artículo 1, quienes deseen permanecer o residir más de 90 días, o trabajar, deben gestionar el visado correspondiente conforme a la legislación del Estado de entrada.\n• Conclusión práctica para rusos: agéndese para presentar la residencia solo cuando ya esté en Uruguay. El chat no confirmó la misma regla para otras nacionalidades.\n• No encontramos el texto del acuerdo ni un comunicado oficial de Migración en fuentes abiertas; guíese por una respuesta vigente de Migración."
+      },
+      "de": {
+        "title": "Termin bei Migración für den Aufenthaltsantrag: knappe Slots und Antrag aus dem Ausland",
+        "short": "Ende 2026 sind die Termine bei Migración in Montevideo monatelang ausgebucht, freie Slots gibt es eher in regionalen Büros; außerdem lehnt Migración Terminanfragen russischer Antragsteller ab, die noch nicht nach Uruguay eingereist sind.",
+        "body": "So funktioniert die Terminbuchung\n• Der Aufenthaltsantrag wird mit vorheriger Terminbuchung (agenda) bei Migración gestellt – online, für ein gewähltes Büro und eine Uhrzeit.\n• Die vorläufige cédula wird erst nach dem Besuch bei Migración ausgestellt: Laut Mitgliedern ist sie nicht früher zu bekommen.\n\nSlots im Jahr 2026\n• Berichten von August bis November 2026 zufolge hat das zentrale Büro in Montevideo oft gar keine freien Slots; die nächsten Termine liegen Monate entfernt. Man fängt Stornierungen ab, indem man die Slots rund um die Uhr beobachtet oder über Slot-Monitoring-Bots im Chat.\n• Freie Slots gibt es eher in regionalen Büros: Colonia, Piriápolis, Fray Bentos, Artigas, Carmelo, Durazno, Maldonado. Ein Termin in einem regionalen Büro heißt, dass Sie die Unterlagen dort einreichen müssen. Beispiel: Mitte November 2026 lagen die nächsten freien Termine in Colonia im April 2027, in Piriápolis im Dezember–Januar.\n• Beachten Sie, dass Migración-Mitarbeiter Slot-Jagd bemerken; vermeiden Sie Massenbuchungen und -stornierungen.\n\nMuss man im Land warten, und was ist mit dem Touristenaufenthalt?\n• Chat-Mitglieder rieten, einfach in Uruguay zu leben und auf den Termin zu warten, ohne den Touristenaufenthalt gesondert zu verlängern. Das ist die Meinung von Mitgliedern, keine offizielle Aussage: Formal beträgt die visumfreie Zeit 90 Tage (um weitere 90 verlängerbar); bei langer Wartezeit also bei Migración nachfragen.\n• Wer nach der Antragstellung ausreist, braucht ein permiso de reingreso (eigene Karte).\n\nAntrag aus dem Ausland: russische Staatsangehörige\n• Am 3. August 2026 wurde im Chat eine Antwort von Migración auf eine abgelehnte Terminanfrage gepostet: Die Anfrage wird nicht angenommen, wenn der Antragsteller noch nicht nach Uruguay eingereist ist. Als Grundlage wird das Abkommen vom 26. September 2011 zwischen Uruguay und Russland über die Befreiung von der Visumpflicht genannt: Nach Artikel 1 müssen Staatsangehörige, die länger als 90 Tage bleiben oder wohnen oder arbeiten wollen, das entsprechende Visum nach dem Recht des Einreisestaats einholen.\n• Praktische Folgerung für Russen: Buchen Sie den Termin für den Aufenthaltsantrag erst, wenn Sie bereits in Uruguay sind. Für andere Nationalitäten wurde dieselbe Regel im Chat nicht bestätigt.\n• Den Abkommenstext oder eine offizielle Migración-Mitteilung haben wir in offenen Quellen nicht gefunden; verlassen Sie sich auf eine aktuelle Auskunft von Migración."
+      }
+    }
+  },
+  {
+    "card_id": "card.transport_driving_car.reference.ref_obmen_prav_rossiya",
+    "topic_id": "topic.transport_driving_car",
+    "content_category": "reference",
+    "card_type": "summary",
+    "visibility": "public",
+    "status": "active",
+    "needs_review": true,
+    "staleness_risk": "high",
+    "sensitivity_level": "medium",
+    "sensitivity_tags": [
+      "legal",
+      "practical"
+    ],
+    "confidence": "medium",
+    "confidence_score": 0.55,
+    "quality_score": 0.6,
+    "review_reasons": [
+      "editorially_authored_card",
+      "rules_change_over_time",
+      "community_reports_not_officially_confirmed"
+    ],
+    "subtopic_ids": [
+      "subtopic.transport_driving_car.reference"
+    ],
+    "keyword_ids": [
+      "kw.curated.voditelskie_prava",
+      "kw.curated.prava",
+      "kw.curated.apostil",
+      "kw.curated.spravka",
+      "kw.curated.prisyazhnye_perevody"
+    ],
+    "glossary_term_ids": [
+      "term.apostilla"
+    ],
+    "entity_ids": [
+      "entity.intendencia"
+    ],
+    "resource_ids": [
+      "resource.entity.intendencia"
+    ],
+    "related_card_ids": [
+      "card.faq_transport.q01_driving_licence",
+      "card.faq_transport.q09_licence_exchange_docs",
+      "card.transport_driving_car.reference.ref_voditelskie_prava",
+      "card.documents_apostille_translation.reference.ref_apostili",
+      "card.documents_apostille_translation.reference.ref_prisyazhnye_perevody"
+    ],
+    "last_updated_from_message_date": "2026-11-13",
+    "service": {
+      "source_intent": "Exchanging a Russian driving licence for a Uruguayan one in autumn 2026: what Montevideo now demands (GIBDD certificate with apostille), how to get it, and the Maldonado route (medical check, notarised copy with apostille + sworn translation).",
+      "kind": "reference",
+      "evidence": "telegram_chat_synthesis (2026-10..11 threads) + web check: Montevideo's official guide asks for a certificate of licence records from the issuing authority, legalised, for countries without an exchange agreement",
+      "note": "Rules differ between departments and were changing in Oct–Nov 2026 (Montevideo stopped accepting notarised copies on 2026-10-21 per chat reports). Fees, clinics and processing times are community-reported; confirm with the chosen Intendencia before ordering documents in Russia."
+    },
+    "text": {
+      "ru": {
+        "title": "Обмен российских водительских прав на уругвайские: Монтевидео и Мальдонадо (осень 2026)",
+        "short": "С 21 октября 2026 Intendencia de Montevideo, по сообщениям участников, требует справку ГИБДД с апостилем вместо нотариальной копии прав; в Мальдонадо в октябре принимали нотариальную копию прав с апостилем и переводом.",
+        "body": "Главное\n• Права обменивает интендансия вашего департамента, и правила у них разные и меняются. Выбирайте офис до того, как заказывать документы в России.\n• По сообщениям участников, 21 октября 2026 Intendencia de Montevideo перестала принимать нотариальные копии российских прав с апостилем и стала требовать справку ГИБДД. Это согласуется с официальным руководством Montevideo, которое для стран без соглашения об обмене просит справку о правах от выдавшего органа в легализованном виде.\n• Консульская справка в Монтевидео, по сообщению участника, не проходит; в Мальдонадо за две недели до этого её принимали.\n\nМонтевидео: справка ГИБДД с апостилем\n• Успешный случай 12 ноября 2026: права на 10 лет получены по справке ГИБДД с апостилем.\n• Апостиль на справку ГИБДД в России могут отказаться ставить сразу. Тогда делают нотариальную копию справки и апостилируют копию. С собой берут и оригинал справки с синей печатью, с которого сделана копия — его могут запросить.\n• В регионах России справку нужно заказывать лично в ГИБДД и добиваться бумажного экземпляра с гербовой печатью: даже при просьбе о бумажной справке её могут прислать в электронном виде, такой вариант без дополнительных шагов не подходит. Электронную справку с подписью нотариус, возможно, сможет заверить в бумажном виде — это нужно уточнять.\n• Сроки: апостиль на нотариальную копию — до примерно 5 дней (у Минюста есть образцы подписей нотариусов); на оригинал справки — до примерно 30 дней (проверяют подпись начальника ГИБДД). Заказ через сайт МВД: несколько дней до регистрации обращения и до 30 дней на рассмотрение.\n\nМальдонадо (случай 6 октября 2026)\n• Медкомиссия за день до визита (Certificado de Aptitud Psicofísica) в одной из признанных интендансией клиник — участник ходил в Bioeste, 990 песо, без записи: проверили давление и зрение, справку выдали сразу.\n• В отделе прав интендансии предъявили: справку медкомиссии; нотариально заверенную копию российских прав (пластиковая карта) с апостилем; перевод этой копии на испанский присяжным переводчиком в Уругвае.\n• Заполнили бланки, сфотографировали, через около 15 минут выдали пластиковую карточку категории A (аналог российской B). Запись на «Reválidas de Conducir Extranjeras» делается онлайн.\n• Другой маршрут, о котором сообщали: справка российского консульства с подтверждением прав, категорий и стажа (желательно сразу с испанским переводом) → запись в интендансию → медкомиссия → оформление.\n\nСоветы\n• Если у вас ещё нет справки ГИБДД с апостилем, а только карточка прав, подумайте, где вы будете менять права: участники советуют не затягивать, пока правила не изменились везде.\n• Перед заказом документов уточните актуальные требования в выбранной интендансии."
+      },
+      "en": {
+        "title": "Exchanging a Russian driving licence for a Uruguayan one: Montevideo and Maldonado (autumn 2026)",
+        "short": "Since 21 October 2026, per chat reports, the Intendencia de Montevideo requires a GIBDD certificate with an apostille instead of a notarised copy of the licence; in October Maldonado accepted a notarised copy with apostille and translation.",
+        "body": "The essentials\n• The exchange is done by the Intendencia of your department, and the rules differ between them and change. Choose the office before ordering documents in Russia.\n• According to members, on 21 October 2026 the Intendencia de Montevideo stopped accepting notarised copies of Russian licences with an apostille and began requiring a GIBDD certificate. This fits Montevideo's official guidance, which for countries without an exchange agreement asks for a certificate of licence records from the issuing authority, in legalised form.\n• A consular certificate, one member said, is not accepted in Montevideo; two weeks earlier Maldonado accepted it.\n\nMontevideo: GIBDD certificate with apostille\n• A successful case on 12 November 2026: a 10-year licence was issued on the basis of a GIBDD certificate with an apostille.\n• In Russia they may refuse to put the apostille on the GIBDD certificate directly. In that case you make a notarised copy of the certificate and apostille the copy. Also bring the original certificate with the blue stamp from which the copy was made — it may be requested.\n• In Russian regions the certificate must be ordered in person at the GIBDD and you should insist on a paper copy with the official seal: even if you ask for paper, an electronic copy may be sent, and that does not work without extra steps. A notary may be able to certify a paper print-out of an electronically signed certificate — this must be checked.\n• Timing: an apostille on a notarised copy takes about 5 days (the Ministry of Justice holds notaries' signature samples); on the original certificate up to about 30 days (the GIBDD chief's signature has to be checked). Ordering through the Interior Ministry website: a few days until the request is registered, then up to 30 days for review.\n\nMaldonado (case of 6 October 2026)\n• A medical check the day before (Certificado de Aptitud Psicofísica) at a clinic recognised by the Intendencia — the member went to Bioeste, 990 pesos, no appointment: blood pressure and eyesight were checked and the certificate was issued immediately.\n• At the licence office of the Intendencia they presented: the medical certificate; a notarised copy of the Russian licence (plastic card) with an apostille; a translation of that copy into Spanish by a sworn translator in Uruguay.\n• They filled in forms, took a photo and about 15 minutes later issued a plastic card in category A (the equivalent of Russian B). The appointment for \"Reválidas de Conducir Extranjeras\" is booked online.\n• Another route reported: a certificate from the Russian consulate confirming the licence, categories and experience (ideally with a Spanish translation) → appointment at the Intendencia → medical check → issuance.\n\nTips\n• If you do not yet have a GIBDD certificate with an apostille, only the licence card, think about where you will do the exchange: members advise not to delay until the rules change everywhere.\n• Confirm the current requirements with your chosen Intendencia before ordering documents."
+      },
+      "es": {
+        "title": "Canje de licencia de conducir rusa por una uruguaya: Montevideo y Maldonado (otoño 2026)",
+        "short": "Desde el 21 de octubre de 2026, según el chat, la Intendencia de Montevideo exige un certificado de la GIBDD con apostilla en lugar de una copia notarial de la licencia; en octubre Maldonado aceptaba copia notarial con apostilla y traducción.",
+        "body": "Lo esencial\n• El canje lo hace la Intendencia de su departamento, y las reglas difieren entre ellas y cambian. Elija la oficina antes de pedir documentos en Rusia.\n• Según integrantes del chat, el 21 de octubre de 2026 la Intendencia de Montevideo dejó de aceptar copias notariales de licencias rusas con apostilla y empezó a exigir un certificado de la GIBDD. Esto concuerda con la guía oficial de Montevideo, que para países sin convenio de canje pide un certificado de antecedentes de la licencia emitido por el organismo que la expidió, legalizado.\n• Un certificado consular, dijo un integrante, no se acepta en Montevideo; dos semanas antes Maldonado sí lo aceptaba.\n\nMontevideo: certificado de la GIBDD con apostilla\n• Caso exitoso del 12 de noviembre de 2026: se emitió una licencia por 10 años con un certificado de la GIBDD con apostilla.\n• En Rusia pueden negarse a apostillar el certificado de la GIBDD directamente. En ese caso se hace una copia notarial del certificado y se apostilla la copia. Lleve también el certificado original con sello azul del que se hizo la copia: pueden pedirlo.\n• En las regiones de Rusia el certificado debe pedirse en persona en la GIBDD y conviene insistir en un ejemplar en papel con sello oficial: aunque se pida papel, pueden enviarlo en formato electrónico, y así no sirve sin pasos adicionales. Quizás un notario pueda certificar una impresión en papel de un certificado con firma electrónica; hay que consultarlo.\n• Plazos: la apostilla de una copia notarial demora unos 5 días (el Ministerio de Justicia tiene muestras de firmas de notarios); la del certificado original hasta unos 30 días (hay que verificar la firma del jefe de la GIBDD). Pedirlo por el sitio del Ministerio del Interior: unos días hasta que se registra la solicitud y luego hasta 30 días de revisión.\n\nMaldonado (caso del 6 de octubre de 2026)\n• Examen médico el día anterior (Certificado de Aptitud Psicofísica) en una clínica reconocida por la Intendencia — el integrante fue a Bioeste, 990 pesos, sin cita: controlaron presión y vista y entregaron el certificado enseguida.\n• En la oficina de licencias de la Intendencia presentó: el certificado médico; copia notarial de la licencia rusa (tarjeta plástica) con apostilla; traducción de esa copia al español por traductor público en Uruguay.\n• Completó formularios, le sacaron una foto y unos 15 minutos después le entregaron una tarjeta plástica de categoría A (equivalente a la B rusa). La agenda para «Reválidas de Conducir Extranjeras» se hace en línea.\n• Otra vía informada: certificado del consulado ruso que confirme la licencia, categorías y antigüedad (idealmente con traducción al español) → agenda en la Intendencia → examen médico → emisión.\n\nConsejos\n• Si todavía no tiene el certificado de la GIBDD con apostilla, solo la tarjeta de la licencia, piense dónde hará el canje: los integrantes aconsejan no demorar hasta que las reglas cambien en todos lados.\n• Confirme los requisitos vigentes con la Intendencia elegida antes de pedir documentos."
+      },
+      "de": {
+        "title": "Russischen Führerschein in einen uruguayischen umtauschen: Montevideo und Maldonado (Herbst 2026)",
+        "short": "Seit dem 21. Oktober 2026 verlangt die Intendencia de Montevideo laut Chat eine GIBDD-Bescheinigung mit Apostille statt einer notariellen Kopie des Führerscheins; Maldonado akzeptierte im Oktober eine notarielle Kopie mit Apostille und Übersetzung.",
+        "body": "Das Wichtigste\n• Den Umtausch macht die Intendencia Ihres Departamentos; die Regeln unterscheiden sich und ändern sich. Wählen Sie das Amt, bevor Sie Dokumente in Russland bestellen.\n• Laut Mitgliedern nimmt die Intendencia de Montevideo seit dem 21. Oktober 2026 keine notariellen Kopien russischer Führerscheine mit Apostille mehr an und verlangt eine GIBDD-Bescheinigung. Das passt zur offiziellen Anleitung von Montevideo, die für Länder ohne Umtauschabkommen eine Bescheinigung über die Fahrerlaubnisdaten der ausstellenden Behörde in legalisierter Form verlangt.\n• Eine Konsulatsbescheinigung wird in Montevideo laut einem Mitglied nicht akzeptiert; zwei Wochen zuvor akzeptierte sie Maldonado.\n\nMontevideo: GIBDD-Bescheinigung mit Apostille\n• Erfolgreicher Fall am 12. November 2026: Ein 10 Jahre gültiger Führerschein wurde aufgrund einer GIBDD-Bescheinigung mit Apostille ausgestellt.\n• In Russland kann man sich weigern, die Apostille direkt auf die GIBDD-Bescheinigung zu setzen. Dann fertigt man eine notarielle Kopie der Bescheinigung an und lässt die Kopie apostillieren. Das Original mit dem blauen Stempel, von dem die Kopie erstellt wurde, mitbringen – es kann verlangt werden.\n• In russischen Regionen muss die Bescheinigung persönlich bei der GIBDD bestellt werden, und man sollte auf einem Papierexemplar mit Dienstsiegel bestehen: Auch bei Bitte um Papier kann eine elektronische Fassung geschickt werden, die ohne zusätzliche Schritte nicht genügt. Ein Notar kann möglicherweise einen Papierausdruck einer elektronisch signierten Bescheinigung beglaubigen – das ist zu klären.\n• Dauer: Die Apostille auf einer notariellen Kopie dauert etwa 5 Tage (das Justizministerium hat Unterschriftsproben der Notare); auf dem Original bis zu etwa 30 Tage (die Unterschrift des GIBDD-Leiters muss geprüft werden). Bestellung über die Website des Innenministeriums: einige Tage bis zur Registrierung des Antrags, dann bis zu 30 Tage Bearbeitung.\n\nMaldonado (Fall vom 6. Oktober 2026)\n• Ärztliche Untersuchung am Vortag (Certificado de Aptitud Psicofísica) in einer von der Intendencia anerkannten Klinik – das Mitglied ging zu Bioeste, 990 Pesos, ohne Termin: Blutdruck und Sehvermögen wurden geprüft, die Bescheinigung gab es sofort.\n• In der Führerscheinstelle der Intendencia legte es vor: die ärztliche Bescheinigung; eine notariell beglaubigte Kopie des russischen Führerscheins (Plastikkarte) mit Apostille; eine Übersetzung dieser Kopie ins Spanische durch einen vereidigten Übersetzer in Uruguay.\n• Formulare ausgefüllt, Foto gemacht, etwa 15 Minuten später gab es eine Plastikkarte der Klasse A (Entsprechung der russischen B). Der Termin für „Reválidas de Conducir Extranjeras“ wird online gebucht.\n• Ein weiterer berichteter Weg: Bescheinigung des russischen Konsulats über Führerschein, Klassen und Fahrpraxis (am besten gleich mit spanischer Übersetzung) → Termin bei der Intendencia → ärztliche Untersuchung → Ausstellung.\n\nTipps\n• Wenn Sie noch keine GIBDD-Bescheinigung mit Apostille haben, nur die Führerscheinkarte, überlegen Sie, wo Sie umtauschen: Mitglieder raten, nicht zu zögern, bis sich die Regeln überall geändert haben.\n• Bestätigen Sie die aktuellen Anforderungen bei der gewählten Intendencia, bevor Sie Dokumente bestellen."
+      }
+    }
   }
 ]

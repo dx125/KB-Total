@@ -3626,6 +3626,187 @@
         "evidence": "telegram_chat_synthesis",
         "note": "Answer card for the question of the same meaning; see dataset-patches/questions.json for the question + ask_frequency."
       }
+    },
+    {
+      "card_id": "card.faq_residency.q08_permiso_reingreso",
+      "topic_id": "topic.faq_residency",
+      "ask_signal": 25,
+      "sensitivity_tags": [
+        "legal"
+      ],
+      "service": {
+        "source_intent": "Can I leave Uruguay while my residency application is pending (permiso de reingreso)?",
+        "kind": "faq_answer",
+        "evidence": "telegram_chat_synthesis",
+        "note": "Answer card for the question of the same meaning; see dataset-patches/questions.json for the question + ask_frequency."
+      },
+      "text": {
+        "ru": {
+          "title": "Можно ли выезжать из Уругвая, пока рассматривается резиденция (permiso de reingreso)?",
+          "short": "Да, но после подачи на резиденцию для выезда и возвращения нужен permiso de reingreso — 225,60 UI за каждый выезд.",
+          "body": "Пока вы просто турист, выезжать можно свободно. После подачи на резиденцию, но до её получения (седула / cédula en trámite), нужно оформить permiso de reingreso — разрешение на повторный въезд. Его делают онлайн на gub.uy, в Migración или на миграционном посту в аэропорту Карраско (по опыту участников — обычно 5–30 минут до регистрации на рейс). Стоимость — 225,60 UI за каждый выезд. Распечатку предъявляют с cédula и паспортом: на ней ставят штампы при выезде и при возвращении. Подробности и нюансы с детьми — в карточке «Permiso de reingreso»."
+        },
+        "en": {
+          "title": "Can I leave Uruguay while my residency application is pending (permiso de reingreso)?",
+          "short": "Yes, but once you have applied for residency you need a permiso de reingreso to leave and return — 225.60 UI per exit.",
+          "body": "While you are only a tourist you can travel freely. After you have applied for residency but before you receive it (cédula en trámite), you must get a permiso de reingreso — a re-entry permit. It is issued online on gub.uy, at Migración, or at the migration post at Carrasco airport (community reports: usually 5–30 minutes before check-in). The cost is 225.60 UI per exit. You show the printout with your cédula and passport: it is stamped on exit and on return. See the \"Permiso de reingreso\" card for details and the rules for children."
+        },
+        "es": {
+          "title": "¿Puedo salir de Uruguay mientras se tramita mi residencia (permiso de reingreso)?",
+          "short": "Sí, pero una vez presentada la solicitud de residencia necesita un permiso de reingreso para salir y volver: 225,60 UI por cada salida.",
+          "body": "Mientras sea solo turista puede viajar libremente. Después de solicitar la residencia y antes de recibirla (cédula en trámite), debe tramitar un permiso de reingreso. Se emite en línea en gub.uy, en Migración o en el puesto migratorio del aeropuerto de Carrasco (según la comunidad, normalmente 5–30 minutos antes del check-in). Cuesta 225,60 UI por cada salida. Se presenta impreso junto con la cédula y el pasaporte: se sella al salir y al volver. Vea la ficha «Permiso de reingreso» para más detalles y las reglas para menores."
+        },
+        "de": {
+          "title": "Darf ich Uruguay verlassen, solange mein Aufenthaltsantrag läuft (permiso de reingreso)?",
+          "short": "Ja, aber nach der Antragstellung braucht man zum Aus- und Wiedereinreisen ein permiso de reingreso – 225,60 UI pro Ausreise.",
+          "body": "Solange Sie nur Tourist sind, können Sie frei reisen. Nach Antragstellung, aber vor Erhalt der Aufenthaltserlaubnis (cédula en trámite), müssen Sie ein permiso de reingreso einholen – eine Wiedereinreisegenehmigung. Sie wird online auf gub.uy, bei Migración oder am Migrationsschalter des Flughafens Carrasco ausgestellt (laut Community meist 5–30 Minuten vor dem Check-in). Die Kosten betragen 225,60 UI pro Ausreise. Man zeigt den Ausdruck mit cédula und Reisepass vor: Er wird bei der Ausreise und bei der Rückkehr gestempelt. Details und Regeln für Kinder stehen in der Karte „Permiso de reingreso“."
+        }
+      }
+    },
+    {
+      "card_id": "card.faq_residency.q09_new_cedula_format",
+      "topic_id": "topic.faq_residency",
+      "ask_signal": 22,
+      "sensitivity_tags": [
+        "practical"
+      ],
+      "service": {
+        "source_intent": "Do I need to replace my old cédula with the new format, and why is the new one rejected by some services?",
+        "kind": "faq_answer",
+        "evidence": "telegram_chat_synthesis",
+        "note": "Answer card for the question of the same meaning; see dataset-patches/questions.json for the question + ask_frequency."
+      },
+      "text": {
+        "ru": {
+          "title": "Нужно ли менять старую седулу (cédula) на новый формат и почему новую не принимают некоторые сервисы?",
+          "short": "Нет, действующую старую седулу менять не нужно. Новую седулу (с июля 2026) на первых порах не принимали Abitab ID Digital, Prex, Mercado Pago и gub.uy.",
+          "body": "С июля 2026 DNIC выдаёт седулу (cédula) нового дизайна; действующие старые остаются в силе, менять их заранее не требуется. На новой нет прежнего 6-значного кода на обороте (его заменяет номер на лицевой стороне), поэтому часть сервисов — Abitab ID Digital, Prex, Mercado Pago, онлайн-форма Santander, повышенная верификация gub.uy — сначала её не принимала. Лучше работает личный визит; для gub.uy участники называли ридер, ID Digital Abitab или TuID в Antel. Подробности — в карточке «Cédula нового образца»."
+        },
+        "en": {
+          "title": "Do I need to replace my old cédula with the new format, and why do some services reject the new one?",
+          "short": "No, a valid old cédula does not need replacing. The new one (since July 2026) was at first rejected by Abitab ID Digital, Prex, Mercado Pago and gub.uy.",
+          "body": "Since July 2026 the DNIC has issued a redesigned cédula; valid old ones remain valid and there is no need to replace them early. The new one has no 6-character code on the back (the number on the front replaces it), so some services — Abitab ID Digital, Prex, Mercado Pago, Santander's online form, gub.uy's higher verification level — did not accept it at first. Going in person works better; for gub.uy members named a card reader, Abitab ID Digital or TuID at Antel. See the \"new-format cédula\" card for details."
+        },
+        "es": {
+          "title": "¿Debo cambiar mi cédula anterior por el nuevo formato y por qué algunos servicios rechazan la nueva?",
+          "short": "No, la cédula anterior vigente no hace falta cambiarla. La nueva (desde julio de 2026) al principio no la aceptaban Abitab ID Digital, Prex, Mercado Pago ni gub.uy.",
+          "body": "Desde julio de 2026 la DNIC emite una cédula de nuevo diseño; las anteriores vigentes siguen siendo válidas y no hace falta cambiarlas antes de tiempo. La nueva no tiene el código de 6 caracteres en el dorso (lo reemplaza el número del frente), por eso algunos servicios — Abitab ID Digital, Prex, Mercado Pago, el formulario en línea de Santander, la verificación avanzada de gub.uy — al principio no la aceptaban. Ir en persona funciona mejor; para gub.uy se mencionaron un lector de cédula, Abitab ID Digital o TuID en Antel. Vea la ficha «Cédula de nuevo formato»."
+        },
+        "de": {
+          "title": "Muss ich meine alte cédula gegen das neue Format tauschen, und warum lehnen manche Dienste die neue ab?",
+          "short": "Nein, eine gültige alte cédula muss nicht getauscht werden. Die neue (seit Juli 2026) lehnten Abitab ID Digital, Prex, Mercado Pago und gub.uy anfangs ab.",
+          "body": "Seit Juli 2026 stellt die DNIC eine neu gestaltete cédula aus; gültige alte bleiben gültig, ein vorzeitiger Tausch ist nicht nötig. Auf der neuen fehlt der 6-stellige Code auf der Rückseite (die Nummer auf der Vorderseite ersetzt ihn), deshalb akzeptierten einige Dienste – Abitab ID Digital, Prex, Mercado Pago, das Online-Formular von Santander, die höhere Verifizierung bei gub.uy – sie zunächst nicht. Persönlich vor Ort funktioniert es besser; für gub.uy nannten Mitglieder einen Kartenleser, Abitab ID Digital oder TuID bei Antel. Details in der Karte „Neue cédula“."
+        }
+      }
+    },
+    {
+      "card_id": "card.faq_residency.q10_migracion_appointment",
+      "topic_id": "topic.faq_residency",
+      "ask_signal": 26,
+      "sensitivity_tags": [
+        "legal"
+      ],
+      "service": {
+        "source_intent": "How do I book the Migración appointment for residency, and can I book before I arrive in Uruguay?",
+        "kind": "faq_answer",
+        "evidence": "telegram_chat_synthesis",
+        "note": "Answer card for the question of the same meaning; see dataset-patches/questions.json for the question + ask_frequency."
+      },
+      "text": {
+        "ru": {
+          "title": "Как записаться в Migración на подачу резиденции и можно ли записываться до приезда в Уругвай?",
+          "short": "Запись идёт онлайн; в Монтевидео слоты расписаны на месяцы, свободнее в региональных офисах. Россиянам Migración отклоняет запись, пока они не въехали в Уругвай.",
+          "body": "Подача на резиденцию идёт по предварительной записи (agenda) в Migración. В конце 2026 в Монтевидео свободных слотов часто нет, ближайшие даты — на месяцы вперёд; чаще слоты находятся в региональных офисах (Колония, Пириаполис, Фрай-Бентос, Артигас и др.), но подавать документы придётся именно там. В августе 2026 участники опубликовали ответ Migración: заявителям из России запись не оформляют, пока те не въехали в страну, со ссылкой на соглашение 2011 года о безвизе (свыше 90 дней нужна виза). Записывайтесь, уже находясь в Уругвае, и сверяйтесь с Migración. Подробности — в карточке «Запись в Migración»."
+        },
+        "en": {
+          "title": "How do I book the Migración appointment for residency, and can I book before I arrive in Uruguay?",
+          "short": "Booking is online; Montevideo slots are booked months ahead and regional offices are freer. Migración rejects bookings from Russian applicants until they have entered Uruguay.",
+          "body": "Residency filing is by prior appointment (agenda) at Migración. In late 2026 Montevideo often has no free slots and the nearest dates are months away; slots are more often found at regional offices (Colonia, Piriápolis, Fray Bentos, Artigas and others), but you must file your documents there. In August 2026 members posted a Migración reply: bookings from Russian applicants are not processed until they have entered the country, citing the 2011 visa-exemption agreement (over 90 days a visa is required). Book once you are already in Uruguay and check with Migración. See the \"Booking at Migración\" card for details."
+        },
+        "es": {
+          "title": "¿Cómo me agendo en Migración para presentar la residencia y puedo agendarme antes de llegar a Uruguay?",
+          "short": "La agenda es en línea; en Montevideo los cupos están ocupados por meses y las oficinas del interior tienen más lugar. Migración rechaza agendas de solicitantes rusos hasta que ingresen a Uruguay.",
+          "body": "La presentación de la residencia es con agenda previa en Migración. A fines de 2026 en Montevideo muchas veces no hay cupos y las fechas más próximas están a meses; los cupos aparecen más en oficinas del interior (Colonia, Piriápolis, Fray Bentos, Artigas y otras), pero allí deberá presentar los documentos. En agosto de 2026 integrantes del chat publicaron una respuesta de Migración: no se tramitan agendas de solicitantes rusos hasta que ingresen al país, con base en el acuerdo de 2011 de exoneración de visa (más de 90 días requiere visa). Agéndese cuando ya esté en Uruguay y verifique con Migración. Vea la ficha «Agenda en Migración»."
+        },
+        "de": {
+          "title": "Wie buche ich den Migración-Termin für die Aufenthaltserlaubnis, und geht das schon vor der Ankunft in Uruguay?",
+          "short": "Die Buchung läuft online; in Montevideo sind die Slots monatelang ausgebucht, regionale Büros sind freier. Migración lehnt Termine für russische Antragsteller ab, solange sie nicht nach Uruguay eingereist sind.",
+          "body": "Der Aufenthaltsantrag wird mit vorheriger Terminbuchung (agenda) bei Migración gestellt. Ende 2026 hat Montevideo oft keine freien Slots, die nächsten Termine liegen Monate entfernt; freie Slots gibt es eher in regionalen Büros (Colonia, Piriápolis, Fray Bentos, Artigas u. a.), dort müssen Sie die Unterlagen aber einreichen. Im August 2026 posteten Mitglieder eine Antwort von Migración: Termine für russische Antragsteller werden nicht bearbeitet, bis sie ins Land eingereist sind, unter Verweis auf das Visabefreiungsabkommen von 2011 (über 90 Tage ist ein Visum nötig). Buchen Sie erst, wenn Sie schon in Uruguay sind, und fragen Sie bei Migración nach. Details in der Karte „Termin bei Migración“."
+        }
+      }
+    },
+    {
+      "card_id": "card.faq_transport.q09_licence_exchange_docs",
+      "topic_id": "topic.faq_transport",
+      "ask_signal": 15,
+      "sensitivity_tags": [
+        "legal"
+      ],
+      "service": {
+        "source_intent": "What documents do I need to exchange a Russian driving licence for a Uruguayan one?",
+        "kind": "faq_answer",
+        "evidence": "telegram_chat_synthesis",
+        "note": "Answer card for the question of the same meaning; see dataset-patches/questions.json for the question + ask_frequency."
+      },
+      "text": {
+        "ru": {
+          "title": "Какие документы нужны для обмена российских прав на уругвайские?",
+          "short": "Зависит от интендансии: в Монтевидео с 21 октября 2026 требуют справку ГИБДД с апостилем, в Мальдонадо в октябре принимали нотариальную копию прав с апостилем и переводом.",
+          "body": "Права обменивает интендансия вашего департамента, и требования у них разные. По сообщениям участников, в Монтевидео с 21 октября 2026 нужна справка ГИБДД с апостилем (нотариальные копии прав и консульские справки не принимают). В Мальдонадо в октябре обменяли права по справке медкомиссии, нотариальной копии прав с апостилем и переводу присяжным переводчиком — карточку категории A выдали примерно за 15 минут. Правила меняются, поэтому уточните требования в своей интендансии до заказа документов. Подробности — в карточке «Обмен российских прав»."
+        },
+        "en": {
+          "title": "What documents do I need to exchange a Russian driving licence for a Uruguayan one?",
+          "short": "It depends on the Intendencia: since 21 October 2026 Montevideo requires a GIBDD certificate with an apostille, while in October Maldonado accepted a notarised copy of the licence with apostille and translation.",
+          "body": "The exchange is done by the Intendencia of your department and requirements differ. According to members, since 21 October 2026 Montevideo requires a GIBDD certificate with an apostille (notarised licence copies and consular certificates are not accepted). In October Maldonado exchanged licences on the basis of a medical certificate, a notarised licence copy with apostille and a sworn translation — a category A card was issued in about 15 minutes. Rules change, so confirm the requirements with your Intendencia before ordering documents. See the \"Exchanging a Russian licence\" card for details."
+        },
+        "es": {
+          "title": "¿Qué documentos necesito para canjear una licencia de conducir rusa por una uruguaya?",
+          "short": "Depende de la Intendencia: desde el 21 de octubre de 2026 Montevideo exige un certificado de la GIBDD con apostilla, mientras que en octubre Maldonado aceptaba copia notarial de la licencia con apostilla y traducción.",
+          "body": "El canje lo hace la Intendencia de su departamento y los requisitos difieren. Según integrantes del chat, desde el 21 de octubre de 2026 Montevideo exige un certificado de la GIBDD con apostilla (no se aceptan copias notariales de la licencia ni certificados consulares). En octubre Maldonado canjeó licencias con certificado médico, copia notarial de la licencia con apostilla y traducción pública: entregó una tarjeta de categoría A en unos 15 minutos. Las reglas cambian, así que confirme los requisitos en su Intendencia antes de pedir documentos. Vea la ficha «Canje de licencia rusa»."
+        },
+        "de": {
+          "title": "Welche Unterlagen brauche ich, um einen russischen Führerschein in einen uruguayischen umzutauschen?",
+          "short": "Das hängt von der Intendencia ab: In Montevideo ist seit dem 21. Oktober 2026 eine GIBDD-Bescheinigung mit Apostille nötig, Maldonado akzeptierte im Oktober eine notarielle Kopie des Führerscheins mit Apostille und Übersetzung.",
+          "body": "Den Umtausch macht die Intendencia Ihres Departamentos, die Anforderungen unterscheiden sich. Laut Mitgliedern ist in Montevideo seit dem 21. Oktober 2026 eine GIBDD-Bescheinigung mit Apostille nötig (notarielle Führerscheinkopien und Konsulatsbescheinigungen werden nicht akzeptiert). In Maldonado wurde im Oktober mit ärztlicher Bescheinigung, notarieller Führerscheinkopie mit Apostille und vereidigter Übersetzung umgetauscht – eine Karte der Klasse A gab es in etwa 15 Minuten. Die Regeln ändern sich, klären Sie die Anforderungen daher vor der Bestellung der Dokumente bei Ihrer Intendencia. Details in der Karte „Russischen Führerschein umtauschen“."
+        }
+      }
+    },
+    {
+      "card_id": "card.faq_residency.q11_registro_civil_order",
+      "topic_id": "topic.faq_residency",
+      "ask_signal": 20,
+      "sensitivity_tags": [
+        "legal",
+        "practical"
+      ],
+      "service": {
+        "source_intent": "Should I submit birth/marriage certificates to the Registro Civil before or after Migración?",
+        "kind": "faq_answer",
+        "evidence": "telegram_chat_synthesis",
+        "note": "Answer card for the question of the same meaning; see dataset-patches/questions.json for the question + ask_frequency."
+      },
+      "text": {
+        "ru": {
+          "title": "Когда сдавать свидетельства о рождении и браке в Registro Civil — до или после Migración?",
+          "short": "Для временной cédula Registro Civil не нужен, так что можно после Migración; если свидетельства нужны в Migración (семья, смена фамилии), сначала подайте их туда — Registro Civil забирает оригиналы.",
+          "body": "По опыту участников, временную седулу (cédula en trámite) выдают и без Registro Civil, поэтому свидетельства можно сдать после визита в Migración. Registro Civil забирает оригиналы, а ошибки там исправляются по записи примерно до двух месяцев — один участник не успел исправить ошибку к подаче в Migración. Если вы подаётесь один и без смены фамилии, часть участников советует сразу записаться в Registro Civil; в семье или при смене фамилии свидетельства нужны в Migración, поэтому их туда и подают первыми. Если выезд близко, а документы лежат в Registro Civil, участники советовали прийти заранее и попросить отсрочку, взяв оригинал с собой. Условия меняются — проверяйте."
+        },
+        "en": {
+          "title": "Should I submit birth/marriage certificates to the Registro Civil before or after Migración?",
+          "short": "The Registro Civil is not needed for the temporary cédula, so it can come after Migración; if Migración needs the certificates (family, name change), file them there first — the Registro Civil keeps the originals.",
+          "body": "According to members, the temporary cédula (en trámite) is issued without the Registro Civil, so certificates can be submitted after the Migración visit. The Registro Civil keeps the originals, and errors there are corrected by appointment within about two months — one member could not get an error fixed in time for the Migración filing. If you apply alone and without a name change, some members advise booking the Registro Civil right away; for a family or after a name change Migración needs the certificates, so they go there first. If a trip is near and your documents are with the Registro Civil, members advised coming early and asking for a deferral, taking the original with you. Conditions change — check."
+        },
+        "es": {
+          "title": "¿Debo presentar las partidas de nacimiento y matrimonio en el Registro Civil antes o después de Migración?",
+          "short": "Para la cédula provisoria no hace falta el Registro Civil, así que puede ser después de Migración; si Migración necesita las partidas (familia, cambio de apellido), preséntelas primero allí: el Registro Civil se queda con los originales.",
+          "body": "Según integrantes del chat, la cédula provisoria (en trámite) se entrega sin el Registro Civil, por lo que las partidas pueden presentarse después de la visita a Migración. El Registro Civil se queda con los originales y los errores se corrigen con agenda en unos dos meses: un integrante no logró corregir un error a tiempo para la presentación en Migración. Si se presenta solo y sin cambio de apellido, algunos aconsejan agendarse enseguida en el Registro Civil; en familia o con cambio de apellido Migración necesita las partidas, por eso se presentan primero allí. Si el viaje está cerca y los documentos están en el Registro Civil, se aconsejó ir con tiempo y pedir una prórroga, llevando el original. Las condiciones cambian: verifique."
+        },
+        "de": {
+          "title": "Soll ich Geburts- und Heiratsurkunden vor oder nach Migración beim Registro Civil einreichen?",
+          "short": "Für die vorläufige cédula braucht man das Registro Civil nicht, es kann also nach Migración erfolgen; braucht Migración die Urkunden (Familie, Namensänderung), reicht man sie zuerst dort ein – das Registro Civil behält die Originale.",
+          "body": "Laut Mitgliedern wird die vorläufige cédula (en trámite) auch ohne Registro Civil ausgestellt, die Urkunden können also nach dem Migración-Besuch eingereicht werden. Das Registro Civil behält die Originale, und Fehler dort werden mit Termin innerhalb von etwa zwei Monaten korrigiert – ein Mitglied konnte einen Fehler nicht rechtzeitig vor der Einreichung bei Migración beheben lassen. Wer allein und ohne Namensänderung beantragt, bucht laut einigen Mitgliedern gleich das Registro Civil; bei Familien oder nach einer Namensänderung braucht Migración die Urkunden, sie gehen daher zuerst dorthin. Steht eine Reise bevor und liegen die Unterlagen beim Registro Civil, rieten Mitglieder, frühzeitig hinzugehen und einen Aufschub zu erbitten, das Original dabei. Bedingungen ändern sich – prüfen."
+        }
+      }
     }
   ]
 }
