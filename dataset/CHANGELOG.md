@@ -12,6 +12,12 @@ vendor versions are `kb_dataset_uy <semver>`.
 
 ## Our changes (after taking ownership of the dataset)
 
+### v8.2 — Refresh question ask_frequency from the updated chat export · 2026-11-13
+- Re-exported all Telegram sources (now 179,486 general messages) and rebuilt `questions.json`:
+  `ask_frequency` changed on 63 of 85 questions (total 3,797 → 4,472); content unchanged.
+- Fixed `build-questions.mjs` dropping the `pt` phrasings (it predated the v7.9 locale).
+- Diaspora group handle changed to `uruguay_chat_diaspora` (topics 7/11/1 only; topic 15 dropped).
+
 ### v8.1 — Correct + expand the Buenos Aires trip card · 2026-07-28
 - User fact-check caught a wrong claim from v8.0: vehicle ferries do **not** run only from
   Colonia — Buquebus's largest ferries (Francisco, Silvia Ana L) run the direct Montevideo–Buenos

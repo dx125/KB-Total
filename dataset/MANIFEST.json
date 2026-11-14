@@ -1,7 +1,7 @@
 {
   "dataset": "kb_dataset_uy",
   "description": "Uruguay relocation knowledge base. Resulting dataset = a read-only raw vendor dataset (DATASET_DIR) replayed through git-owned patch layers by scripts/deploy.mjs into Supabase Postgres. RU is the editorial source of truth; EN/ES/DE are authored alongside.",
-  "generated_at": "2026-07-28T05:29:15.390Z",
+  "generated_at": "2026-11-14T00:13:07.104Z",
   "built_by": "scripts/deploy.mjs (raw + patch layers -> atomic full-replace into Postgres)",
   "manifest_generated_by": "scripts/build-manifest.mjs",
   "pipeline": [
@@ -58,7 +58,7 @@
     {
       "file": "dataset-patches/questions.json",
       "present": true,
-      "sha256": "2d2b4d43d476711cbf2f22e678da3afa35cc124d8d97ddf19131134d4755520e",
+      "sha256": "9822f90a312a4090495a6c755022aeb1c032dfcdf8ef42379e926725623636ab",
       "questions": 85,
       "kind": "questions"
     }

@@ -34,7 +34,7 @@ const MESSAGES_FILE =
   process.env.MESSAGES_FILE ||
   'D:/Code/MyGitRepos/Settle/tools/telegram-export/exports/general/messages.jsonl';
 
-const LOCALES = ['ru', 'en', 'es', 'de'];
+const LOCALES = ['ru', 'en', 'es', 'de', 'pt'];
 const MIN_HITS = 2;
 
 const STOP = new Set(
@@ -103,8 +103,11 @@ const questions = cards
     answer_card_id: c.card_id,
     topic_id: c.topic_id,
     ask_frequency: counts ? counts[c.card_id] ?? 0 : prevFreq[c.card_id] ?? c.ask_signal ?? 0,
+    // pt is independently optional (v7.9): omit it when the card has no pt title.
     locales: Object.fromEntries(
-      LOCALES.map((l) => [l, [c.text?.[l]?.title].filter(Boolean)]),
+      LOCALES.map((l) => [l, [c.text?.[l]?.title].filter(Boolean)]).filter(
+        ([l, v]) => l !== 'pt' || v.length,
+      ),
     ),
   }))
   .sort((a, b) => b.ask_frequency - a.ask_frequency);

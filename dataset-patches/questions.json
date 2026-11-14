@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-06-24T03:53:46.611Z",
+  "generated_at": "2026-11-14T00:10:12.049Z",
   "source_messages": "D:/Code/MyGitRepos/Settle/tools/telegram-export/exports/general/messages.jsonl",
   "method": "ask_frequency = count of question-like source messages matching >=2 probe terms (1 if a single probe) derived from each answer-card RU title; counts overlap across cards (relative-demand signal). See scripts/build-questions.mjs.",
   "count": 85,
@@ -9,7 +9,7 @@
       "question_id": "q.faq_banking.q03_what_is_prex",
       "answer_card_id": "card.faq_banking.q03_what_is_prex",
       "topic_id": "topic.faq_banking",
-      "ask_frequency": 472,
+      "ask_frequency": 556,
       "locales": {
         "ru": [
           "Что такое Prex и зачем он нужен?"
@@ -29,7 +29,7 @@
       "question_id": "q.faq_transport.q08_car_taxes",
       "answer_card_id": "card.faq_transport.q08_car_taxes",
       "topic_id": "topic.faq_transport",
-      "ask_frequency": 241,
+      "ask_frequency": 264,
       "locales": {
         "ru": [
           "Сколько стоит налог на машину (patente) и как платить?"
@@ -46,30 +46,10 @@
       }
     },
     {
-      "question_id": "q.faq_taxes.q03_personal_taxes",
-      "answer_card_id": "card.faq_taxes.q03_personal_taxes",
-      "topic_id": "topic.faq_taxes",
-      "ask_frequency": 212,
-      "locales": {
-        "ru": [
-          "Какие налоги платит физлицо в Уругвае?"
-        ],
-        "en": [
-          "What taxes does an individual pay in Uruguay?"
-        ],
-        "es": [
-          "¿Qué impuestos paga una persona física en Uruguay?"
-        ],
-        "de": [
-          "Welche Steuern zahlt eine Privatperson in Uruguay?"
-        ]
-      }
-    },
-    {
       "question_id": "q.faq_banking.q02_which_bank",
       "answer_card_id": "card.faq_banking.q02_which_bank",
       "topic_id": "topic.faq_banking",
-      "ask_frequency": 201,
+      "ask_frequency": 241,
       "locales": {
         "ru": [
           "Какой банк выбрать: Itaú, Santander, BROU?"
@@ -86,10 +66,30 @@
       }
     },
     {
+      "question_id": "q.faq_taxes.q03_personal_taxes",
+      "answer_card_id": "card.faq_taxes.q03_personal_taxes",
+      "topic_id": "topic.faq_taxes",
+      "ask_frequency": 238,
+      "locales": {
+        "ru": [
+          "Какие налоги платит физлицо в Уругвае?"
+        ],
+        "en": [
+          "What taxes does an individual pay in Uruguay?"
+        ],
+        "es": [
+          "¿Qué impuestos paga una persona física en Uruguay?"
+        ],
+        "de": [
+          "Welche Steuern zahlt eine Privatperson in Uruguay?"
+        ]
+      }
+    },
+    {
       "question_id": "q.faq_banking.q05_transfer_money",
       "answer_card_id": "card.faq_banking.q05_transfer_money",
       "topic_id": "topic.faq_banking",
-      "ask_frequency": 177,
+      "ask_frequency": 200,
       "locales": {
         "ru": [
           "Как перевести деньги в Уругвай и обратно?"
@@ -109,7 +109,7 @@
       "question_id": "q.faq_banking.q01_open_account",
       "answer_card_id": "card.faq_banking.q01_open_account",
       "topic_id": "topic.faq_banking",
-      "ask_frequency": 160,
+      "ask_frequency": 183,
       "locales": {
         "ru": [
           "Как открыть банковский счёт в Уругвае?"
@@ -126,30 +126,10 @@
       }
     },
     {
-      "question_id": "q.faq_money_crypto.q01_transfer",
-      "answer_card_id": "card.faq_money_crypto.q01_transfer",
-      "topic_id": "topic.faq_money_crypto",
-      "ask_frequency": 126,
-      "locales": {
-        "ru": [
-          "Как перевести деньги в Уругвай?"
-        ],
-        "en": [
-          "How do I send money to Uruguay?"
-        ],
-        "es": [
-          "¿Cómo envío dinero a Uruguay?"
-        ],
-        "de": [
-          "Wie überweise ich Geld nach Uruguay?"
-        ]
-      }
-    },
-    {
       "question_id": "q.faq_work.q01_find_job",
       "answer_card_id": "card.faq_work.q01_find_job",
       "topic_id": "topic.faq_work",
-      "ask_frequency": 124,
+      "ask_frequency": 145,
       "locales": {
         "ru": [
           "Легко ли найти работу в Уругвае?"
@@ -166,10 +146,70 @@
       }
     },
     {
+      "question_id": "q.faq_money_crypto.q01_transfer",
+      "answer_card_id": "card.faq_money_crypto.q01_transfer",
+      "topic_id": "topic.faq_money_crypto",
+      "ask_frequency": 144,
+      "locales": {
+        "ru": [
+          "Как перевести деньги в Уругвай?"
+        ],
+        "en": [
+          "How do I send money to Uruguay?"
+        ],
+        "es": [
+          "¿Cómo envío dinero a Uruguay?"
+        ],
+        "de": [
+          "Wie überweise ich Geld nach Uruguay?"
+        ]
+      }
+    },
+    {
+      "question_id": "q.faq_documents.q04_no_criminal_record",
+      "answer_card_id": "card.faq_documents.q04_no_criminal_record",
+      "topic_id": "topic.faq_documents",
+      "ask_frequency": 135,
+      "locales": {
+        "ru": [
+          "Как получить справку о несудимости для резиденции?"
+        ],
+        "en": [
+          "How do I get a police-clearance certificate for residency?"
+        ],
+        "es": [
+          "¿Cómo obtengo el certificado de antecedentes para la residencia?"
+        ],
+        "de": [
+          "Wie bekomme ich ein Führungszeugnis für den Aufenthalt?"
+        ]
+      }
+    },
+    {
+      "question_id": "q.faq_taxes.q05_worldwide_income",
+      "answer_card_id": "card.faq_taxes.q05_worldwide_income",
+      "topic_id": "topic.faq_taxes",
+      "ask_frequency": 132,
+      "locales": {
+        "ru": [
+          "Облагается ли мировой доход в Уругвае?"
+        ],
+        "en": [
+          "Is worldwide income taxed in Uruguay?"
+        ],
+        "es": [
+          "¿Se grava la renta mundial en Uruguay?"
+        ],
+        "de": [
+          "Wird das Welteinkommen in Uruguay besteuert?"
+        ]
+      }
+    },
+    {
       "question_id": "q.faq_locations.q01_which_neighbourhood",
       "answer_card_id": "card.faq_locations.q01_which_neighbourhood",
       "topic_id": "topic.faq_locations",
-      "ask_frequency": 114,
+      "ask_frequency": 129,
       "locales": {
         "ru": [
           "В каком районе лучше жить и какие безопасные?"
@@ -189,30 +229,10 @@
       }
     },
     {
-      "question_id": "q.faq_taxes.q05_worldwide_income",
-      "answer_card_id": "card.faq_taxes.q05_worldwide_income",
-      "topic_id": "topic.faq_taxes",
-      "ask_frequency": 112,
-      "locales": {
-        "ru": [
-          "Облагается ли мировой доход в Уругвае?"
-        ],
-        "en": [
-          "Is worldwide income taxed in Uruguay?"
-        ],
-        "es": [
-          "¿Se grava la renta mundial en Uruguay?"
-        ],
-        "de": [
-          "Wird das Welteinkommen in Uruguay besteuert?"
-        ]
-      }
-    },
-    {
       "question_id": "q.faq_money_crypto.q04_wise",
       "answer_card_id": "card.faq_money_crypto.q04_wise",
       "topic_id": "topic.faq_money_crypto",
-      "ask_frequency": 103,
+      "ask_frequency": 127,
       "locales": {
         "ru": [
           "Работает ли Wise в Уругвае?"
@@ -229,30 +249,10 @@
       }
     },
     {
-      "question_id": "q.faq_documents.q04_no_criminal_record",
-      "answer_card_id": "card.faq_documents.q04_no_criminal_record",
-      "topic_id": "topic.faq_documents",
-      "ask_frequency": 95,
-      "locales": {
-        "ru": [
-          "Как получить справку о несудимости для резиденции?"
-        ],
-        "en": [
-          "How do I get a police-clearance certificate for residency?"
-        ],
-        "es": [
-          "¿Cómo obtengo el certificado de antecedentes para la residencia?"
-        ],
-        "de": [
-          "Wie bekomme ich ein Führungszeugnis für den Aufenthalt?"
-        ]
-      }
-    },
-    {
       "question_id": "q.faq_residency.q06_cedula_legal_tramite",
       "answer_card_id": "card.faq_residency.q06_cedula_legal_tramite",
       "topic_id": "topic.faq_residency",
-      "ask_frequency": 89,
+      "ask_frequency": 101,
       "locales": {
         "ru": [
           "Что значат cédula «legal» и «en trámite»?"
@@ -269,50 +269,10 @@
       }
     },
     {
-      "question_id": "q.faq_health.q06_unavailable_meds",
-      "answer_card_id": "card.faq_health.q06_unavailable_meds",
-      "topic_id": "topic.faq_health",
-      "ask_frequency": 83,
-      "locales": {
-        "ru": [
-          "Каких лекарств может не быть и чем их заменить?"
-        ],
-        "en": [
-          "Which medicines may be missing and how do I replace them?"
-        ],
-        "es": [
-          "¿Qué medicamentos pueden faltar y con qué reemplazarlos?"
-        ],
-        "de": [
-          "Welche Medikamente könnten fehlen und wie ersetze ich sie?"
-        ]
-      }
-    },
-    {
-      "question_id": "q.faq_documents.q01_what_to_apostille",
-      "answer_card_id": "card.faq_documents.q01_what_to_apostille",
-      "topic_id": "topic.faq_documents",
-      "ask_frequency": 82,
-      "locales": {
-        "ru": [
-          "Какие документы апостилировать перед переездом?"
-        ],
-        "en": [
-          "Which documents should I apostille before moving?"
-        ],
-        "es": [
-          "¿Qué documentos apostillar antes de mudarme?"
-        ],
-        "de": [
-          "Welche Dokumente vor dem Umzug apostillieren?"
-        ]
-      }
-    },
-    {
       "question_id": "q.faq_safety.q03_notary_income",
       "answer_card_id": "card.faq_safety.q03_notary_income",
       "topic_id": "topic.faq_safety",
-      "ask_frequency": 78,
+      "ask_frequency": 99,
       "locales": {
         "ru": [
           "Зачем нужен нотариус (escribano) и сертификат о доходах?"
@@ -332,7 +292,7 @@
       "question_id": "q.faq_transport.q01_driving_licence",
       "answer_card_id": "card.faq_transport.q01_driving_licence",
       "topic_id": "topic.faq_transport",
-      "ask_frequency": 77,
+      "ask_frequency": 98,
       "locales": {
         "ru": [
           "Нужны ли местные водительские права и как их получить?"
@@ -349,22 +309,62 @@
       }
     },
     {
-      "question_id": "q.faq_moving.q02_return_tickets",
-      "answer_card_id": "card.faq_moving.q02_return_tickets",
-      "topic_id": "topic.faq_moving",
-      "ask_frequency": 74,
+      "question_id": "q.faq_health.q06_unavailable_meds",
+      "answer_card_id": "card.faq_health.q06_unavailable_meds",
+      "topic_id": "topic.faq_health",
+      "ask_frequency": 93,
       "locales": {
         "ru": [
-          "Нужны ли обратные билеты на въезде?"
+          "Каких лекарств может не быть и чем их заменить?"
         ],
         "en": [
-          "Do I need return tickets on entry?"
+          "Which medicines may be missing and how do I replace them?"
         ],
         "es": [
-          "¿Necesito pasaje de vuelta al entrar?"
+          "¿Qué medicamentos pueden faltar y con qué reemplazarlos?"
         ],
         "de": [
-          "Brauche ich bei der Einreise Rückflugtickets?"
+          "Welche Medikamente könnten fehlen und wie ersetze ich sie?"
+        ]
+      }
+    },
+    {
+      "question_id": "q.faq_documents.q01_what_to_apostille",
+      "answer_card_id": "card.faq_documents.q01_what_to_apostille",
+      "topic_id": "topic.faq_documents",
+      "ask_frequency": 92,
+      "locales": {
+        "ru": [
+          "Какие документы апостилировать перед переездом?"
+        ],
+        "en": [
+          "Which documents should I apostille before moving?"
+        ],
+        "es": [
+          "¿Qué documentos apostillar antes de mudarme?"
+        ],
+        "de": [
+          "Welche Dokumente vor dem Umzug apostillieren?"
+        ]
+      }
+    },
+    {
+      "question_id": "q.faq_documents.q03_apostille_validity",
+      "answer_card_id": "card.faq_documents.q03_apostille_validity",
+      "topic_id": "topic.faq_documents",
+      "ask_frequency": 87,
+      "locales": {
+        "ru": [
+          "Какой срок действия у апостиля и справок?"
+        ],
+        "en": [
+          "How long are the apostille and certificates valid?"
+        ],
+        "es": [
+          "¿Qué vigencia tienen la apostilla y los certificados?"
+        ],
+        "de": [
+          "Wie lange sind Apostille und Bescheinigungen gültig?"
         ]
       }
     },
@@ -372,7 +372,7 @@
       "question_id": "q.faq_banking.q04_account_without_residency",
       "answer_card_id": "card.faq_banking.q04_account_without_residency",
       "topic_id": "topic.faq_banking",
-      "ask_frequency": 72,
+      "ask_frequency": 86,
       "locales": {
         "ru": [
           "Можно ли открыть счёт без резиденции?"
@@ -392,7 +392,7 @@
       "question_id": "q.faq_money_crypto.q02_exchange_currency",
       "answer_card_id": "card.faq_money_crypto.q02_exchange_currency",
       "topic_id": "topic.faq_money_crypto",
-      "ask_frequency": 72,
+      "ask_frequency": 85,
       "locales": {
         "ru": [
           "Где обменять валюту и доллары на песо?"
@@ -409,22 +409,22 @@
       }
     },
     {
-      "question_id": "q.faq_residency.q04_citizenship_years",
-      "answer_card_id": "card.faq_residency.q04_citizenship_years",
-      "topic_id": "topic.faq_residency",
-      "ask_frequency": 70,
+      "question_id": "q.faq_moving.q02_return_tickets",
+      "answer_card_id": "card.faq_moving.q02_return_tickets",
+      "topic_id": "topic.faq_moving",
+      "ask_frequency": 85,
       "locales": {
         "ru": [
-          "Через сколько лет можно подать на гражданство?"
+          "Нужны ли обратные билеты на въезде?"
         ],
         "en": [
-          "After how many years can I apply for citizenship?"
+          "Do I need return tickets on entry?"
         ],
         "es": [
-          "¿A los cuántos años puedo pedir la ciudadanía?"
+          "¿Necesito pasaje de vuelta al entrar?"
         ],
         "de": [
-          "Nach wie vielen Jahren kann ich die Staatsbürgerschaft beantragen?"
+          "Brauche ich bei der Einreise Rückflugtickets?"
         ]
       }
     },
@@ -432,7 +432,7 @@
       "question_id": "q.faq_residency.q01_how_to_get",
       "answer_card_id": "card.faq_residency.q01_how_to_get",
       "topic_id": "topic.faq_residency",
-      "ask_frequency": 68,
+      "ask_frequency": 82,
       "locales": {
         "ru": [
           "Как получить резиденцию (ВНЖ) в Уругвае?"
@@ -449,42 +449,22 @@
       }
     },
     {
-      "question_id": "q.faq_documents.q03_apostille_validity",
-      "answer_card_id": "card.faq_documents.q03_apostille_validity",
-      "topic_id": "topic.faq_documents",
-      "ask_frequency": 61,
+      "question_id": "q.faq_residency.q04_citizenship_years",
+      "answer_card_id": "card.faq_residency.q04_citizenship_years",
+      "topic_id": "topic.faq_residency",
+      "ask_frequency": 81,
       "locales": {
         "ru": [
-          "Какой срок действия у апостиля и справок?"
+          "Через сколько лет можно подать на гражданство?"
         ],
         "en": [
-          "How long are the apostille and certificates valid?"
+          "After how many years can I apply for citizenship?"
         ],
         "es": [
-          "¿Qué vigencia tienen la apostilla y los certificados?"
+          "¿A los cuántos años puedo pedir la ciudadanía?"
         ],
         "de": [
-          "Wie lange sind Apostille und Bescheinigungen gültig?"
-        ]
-      }
-    },
-    {
-      "question_id": "q.faq_banking.q08_optimal_card_setup",
-      "answer_card_id": "card.faq_banking.q08_optimal_card_setup",
-      "topic_id": "topic.faq_banking",
-      "ask_frequency": 59,
-      "locales": {
-        "ru": [
-          "Какой набор карт оптимален, чтобы не держать все банки?"
-        ],
-        "en": [
-          "What card setup is optimal so I don't hold every bank?"
-        ],
-        "es": [
-          "¿Qué set de tarjetas es óptimo para no tener todos los bancos?"
-        ],
-        "de": [
-          "Welches Karten-Setup ist optimal, um nicht jede Bank zu halten?"
+          "Nach wie vielen Jahren kann ich die Staatsbürgerschaft beantragen?"
         ]
       }
     },
@@ -492,7 +472,7 @@
       "question_id": "q.faq_residency.q03_first_cedula_wait",
       "answer_card_id": "card.faq_residency.q03_first_cedula_wait",
       "topic_id": "topic.faq_residency",
-      "ask_frequency": 52,
+      "ask_frequency": 79,
       "locales": {
         "ru": [
           "Сколько ждать первую седулу (cédula)?"
@@ -509,10 +489,30 @@
       }
     },
     {
+      "question_id": "q.faq_banking.q08_optimal_card_setup",
+      "answer_card_id": "card.faq_banking.q08_optimal_card_setup",
+      "topic_id": "topic.faq_banking",
+      "ask_frequency": 68,
+      "locales": {
+        "ru": [
+          "Какой набор карт оптимален, чтобы не держать все банки?"
+        ],
+        "en": [
+          "What card setup is optimal so I don't hold every bank?"
+        ],
+        "es": [
+          "¿Qué set de tarjetas es óptimo para no tener todos los bancos?"
+        ],
+        "de": [
+          "Welches Karten-Setup ist optimal, um nicht jede Bank zu halten?"
+        ]
+      }
+    },
+    {
       "question_id": "q.faq_utilities.q02_sim",
       "answer_card_id": "card.faq_utilities.q02_sim",
       "topic_id": "topic.faq_utilities",
-      "ask_frequency": 49,
+      "ask_frequency": 58,
       "locales": {
         "ru": [
           "Как купить сим-карту и оформить мобильную связь?"
@@ -532,7 +532,7 @@
       "question_id": "q.faq_taxes.q01_when_tax_resident",
       "answer_card_id": "card.faq_taxes.q01_when_tax_resident",
       "topic_id": "topic.faq_taxes",
-      "ask_frequency": 37,
+      "ask_frequency": 41,
       "locales": {
         "ru": [
           "Когда я становлюсь налоговым резидентом Уругвая?"
@@ -549,30 +549,10 @@
       }
     },
     {
-      "question_id": "q.faq_work.q03_labour_contract",
-      "answer_card_id": "card.faq_work.q03_labour_contract",
-      "topic_id": "topic.faq_work",
-      "ask_frequency": 37,
-      "locales": {
-        "ru": [
-          "Как устроен трудовой договор и минимальная зарплата?"
-        ],
-        "en": [
-          "How does the labour contract and minimum wage work?"
-        ],
-        "es": [
-          "¿Cómo funcionan el contrato laboral y el salario mínimo?"
-        ],
-        "de": [
-          "Wie funktionieren Arbeitsvertrag und Mindestlohn?"
-        ]
-      }
-    },
-    {
       "question_id": "q.faq_rent.q01_how_to_rent",
       "answer_card_id": "card.faq_rent.q01_how_to_rent",
       "topic_id": "topic.faq_rent",
-      "ask_frequency": 34,
+      "ask_frequency": 41,
       "locales": {
         "ru": [
           "Как снять квартиру и что обычно просят?"
@@ -592,10 +572,30 @@
       }
     },
     {
+      "question_id": "q.faq_work.q03_labour_contract",
+      "answer_card_id": "card.faq_work.q03_labour_contract",
+      "topic_id": "topic.faq_work",
+      "ask_frequency": 39,
+      "locales": {
+        "ru": [
+          "Как устроен трудовой договор и минимальная зарплата?"
+        ],
+        "en": [
+          "How does the labour contract and minimum wage work?"
+        ],
+        "es": [
+          "¿Cómo funcionan el contrato laboral y el salario mínimo?"
+        ],
+        "de": [
+          "Wie funktionieren Arbeitsvertrag und Mindestlohn?"
+        ]
+      }
+    },
+    {
       "question_id": "q.faq_residency.q02_residency_vs_citizenship",
       "answer_card_id": "card.faq_residency.q02_residency_vs_citizenship",
       "topic_id": "topic.faq_residency",
-      "ask_frequency": 32,
+      "ask_frequency": 37,
       "locales": {
         "ru": [
           "Чем резиденция отличается от гражданства и паспорта?"
@@ -615,7 +615,7 @@
       "question_id": "q.faq_food.q01_prices",
       "answer_card_id": "card.faq_food.q01_prices",
       "topic_id": "topic.faq_food",
-      "ask_frequency": 31,
+      "ask_frequency": 36,
       "locales": {
         "ru": [
           "Дорогие ли продукты и где покупать дешевле?"
@@ -632,50 +632,10 @@
       }
     },
     {
-      "question_id": "q.faq_transport.q04_import_car",
-      "answer_card_id": "card.faq_transport.q04_import_car",
-      "topic_id": "topic.faq_transport",
-      "ask_frequency": 27,
-      "locales": {
-        "ru": [
-          "Стоит ли перегонять или растаможивать своё авто?"
-        ],
-        "en": [
-          "Should I import or clear my own car?"
-        ],
-        "es": [
-          "¿Conviene traer o nacionalizar mi propio auto?"
-        ],
-        "de": [
-          "Soll ich mein eigenes Auto einführen oder verzollen?"
-        ]
-      }
-    },
-    {
-      "question_id": "q.faq_moving.q01_what_to_bring",
-      "answer_card_id": "card.faq_moving.q01_what_to_bring",
-      "topic_id": "topic.faq_moving",
-      "ask_frequency": 27,
-      "locales": {
-        "ru": [
-          "Что брать с собой при переезде?"
-        ],
-        "en": [
-          "What should I bring when I move?"
-        ],
-        "es": [
-          "¿Qué llevar al mudarme?"
-        ],
-        "de": [
-          "Was soll ich beim Umzug mitnehmen?"
-        ]
-      }
-    },
-    {
       "question_id": "q.faq_locations.q03_which_city",
       "answer_card_id": "card.faq_locations.q03_which_city",
       "topic_id": "topic.faq_locations",
-      "ask_frequency": 25,
+      "ask_frequency": 34,
       "locales": {
         "ru": [
           "Какой город выбрать для жизни?"
@@ -695,10 +655,90 @@
       }
     },
     {
+      "question_id": "q.faq_taxes.q02_tax_holiday",
+      "answer_card_id": "card.faq_taxes.q02_tax_holiday",
+      "topic_id": "topic.faq_taxes",
+      "ask_frequency": 32,
+      "locales": {
+        "ru": [
+          "Что такое налоговые каникулы на иностранный доход?"
+        ],
+        "en": [
+          "What is the tax holiday on foreign income?"
+        ],
+        "es": [
+          "¿Qué es la exoneración temporal sobre la renta extranjera?"
+        ],
+        "de": [
+          "Was ist die Steuerbefreiung auf ausländisches Einkommen?"
+        ]
+      }
+    },
+    {
+      "question_id": "q.faq_transport.q04_import_car",
+      "answer_card_id": "card.faq_transport.q04_import_car",
+      "topic_id": "topic.faq_transport",
+      "ask_frequency": 32,
+      "locales": {
+        "ru": [
+          "Стоит ли перегонять или растаможивать своё авто?"
+        ],
+        "en": [
+          "Should I import or clear my own car?"
+        ],
+        "es": [
+          "¿Conviene traer o nacionalizar mi propio auto?"
+        ],
+        "de": [
+          "Soll ich mein eigenes Auto einführen oder verzollen?"
+        ]
+      }
+    },
+    {
+      "question_id": "q.faq_education.q02_learn_spanish",
+      "answer_card_id": "card.faq_education.q02_learn_spanish",
+      "topic_id": "topic.faq_education",
+      "ask_frequency": 32,
+      "locales": {
+        "ru": [
+          "Где и как учить испанский?"
+        ],
+        "en": [
+          "Where and how do I learn Spanish?"
+        ],
+        "es": [
+          "¿Dónde y cómo aprendo español?"
+        ],
+        "de": [
+          "Wo und wie lerne ich Spanisch?"
+        ]
+      }
+    },
+    {
+      "question_id": "q.faq_moving.q01_what_to_bring",
+      "answer_card_id": "card.faq_moving.q01_what_to_bring",
+      "topic_id": "topic.faq_moving",
+      "ask_frequency": 30,
+      "locales": {
+        "ru": [
+          "Что брать с собой при переезде?"
+        ],
+        "en": [
+          "What should I bring when I move?"
+        ],
+        "es": [
+          "¿Qué llevar al mudarme?"
+        ],
+        "de": [
+          "Was soll ich beim Umzug mitnehmen?"
+        ]
+      }
+    },
+    {
       "question_id": "q.faq_banking.q07_holding_costs",
       "answer_card_id": "card.faq_banking.q07_holding_costs",
       "topic_id": "topic.faq_banking",
-      "ask_frequency": 25,
+      "ask_frequency": 30,
       "locales": {
         "ru": [
           "Сколько стоит обслуживание счёта в разных банках?"
@@ -718,7 +758,7 @@
       "question_id": "q.faq_moving.q03_shipping_container",
       "answer_card_id": "card.faq_moving.q03_shipping_container",
       "topic_id": "topic.faq_moving",
-      "ask_frequency": 24,
+      "ask_frequency": 28,
       "locales": {
         "ru": [
           "Стоит ли везти вещи контейнером (карго)?"
@@ -735,50 +775,10 @@
       }
     },
     {
-      "question_id": "q.faq_education.q02_learn_spanish",
-      "answer_card_id": "card.faq_education.q02_learn_spanish",
-      "topic_id": "topic.faq_education",
-      "ask_frequency": 23,
-      "locales": {
-        "ru": [
-          "Где и как учить испанский?"
-        ],
-        "en": [
-          "Where and how do I learn Spanish?"
-        ],
-        "es": [
-          "¿Dónde y cómo aprendo español?"
-        ],
-        "de": [
-          "Wo und wie lerne ich Spanisch?"
-        ]
-      }
-    },
-    {
-      "question_id": "q.faq_taxes.q02_tax_holiday",
-      "answer_card_id": "card.faq_taxes.q02_tax_holiday",
-      "topic_id": "topic.faq_taxes",
-      "ask_frequency": 22,
-      "locales": {
-        "ru": [
-          "Что такое налоговые каникулы на иностранный доход?"
-        ],
-        "en": [
-          "What is the tax holiday on foreign income?"
-        ],
-        "es": [
-          "¿Qué es la exoneración temporal sobre la renta extranjera?"
-        ],
-        "de": [
-          "Was ist die Steuerbefreiung auf ausländisches Einkommen?"
-        ]
-      }
-    },
-    {
       "question_id": "q.faq_taxes.q07_taxes_per_company_type",
       "answer_card_id": "card.faq_taxes.q07_taxes_per_company_type",
       "topic_id": "topic.faq_taxes",
-      "ask_frequency": 21,
+      "ask_frequency": 22,
       "locales": {
         "ru": [
           "Сколько налогов и взносов платят разные типы компаний?"
@@ -798,7 +798,7 @@
       "question_id": "q.faq_safety.q01_is_it_safe",
       "answer_card_id": "card.faq_safety.q01_is_it_safe",
       "topic_id": "topic.faq_safety",
-      "ask_frequency": 19,
+      "ask_frequency": 20,
       "locales": {
         "ru": [
           "Безопасно ли в Уругвае?"
@@ -818,7 +818,7 @@
       "question_id": "q.faq_shopping.q02_where_electronics",
       "answer_card_id": "card.faq_shopping.q02_where_electronics",
       "topic_id": "topic.faq_shopping",
-      "ask_frequency": 17,
+      "ask_frequency": 18,
       "locales": {
         "ru": [
           "Где покупать технику и товары онлайн?"
@@ -831,6 +831,86 @@
         ],
         "de": [
           "Wo kaufe ich Elektronik und Waren online?"
+        ]
+      }
+    },
+    {
+      "question_id": "q.faq_health.q05_drug_analogs",
+      "answer_card_id": "card.faq_health.q05_drug_analogs",
+      "topic_id": "topic.faq_health",
+      "ask_frequency": 18,
+      "locales": {
+        "ru": [
+          "Как найти местный аналог привычного лекарства?"
+        ],
+        "en": [
+          "How do I find a local equivalent of my usual medication?"
+        ],
+        "es": [
+          "¿Cómo encuentro el equivalente local de mi medicamento habitual?"
+        ],
+        "de": [
+          "Wie finde ich ein lokales Äquivalent meines gewohnten Medikaments?"
+        ]
+      }
+    },
+    {
+      "question_id": "q.faq_taxes.q04_empresa_unipersonal",
+      "answer_card_id": "card.faq_taxes.q04_empresa_unipersonal",
+      "topic_id": "topic.faq_taxes",
+      "ask_frequency": 16,
+      "locales": {
+        "ru": [
+          "Как оформить empresa unipersonal и нужен ли contador?"
+        ],
+        "en": [
+          "How do I set up an empresa unipersonal and do I need a contador?"
+        ],
+        "es": [
+          "¿Cómo abro una empresa unipersonal y necesito contador?"
+        ],
+        "de": [
+          "Wie gründe ich eine empresa unipersonal und brauche ich einen contador?"
+        ]
+      }
+    },
+    {
+      "question_id": "q.faq_pets.q03_housing_with_pets",
+      "answer_card_id": "card.faq_pets.q03_housing_with_pets",
+      "topic_id": "topic.faq_pets",
+      "ask_frequency": 16,
+      "locales": {
+        "ru": [
+          "Сложно ли снять жильё с животными?"
+        ],
+        "en": [
+          "Is it hard to rent with pets?"
+        ],
+        "es": [
+          "¿Es difícil alquilar con mascotas?"
+        ],
+        "de": [
+          "Ist es schwer, mit Haustieren zu mieten?"
+        ]
+      }
+    },
+    {
+      "question_id": "q.faq_taxes.q06_choose_company_type",
+      "answer_card_id": "card.faq_taxes.q06_choose_company_type",
+      "topic_id": "topic.faq_taxes",
+      "ask_frequency": 16,
+      "locales": {
+        "ru": [
+          "Как выбрать и открыть компанию (с цифрами)?"
+        ],
+        "en": [
+          "How do I choose and open a company (with numbers)?"
+        ],
+        "es": [
+          "¿Cómo elijo y abro una empresa (con números)?"
+        ],
+        "de": [
+          "Wie wähle und gründe ich eine Firma (mit Zahlen)?"
         ]
       }
     },
@@ -858,42 +938,65 @@
       }
     },
     {
-      "question_id": "q.faq_health.q05_drug_analogs",
-      "answer_card_id": "card.faq_health.q05_drug_analogs",
-      "topic_id": "topic.faq_health",
+      "question_id": "q.faq_education.q01_school",
+      "answer_card_id": "card.faq_education.q01_school",
+      "topic_id": "topic.faq_education",
       "ask_frequency": 15,
       "locales": {
         "ru": [
-          "Как найти местный аналог привычного лекарства?"
+          "Как устроить ребёнка в школу или садик?"
         ],
         "en": [
-          "How do I find a local equivalent of my usual medication?"
+          "How do I enrol my child in school or kindergarten?"
         ],
         "es": [
-          "¿Cómo encuentro el equivalente local de mi medicamento habitual?"
+          "¿Cómo inscribo a mi hijo en la escuela o el jardín?"
         ],
         "de": [
-          "Wie finde ich ein lokales Äquivalent meines gewohnten Medikaments?"
+          "Wie melde ich mein Kind in Schule oder Kindergarten an?"
         ]
       }
     },
     {
-      "question_id": "q.faq_taxes.q04_empresa_unipersonal",
-      "answer_card_id": "card.faq_taxes.q04_empresa_unipersonal",
-      "topic_id": "topic.faq_taxes",
+      "question_id": "q.faq_utilities.q01_internet",
+      "answer_card_id": "card.faq_utilities.q01_internet",
+      "topic_id": "topic.faq_utilities",
+      "ask_frequency": 15,
+      "locales": {
+        "ru": [
+          "Как подключить интернет и сколько он стоит?"
+        ],
+        "en": [
+          "How do I get internet and how much does it cost?"
+        ],
+        "es": [
+          "¿Cómo contrato internet y cuánto cuesta?"
+        ],
+        "de": [
+          "Wie bekomme ich Internet und was kostet es?"
+        ]
+      }
+    },
+    {
+      "question_id": "q.faq_rent.q02_guarantee",
+      "answer_card_id": "card.faq_rent.q02_guarantee",
+      "topic_id": "topic.faq_rent",
       "ask_frequency": 14,
       "locales": {
         "ru": [
-          "Как оформить empresa unipersonal и нужен ли contador?"
+          "Что такое гарантия аренды и какие есть варианты?"
         ],
         "en": [
-          "How do I set up an empresa unipersonal and do I need a contador?"
+          "What is the rental guarantee and what options exist?"
         ],
         "es": [
-          "¿Cómo abro una empresa unipersonal y necesito contador?"
+          "¿Qué es la garantía de alquiler y qué opciones hay?"
         ],
         "de": [
-          "Wie gründe ich eine empresa unipersonal und brauche ich einen contador?"
+          "Was ist die Mietgarantie und welche Optionen gibt es?"
+        ],
+        "pt": [
+          "O que é a garantia de aluguel e quais são as opções?"
         ]
       }
     },
@@ -921,50 +1024,10 @@
       }
     },
     {
-      "question_id": "q.faq_pets.q03_housing_with_pets",
-      "answer_card_id": "card.faq_pets.q03_housing_with_pets",
-      "topic_id": "topic.faq_pets",
-      "ask_frequency": 14,
-      "locales": {
-        "ru": [
-          "Сложно ли снять жильё с животными?"
-        ],
-        "en": [
-          "Is it hard to rent with pets?"
-        ],
-        "es": [
-          "¿Es difícil alquilar con mascotas?"
-        ],
-        "de": [
-          "Ist es schwer, mit Haustieren zu mieten?"
-        ]
-      }
-    },
-    {
-      "question_id": "q.faq_taxes.q06_choose_company_type",
-      "answer_card_id": "card.faq_taxes.q06_choose_company_type",
-      "topic_id": "topic.faq_taxes",
-      "ask_frequency": 14,
-      "locales": {
-        "ru": [
-          "Как выбрать и открыть компанию (с цифрами)?"
-        ],
-        "en": [
-          "How do I choose and open a company (with numbers)?"
-        ],
-        "es": [
-          "¿Cómo elijo y abro una empresa (con números)?"
-        ],
-        "de": [
-          "Wie wähle und gründe ich eine Firma (mit Zahlen)?"
-        ]
-      }
-    },
-    {
       "question_id": "q.faq_health.q02_asse_vs_mutualista",
       "answer_card_id": "card.faq_health.q02_asse_vs_mutualista",
       "topic_id": "topic.faq_health",
-      "ask_frequency": 13,
+      "ask_frequency": 14,
       "locales": {
         "ru": [
           "Что выбрать: ASSE, mutualista или частную страховку?"
@@ -981,30 +1044,10 @@
       }
     },
     {
-      "question_id": "q.faq_education.q01_school",
-      "answer_card_id": "card.faq_education.q01_school",
-      "topic_id": "topic.faq_education",
-      "ask_frequency": 13,
-      "locales": {
-        "ru": [
-          "Как устроить ребёнка в школу или садик?"
-        ],
-        "en": [
-          "How do I enrol my child in school or kindergarten?"
-        ],
-        "es": [
-          "¿Cómo inscribo a mi hijo en la escuela o el jardín?"
-        ],
-        "de": [
-          "Wie melde ich mein Kind in Schule oder Kindergarten an?"
-        ]
-      }
-    },
-    {
       "question_id": "q.faq_work.q02_remote_for_foreign",
       "answer_card_id": "card.faq_work.q02_remote_for_foreign",
       "topic_id": "topic.faq_work",
-      "ask_frequency": 12,
+      "ask_frequency": 14,
       "locales": {
         "ru": [
           "Можно ли работать удалённо на иностранную компанию?"
@@ -1021,45 +1064,42 @@
       }
     },
     {
-      "question_id": "q.faq_utilities.q01_internet",
-      "answer_card_id": "card.faq_utilities.q01_internet",
-      "topic_id": "topic.faq_utilities",
+      "question_id": "q.faq_money_crypto.q03_live_on_crypto",
+      "answer_card_id": "card.faq_money_crypto.q03_live_on_crypto",
+      "topic_id": "topic.faq_money_crypto",
       "ask_frequency": 12,
       "locales": {
         "ru": [
-          "Как подключить интернет и сколько он стоит?"
+          "Можно ли жить на крипту и как обналичить USDT?"
         ],
         "en": [
-          "How do I get internet and how much does it cost?"
+          "Can I live on crypto and how do I cash out USDT?"
         ],
         "es": [
-          "¿Cómo contrato internet y cuánto cuesta?"
+          "¿Se puede vivir de cripto y cómo convierto USDT?"
         ],
         "de": [
-          "Wie bekomme ich Internet und was kostet es?"
+          "Kann ich von Krypto leben und wie zahle ich USDT aus?"
         ]
       }
     },
     {
-      "question_id": "q.faq_rent.q02_guarantee",
-      "answer_card_id": "card.faq_rent.q02_guarantee",
-      "topic_id": "topic.faq_rent",
-      "ask_frequency": 10,
+      "question_id": "q.faq_documents.q02_sworn_translation",
+      "answer_card_id": "card.faq_documents.q02_sworn_translation",
+      "topic_id": "topic.faq_documents",
+      "ask_frequency": 11,
       "locales": {
         "ru": [
-          "Что такое гарантия аренды и какие есть варианты?"
+          "Нужен ли присяжный перевод (traductor público)?"
         ],
         "en": [
-          "What is the rental guarantee and what options exist?"
+          "Do I need a sworn translation (traductor público)?"
         ],
         "es": [
-          "¿Qué es la garantía de alquiler y qué opciones hay?"
+          "¿Necesito traducción jurada (traductor público)?"
         ],
         "de": [
-          "Was ist die Mietgarantie und welche Optionen gibt es?"
-        ],
-        "pt": [
-          "O que é a garantia de aluguel e quais são as opções?"
+          "Brauche ich eine beeidigte Übersetzung (traductor público)?"
         ]
       }
     },
@@ -1107,50 +1147,10 @@
       }
     },
     {
-      "question_id": "q.faq_money_crypto.q03_live_on_crypto",
-      "answer_card_id": "card.faq_money_crypto.q03_live_on_crypto",
-      "topic_id": "topic.faq_money_crypto",
-      "ask_frequency": 9,
-      "locales": {
-        "ru": [
-          "Можно ли жить на крипту и как обналичить USDT?"
-        ],
-        "en": [
-          "Can I live on crypto and how do I cash out USDT?"
-        ],
-        "es": [
-          "¿Se puede vivir de cripto y cómo convierto USDT?"
-        ],
-        "de": [
-          "Kann ich von Krypto leben und wie zahle ich USDT aus?"
-        ]
-      }
-    },
-    {
-      "question_id": "q.faq_documents.q02_sworn_translation",
-      "answer_card_id": "card.faq_documents.q02_sworn_translation",
-      "topic_id": "topic.faq_documents",
-      "ask_frequency": 9,
-      "locales": {
-        "ru": [
-          "Нужен ли присяжный перевод (traductor público)?"
-        ],
-        "en": [
-          "Do I need a sworn translation (traductor público)?"
-        ],
-        "es": [
-          "¿Necesito traducción jurada (traductor público)?"
-        ],
-        "de": [
-          "Brauche ich eine beeidigte Übersetzung (traductor público)?"
-        ]
-      }
-    },
-    {
       "question_id": "q.faq_community.q01_find_community",
       "answer_card_id": "card.faq_community.q01_find_community",
       "topic_id": "topic.faq_community",
-      "ask_frequency": 9,
+      "ask_frequency": 10,
       "locales": {
         "ru": [
           "Где найти русскоязычное сообщество и чаты?"
@@ -1170,7 +1170,7 @@
       "question_id": "q.faq_health.q07_appointment_vs_emergency",
       "answer_card_id": "card.faq_health.q07_appointment_vs_emergency",
       "topic_id": "topic.faq_health",
-      "ask_frequency": 9,
+      "ask_frequency": 10,
       "locales": {
         "ru": [
           "Как записаться к врачу и когда вызывать неотложку?"
@@ -1210,30 +1210,10 @@
       }
     },
     {
-      "question_id": "q.faq_taxes.q08_without_accountant",
-      "answer_card_id": "card.faq_taxes.q08_without_accountant",
-      "topic_id": "topic.faq_taxes",
-      "ask_frequency": 7,
-      "locales": {
-        "ru": [
-          "Можно ли вести компанию без бухгалтера?"
-        ],
-        "en": [
-          "Can I run a company without an accountant?"
-        ],
-        "es": [
-          "¿Puedo llevar una empresa sin contador?"
-        ],
-        "de": [
-          "Kann ich eine Firma ohne Buchhalter führen?"
-        ]
-      }
-    },
-    {
       "question_id": "q.faq_education.q03_private_vs_public",
       "answer_card_id": "card.faq_education.q03_private_vs_public",
       "topic_id": "topic.faq_education",
-      "ask_frequency": 6,
+      "ask_frequency": 7,
       "locales": {
         "ru": [
           "Государственная школа или частная — что выбрать?"
@@ -1253,7 +1233,7 @@
       "question_id": "q.faq_community.q02_newcomer_help",
       "answer_card_id": "card.faq_community.q02_newcomer_help",
       "topic_id": "topic.faq_community",
-      "ask_frequency": 6,
+      "ask_frequency": 7,
       "locales": {
         "ru": [
           "Где получить помощь новичку на старте?"
@@ -1273,7 +1253,7 @@
       "question_id": "q.faq_transport.q05_public_transport_detail",
       "answer_card_id": "card.faq_transport.q05_public_transport_detail",
       "topic_id": "topic.faq_transport",
-      "ask_frequency": 6,
+      "ask_frequency": 7,
       "locales": {
         "ru": [
           "Как платить за транспорт и ездить между городами?"
@@ -1286,6 +1266,26 @@
         ],
         "de": [
           "Wie zahle ich den Verkehr und reise zwischen Städten?"
+        ]
+      }
+    },
+    {
+      "question_id": "q.faq_taxes.q08_without_accountant",
+      "answer_card_id": "card.faq_taxes.q08_without_accountant",
+      "topic_id": "topic.faq_taxes",
+      "ask_frequency": 7,
+      "locales": {
+        "ru": [
+          "Можно ли вести компанию без бухгалтера?"
+        ],
+        "en": [
+          "Can I run a company without an accountant?"
+        ],
+        "es": [
+          "¿Puedo llevar una empresa sin contador?"
+        ],
+        "de": [
+          "Kann ich eine Firma ohne Buchhalter führen?"
         ]
       }
     },
@@ -1350,6 +1350,26 @@
       }
     },
     {
+      "question_id": "q.faq_health.q04_emergency",
+      "answer_card_id": "card.faq_health.q04_emergency",
+      "topic_id": "topic.faq_health",
+      "ask_frequency": 4,
+      "locales": {
+        "ru": [
+          "Куда обращаться при экстренной ситуации?"
+        ],
+        "en": [
+          "Where do I go in an emergency?"
+        ],
+        "es": [
+          "¿A dónde acudo en una emergencia?"
+        ],
+        "de": [
+          "Wohin im Notfall?"
+        ]
+      }
+    },
+    {
       "question_id": "q.faq_transport.q03_public_transport",
       "answer_card_id": "card.faq_transport.q03_public_transport",
       "topic_id": "topic.faq_transport",
@@ -1370,22 +1390,62 @@
       }
     },
     {
-      "question_id": "q.faq_health.q04_emergency",
-      "answer_card_id": "card.faq_health.q04_emergency",
-      "topic_id": "topic.faq_health",
+      "question_id": "q.faq_shopping.q03_food_delivery",
+      "answer_card_id": "card.faq_shopping.q03_food_delivery",
+      "topic_id": "topic.faq_shopping",
+      "ask_frequency": 4,
+      "locales": {
+        "ru": [
+          "Какие есть службы доставки еды и товаров?"
+        ],
+        "en": [
+          "What food and goods delivery services are there?"
+        ],
+        "es": [
+          "¿Qué servicios de delivery de comida y artículos hay?"
+        ],
+        "de": [
+          "Welche Liefer­dienste für Essen und Waren gibt es?"
+        ]
+      }
+    },
+    {
+      "question_id": "q.faq_safety.q02_agenda",
+      "answer_card_id": "card.faq_safety.q02_agenda",
+      "topic_id": "topic.faq_safety",
+      "ask_frequency": 4,
+      "locales": {
+        "ru": [
+          "Как записаться на госуслуги (agenda)?"
+        ],
+        "en": [
+          "How do I book public services (agenda)?"
+        ],
+        "es": [
+          "¿Cómo saco hora para trámites (agenda)?"
+        ],
+        "de": [
+          "Wie buche ich Behördentermine (agenda)?"
+        ]
+      }
+    },
+    {
+      "question_id": "q.faq_food.q02_familiar_products",
+      "answer_card_id": "card.faq_food.q02_familiar_products",
+      "topic_id": "topic.faq_food",
       "ask_frequency": 3,
       "locales": {
         "ru": [
-          "Куда обращаться при экстренной ситуации?"
+          "Можно ли найти привычные продукты?"
         ],
         "en": [
-          "Where do I go in an emergency?"
+          "Can I find familiar products?"
         ],
         "es": [
-          "¿A dónde acudo en una emergencia?"
+          "¿Se consiguen productos conocidos?"
         ],
         "de": [
-          "Wohin im Notfall?"
+          "Findet man vertraute Produkte?"
         ]
       }
     },
@@ -1453,62 +1513,42 @@
       }
     },
     {
-      "question_id": "q.faq_shopping.q03_food_delivery",
-      "answer_card_id": "card.faq_shopping.q03_food_delivery",
-      "topic_id": "topic.faq_shopping",
+      "question_id": "q.faq_pets.q01_bring_pet",
+      "answer_card_id": "card.faq_pets.q01_bring_pet",
+      "topic_id": "topic.faq_pets",
       "ask_frequency": 2,
       "locales": {
         "ru": [
-          "Какие есть службы доставки еды и товаров?"
+          "Как перевезти животное в Уругвай?"
         ],
         "en": [
-          "What food and goods delivery services are there?"
+          "How do I bring a pet to Uruguay?"
         ],
         "es": [
-          "¿Qué servicios de delivery de comida y artículos hay?"
+          "¿Cómo traigo una mascota a Uruguay?"
         ],
         "de": [
-          "Welche Liefer­dienste für Essen und Waren gibt es?"
+          "Wie bringe ich ein Haustier nach Uruguay?"
         ]
       }
     },
     {
-      "question_id": "q.faq_food.q02_familiar_products",
-      "answer_card_id": "card.faq_food.q02_familiar_products",
-      "topic_id": "topic.faq_food",
+      "question_id": "q.faq_transport.q07_fines",
+      "answer_card_id": "card.faq_transport.q07_fines",
+      "topic_id": "topic.faq_transport",
       "ask_frequency": 2,
       "locales": {
         "ru": [
-          "Можно ли найти привычные продукты?"
+          "Какие штрафы самые частые и сколько они стоят?"
         ],
         "en": [
-          "Can I find familiar products?"
+          "What fines are most common and how much are they?"
         ],
         "es": [
-          "¿Se consiguen productos conocidos?"
+          "¿Qué multas son más comunes y cuánto cuestan?"
         ],
         "de": [
-          "Findet man vertraute Produkte?"
-        ]
-      }
-    },
-    {
-      "question_id": "q.faq_safety.q02_agenda",
-      "answer_card_id": "card.faq_safety.q02_agenda",
-      "topic_id": "topic.faq_safety",
-      "ask_frequency": 2,
-      "locales": {
-        "ru": [
-          "Как записаться на госуслуги (agenda)?"
-        ],
-        "en": [
-          "How do I book public services (agenda)?"
-        ],
-        "es": [
-          "¿Cómo saco hora para trámites (agenda)?"
-        ],
-        "de": [
-          "Wie buche ich Behördentermine (agenda)?"
+          "Welche Bußgelder sind am häufigsten und wie hoch?"
         ]
       }
     },
@@ -1556,26 +1596,6 @@
       }
     },
     {
-      "question_id": "q.faq_pets.q01_bring_pet",
-      "answer_card_id": "card.faq_pets.q01_bring_pet",
-      "topic_id": "topic.faq_pets",
-      "ask_frequency": 1,
-      "locales": {
-        "ru": [
-          "Как перевезти животное в Уругвай?"
-        ],
-        "en": [
-          "How do I bring a pet to Uruguay?"
-        ],
-        "es": [
-          "¿Cómo traigo una mascota a Uruguay?"
-        ],
-        "de": [
-          "Wie bringe ich ein Haustier nach Uruguay?"
-        ]
-      }
-    },
-    {
       "question_id": "q.faq_health.q08_prescriptions_pharmacies",
       "answer_card_id": "card.faq_health.q08_prescriptions_pharmacies",
       "topic_id": "topic.faq_health",
@@ -1592,26 +1612,6 @@
         ],
         "de": [
           "Wie funktionieren Rezepte und Apotheken?"
-        ]
-      }
-    },
-    {
-      "question_id": "q.faq_transport.q07_fines",
-      "answer_card_id": "card.faq_transport.q07_fines",
-      "topic_id": "topic.faq_transport",
-      "ask_frequency": 1,
-      "locales": {
-        "ru": [
-          "Какие штрафы самые частые и сколько они стоят?"
-        ],
-        "en": [
-          "What fines are most common and how much are they?"
-        ],
-        "es": [
-          "¿Qué multas son más comunes y cuánto cuestan?"
-        ],
-        "de": [
-          "Welche Bußgelder sind am häufigsten und wie hoch?"
         ]
       }
     },

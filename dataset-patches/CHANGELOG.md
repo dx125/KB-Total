@@ -3,6 +3,24 @@
 Newest first. Each entry: what changed, why, and the raw dataset version it was authored
 against. See `README.md` for the reproducibility model.
 
+## 2026-11-13 — Refresh ask_frequency from the updated chat export (v8.2)
+
+Re-fetched the Telegram sources (rent, `russianinuruguay`, `uruguays_chat`, and forum topics
+7/11/1 of the diaspora group) and re-ran `scripts/build-questions.mjs` against the 179,486-message
+`general/messages.jsonl`. **Only `ask_frequency` changed** (63 of 85 questions; sum 3,797 → 4,472);
+no questions or phrasings were added or removed, and the `questions.json` order is re-sorted by
+frequency. Top of the list: Prex (556), car tax / patente (264), which bank (241), individual
+taxes (238), sending money to/from Uruguay (200).
+
+Also fixed `build-questions.mjs`: its `LOCALES` list predated the v7.9 `pt` locale, so a rebuild
+silently dropped the Portuguese phrasings from the 11 questions that have them. `pt` is now
+included, and omitted (not written as `[]`) when a card has no pt title.
+
+Source note: the diaspora group was renamed — `diasporauru` → `uruguay_chat_diaspora` (same
+Telegram entity id `1686203046`; the old handle now belongs to an unrelated non-forum group).
+Topic 15 is no longer fetched. Records exported before 2026-11-13 keep `source_key`
+`diasporauru#topicN`; newer ones use `uruguay_chat_diaspora#topicN`.
+
 ## 2026-07-28 — Correct + expand the Buenos Aires trip card (v8.1)
 
 User fact-check caught a wrong claim in the card added earlier the same day: it said vehicle
