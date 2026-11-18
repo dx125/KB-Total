@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-14T01:33:50.619Z",
+  "generated_at": "2026-11-17T19:36:29.587Z",
   "source_messages": "D:/Code/MyGitRepos/Settle/tools/telegram-export/exports/general/messages.jsonl",
   "method": "ask_frequency = count of question-like source messages matching >=2 probe terms (1 if a single probe) derived from each answer-card RU title; counts overlap across cards (relative-demand signal). See scripts/build-questions.mjs.",
-  "count": 90,
+  "count": 93,
   "questions": [
     {
       "question_id": "q.faq_banking.q03_what_is_prex",
       "answer_card_id": "card.faq_banking.q03_what_is_prex",
       "topic_id": "topic.faq_banking",
-      "ask_frequency": 556,
+      "ask_frequency": 558,
       "locales": {
         "ru": [
           "Что такое Prex и зачем он нужен?"
@@ -22,6 +22,26 @@
         ],
         "de": [
           "Was ist Prex und wozu brauche ich es?"
+        ]
+      }
+    },
+    {
+      "question_id": "q.faq_money_crypto.q07_swift_cost",
+      "answer_card_id": "card.faq_money_crypto.q07_swift_cost",
+      "topic_id": "topic.faq_money_crypto",
+      "ask_frequency": 294,
+      "locales": {
+        "ru": [
+          "Сколько стоит получить SWIFT-перевод в уругвайский банк?"
+        ],
+        "en": [
+          "How much does it cost to receive a SWIFT transfer into a Uruguayan bank?"
+        ],
+        "es": [
+          "¿Cuánto cuesta recibir una transferencia SWIFT en un banco uruguayo?"
+        ],
+        "de": [
+          "Was kostet der Empfang einer SWIFT-Überweisung bei einer uruguayischen Bank?"
         ]
       }
     },
@@ -46,10 +66,30 @@
       }
     },
     {
+      "question_id": "q.faq_money_crypto.q06_from_russia",
+      "answer_card_id": "card.faq_money_crypto.q06_from_russia",
+      "topic_id": "topic.faq_money_crypto",
+      "ask_frequency": 253,
+      "locales": {
+        "ru": [
+          "Как перевести деньги из России в Уругвай?"
+        ],
+        "en": [
+          "How can I transfer money from Russia to Uruguay?"
+        ],
+        "es": [
+          "¿Cómo transfiero dinero de Rusia a Uruguay?"
+        ],
+        "de": [
+          "Wie überweise ich Geld aus Russland nach Uruguay?"
+        ]
+      }
+    },
+    {
       "question_id": "q.faq_banking.q02_which_bank",
       "answer_card_id": "card.faq_banking.q02_which_bank",
       "topic_id": "topic.faq_banking",
-      "ask_frequency": 241,
+      "ask_frequency": 243,
       "locales": {
         "ru": [
           "Какой банк выбрать: Itaú, Santander, BROU?"
@@ -122,6 +162,26 @@
         ],
         "de": [
           "Wie bringe ich Geld nach Uruguay und wieder heraus?"
+        ]
+      }
+    },
+    {
+      "question_id": "q.faq_money_crypto.q05_paypal_withdraw",
+      "answer_card_id": "card.faq_money_crypto.q05_paypal_withdraw",
+      "topic_id": "topic.faq_money_crypto",
+      "ask_frequency": 189,
+      "locales": {
+        "ru": [
+          "Как вывести деньги с PayPal в Уругвае?"
+        ],
+        "en": [
+          "How do I withdraw money from PayPal in Uruguay?"
+        ],
+        "es": [
+          "¿Cómo retiro dinero de PayPal en Uruguay?"
+        ],
+        "de": [
+          "Wie zahle ich in Uruguay Geld von PayPal aus?"
         ]
       }
     },
@@ -252,7 +312,7 @@
       "question_id": "q.faq_money_crypto.q04_wise",
       "answer_card_id": "card.faq_money_crypto.q04_wise",
       "topic_id": "topic.faq_money_crypto",
-      "ask_frequency": 127,
+      "ask_frequency": 128,
       "locales": {
         "ru": [
           "Работает ли Wise в Уругвае?"
@@ -272,7 +332,7 @@
       "question_id": "q.faq_residency.q06_cedula_legal_tramite",
       "answer_card_id": "card.faq_residency.q06_cedula_legal_tramite",
       "topic_id": "topic.faq_residency",
-      "ask_frequency": 101,
+      "ask_frequency": 102,
       "locales": {
         "ru": [
           "Что значат cédula «legal» и «en trámite»?"
@@ -332,7 +392,7 @@
       "question_id": "q.faq_health.q06_unavailable_meds",
       "answer_card_id": "card.faq_health.q06_unavailable_meds",
       "topic_id": "topic.faq_health",
-      "ask_frequency": 93,
+      "ask_frequency": 94,
       "locales": {
         "ru": [
           "Каких лекарств может не быть и чем их заменить?"
@@ -472,7 +532,7 @@
       "question_id": "q.faq_residency.q01_how_to_get",
       "answer_card_id": "card.faq_residency.q01_how_to_get",
       "topic_id": "topic.faq_residency",
-      "ask_frequency": 82,
+      "ask_frequency": 83,
       "locales": {
         "ru": [
           "Как получить резиденцию (ВНЖ) в Уругвае?"
@@ -532,7 +592,7 @@
       "question_id": "q.faq_residency.q10_migracion_appointment",
       "answer_card_id": "card.faq_residency.q10_migracion_appointment",
       "topic_id": "topic.faq_residency",
-      "ask_frequency": 76,
+      "ask_frequency": 77,
       "locales": {
         "ru": [
           "Как записаться в Migración на подачу резиденции и можно ли записываться до приезда в Уругвай?"
@@ -735,7 +795,7 @@
       "question_id": "q.faq_locations.q03_which_city",
       "answer_card_id": "card.faq_locations.q03_which_city",
       "topic_id": "topic.faq_locations",
-      "ask_frequency": 34,
+      "ask_frequency": 35,
       "locales": {
         "ru": [
           "Какой город выбрать для жизни?"
@@ -818,7 +878,7 @@
       "question_id": "q.faq_moving.q01_what_to_bring",
       "answer_card_id": "card.faq_moving.q01_what_to_bring",
       "topic_id": "topic.faq_moving",
-      "ask_frequency": 30,
+      "ask_frequency": 31,
       "locales": {
         "ru": [
           "Что брать с собой при переезде?"
@@ -1187,7 +1247,7 @@
       "question_id": "q.faq_documents.q02_sworn_translation",
       "answer_card_id": "card.faq_documents.q02_sworn_translation",
       "topic_id": "topic.faq_documents",
-      "ask_frequency": 11,
+      "ask_frequency": 12,
       "locales": {
         "ru": [
           "Нужен ли присяжный перевод (traductor público)?"

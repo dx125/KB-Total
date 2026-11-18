@@ -990,23 +990,23 @@
       "text": {
         "ru": {
           "title": "Как перевести деньги в Уругвай?",
-          "short": "Три рабочих пути: Wise, криптовалюта (USDT) с обналичиванием и банковский SWIFT-перевод.",
-          "body": "Самые частые варианты — Wise (быстро, хороший курс, мультивалюта), криптовалюта вроде USDT с последующим обменом на песо/доллары через P2P или обменник, и классический SWIFT на банковский счёт. Wise часто используют как промежуточный кошелёк, потому что прямое зачисление на некоторые местные счета ограничено. Для крупных сумм держите подтверждение происхождения средств — банки и обменники могут его запросить, особенно по комплаенсу."
+          "short": "Чаще всего — Wise, криптовалюта (USDT) через местный обменник или P2P и SWIFT на банковский счёт; выбор зависит от того, откуда деньги.",
+          "body": "Самые частые варианты — Wise, криптовалюта (USDT) с обменом в местном обменнике или через P2P и классический SWIFT на банковский счёт. Из Wise песо можно отправить на любой местный счёт, а доллары — только по SWIFT. PayPal и Payoneer выводят в Prex или на карту Visa местного банка. Из России прямого SWIFT нет — используют банк третьей страны или крипту. Для крупных сумм заранее подготовьте нотариальный сертификат о происхождении средств: банки и обменники его спрашивают. Сравнение маршрутов — в карточке «Как завести деньги в Уругвай»."
         },
         "en": {
           "title": "How do I send money to Uruguay?",
-          "short": "Three working routes: Wise, crypto (USDT) cashed out, and a bank SWIFT transfer.",
-          "body": "The most common options are Wise (fast, good rate, multi-currency), crypto such as USDT then swapped to pesos/dollars via P2P or an exchanger, and a classic SWIFT to a bank account. Wise is often used as an in-between wallet because direct credit to some local accounts is limited. For larger sums keep proof of the source of funds — banks and exchangers may ask for it, especially for compliance."
+          "short": "Most often Wise, crypto (USDT) via a local exchange or P2P, and SWIFT to a bank account; the choice depends on where the money comes from.",
+          "body": "The most common options are Wise, crypto (USDT) exchanged at a local exchange office or via P2P, and a classic SWIFT to a bank account. From Wise you can send pesos to any local account, but US dollars only by SWIFT. PayPal and Payoneer withdraw to Prex or to the Visa card of a local bank. There is no direct SWIFT from Russia — people use a bank in a third country or crypto. For large amounts, prepare a notarial certificate of origin of funds in advance: banks and exchanges ask for it. A comparison of routes is in the “Bringing money into Uruguay” card."
         },
         "es": {
           "title": "¿Cómo envío dinero a Uruguay?",
-          "short": "Tres vías que funcionan: Wise, cripto (USDT) convertida y transferencia bancaria SWIFT.",
-          "body": "Las opciones más comunes son Wise (rápido, buen tipo de cambio, multidivisa), cripto como USDT luego cambiada a pesos/dólares vía P2P o cambista, y un SWIFT clásico a una cuenta bancaria. Wise se usa a menudo como billetera intermedia porque el acreditamiento directo a algunas cuentas locales es limitado. Para montos grandes, guarda el comprobante de origen de fondos — bancos y cambistas pueden pedirlo, sobre todo por cumplimiento."
+          "short": "Lo más común: Wise, cripto (USDT) a través de una casa de cambio local o P2P, y SWIFT a una cuenta bancaria; la elección depende del origen del dinero.",
+          "body": "Las opciones más comunes son Wise, cripto (USDT) cambiada en una casa de cambio local o por P2P, y el SWIFT clásico a una cuenta bancaria. Desde Wise se pueden enviar pesos a cualquier cuenta local, pero dólares solo por SWIFT. PayPal y Payoneer se retiran a Prex o a la tarjeta Visa de un banco local. Desde Rusia no hay SWIFT directo: se usa un banco de un tercer país o cripto. Para montos grandes, prepare con antelación un certificado notarial de origen de los fondos: bancos y casas de cambio lo piden. La comparación de vías está en la tarjeta «Cómo traer dinero a Uruguay»."
         },
         "de": {
           "title": "Wie überweise ich Geld nach Uruguay?",
-          "short": "Drei funktionierende Wege: Wise, Krypto (USDT) mit Auszahlung und eine SWIFT-Banküberweisung.",
-          "body": "Die häufigsten Optionen sind Wise (schnell, guter Kurs, Multiwährung), Krypto wie USDT mit anschließendem Tausch in Pesos/Dollar über P2P oder Wechsler sowie ein klassischer SWIFT auf ein Bankkonto. Wise wird oft als Zwischen-Wallet genutzt, da die direkte Gutschrift auf manche lokalen Konten eingeschränkt ist. Bei größeren Beträgen den Herkunftsnachweis aufbewahren — Banken und Wechsler können ihn verlangen, besonders aus Compliance-Gründen."
+          "short": "Meist Wise, Krypto (USDT) über eine lokale Wechselstube oder P2P und SWIFT auf ein Bankkonto; die Wahl hängt davon ab, woher das Geld kommt.",
+          "body": "Am häufigsten sind Wise, Krypto (USDT), getauscht bei einer lokalen Wechselstube oder per P2P, und klassisches SWIFT auf ein Bankkonto. Von Wise lassen sich Pesos auf jedes lokale Konto senden, US-Dollar aber nur per SWIFT. PayPal und Payoneer zahlen auf Prex oder die Visa-Karte einer lokalen Bank aus. Aus Russland gibt es kein direktes SWIFT – man nutzt eine Bank in einem Drittland oder Krypto. Bereiten Sie für große Beträge vorab ein notarielles Herkunftszertifikat vor: Banken und Wechselstuben verlangen es. Ein Vergleich der Wege steht in der Karte „Geld nach Uruguay bringen“."
         }
       },
       "service": {
@@ -1062,23 +1062,23 @@
       "text": {
         "ru": {
           "title": "Можно ли жить на крипту и как обналичить USDT?",
-          "short": "Да, многие так делают: USDT обналичивают через P2P или обменники; крипта удобна для ввода средств, но это не повседневное платёжное средство.",
-          "body": "Криптой (чаще USDT) активно пользуются как способом завести деньги в страну: её обменивают на наличные или зачисляют на счёт через P2P-сделки и специализированные обменники. В повседневных магазинах криптой почти не платят — нужны песо или карта. Учитывайте курс, комиссии и репутацию контрагента при P2P, а также возможные налоговые последствия при крупных оборотах. Для безопасности крупные сделки лучше дробить и проверять обменник."
+          "short": "Да, многие так живут: USDT меняют в местных обменниках (Criptala, Nexchange) или через P2P, а тратят крипто-картами; P2P грозит блокировкой счёта.",
+          "body": "Многие заводят деньги в страну через USDT/USDC, но в магазинах платят картой или песо. Легально обменять крипту можно в местных компаниях: Criptala (наличные в кассе RedPagos или песо на карту, комиссия по отзывам 1–2%) и Nexchange (чек e-factura и перевод на банковский счёт примерно за 1%). P2P на Binance даёт курс чуть лучше, но Prex и банки блокируют счета за P2P, а BROU закрывал счёт из-за денег, пришедших через USDT. Тратить без обмена можно крипто-картами (RedotPay, ether.fi, Tuyo и др.). Для крупных сумм храните чеки обменника и сертификат о происхождении средств, налоговые вопросы уточняйте у contador. Подробности — в карточке «Крипта → песо или доллары»."
         },
         "en": {
           "title": "Can I live on crypto and how do I cash out USDT?",
-          "short": "Yes, many do: USDT is cashed out via P2P or exchangers; crypto is great for bringing money in but isn't an everyday payment method.",
-          "body": "Crypto (usually USDT) is widely used as a way to bring money into the country: it is swapped to cash or credited to an account through P2P deals and specialised exchangers. You rarely pay with crypto in everyday shops — you need pesos or a card. Mind the rate, fees and counterparty reputation in P2P, plus possible tax implications on large volumes. For safety, split big trades and vet the exchanger."
+          "short": "Yes, many people do: USDT is exchanged at local exchanges (Criptala, Nexchange) or via P2P and spent with crypto cards; P2P risks an account block.",
+          "body": "Many people bring money into the country as USDT/USDC but pay in shops by card or in pesos. You can exchange crypto legally at local companies: Criptala (cash at a RedPagos counter or pesos to your card, fees of 1–2% according to reviews) and Nexchange (an e-factura receipt and a transfer to your bank account for about 1%). P2P on Binance gives a slightly better rate, but Prex and banks block accounts for P2P, and BROU closed an account because of money that came via USDT. You can spend without exchanging using crypto cards (RedotPay, ether.fi, Tuyo and others). For large amounts keep the exchange receipts and a certificate of origin of funds, and check tax questions with a contador. Details are in the “Crypto → pesos or dollars” card."
         },
         "es": {
           "title": "¿Se puede vivir de cripto y cómo convierto USDT?",
-          "short": "Sí, muchos lo hacen: el USDT se convierte por P2P o cambistas; la cripto es ideal para ingresar dinero, pero no es medio de pago diario.",
-          "body": "La cripto (por lo general USDT) se usa mucho como forma de ingresar dinero al país: se cambia a efectivo o se acredita en una cuenta mediante operaciones P2P y cambistas especializados. En los comercios del día a día casi no se paga con cripto — hacen falta pesos o tarjeta. Atención al tipo de cambio, las comisiones y la reputación de la contraparte en P2P, además de posibles implicancias fiscales en volúmenes grandes. Por seguridad, divide las operaciones grandes y verifica al cambista."
+          "short": "Sí, muchos lo hacen: el USDT se cambia en casas de cambio locales (Criptala, Nexchange) o por P2P y se gasta con tarjetas cripto; el P2P arriesga un bloqueo de cuenta.",
+          "body": "Muchos traen dinero al país como USDT/USDC, pero en los comercios pagan con tarjeta o en pesos. La cripto se puede cambiar legalmente en empresas locales: Criptala (efectivo en una caja de RedPagos o pesos a la tarjeta, con una comisión del 1–2% según los miembros) y Nexchange (comprobante e-factura y transferencia a su cuenta bancaria por alrededor del 1%). El P2P en Binance da un tipo de cambio algo mejor, pero Prex y los bancos bloquean cuentas por P2P, y el BROU cerró una cuenta por dinero que llegó vía USDT. Se puede gastar sin cambiar con tarjetas cripto (RedotPay, ether.fi, Tuyo y otras). Para montos grandes guarde los comprobantes de la casa de cambio y un certificado de origen de los fondos, y consulte los temas fiscales con un contador. Detalles en la tarjeta «Cripto → pesos o dólares»."
         },
         "de": {
           "title": "Kann ich von Krypto leben und wie zahle ich USDT aus?",
-          "short": "Ja, viele tun das: USDT wird über P2P oder Wechsler ausgezahlt; Krypto eignet sich zum Geldtransfer, ist aber kein Alltagszahlmittel.",
-          "body": "Krypto (meist USDT) wird viel genutzt, um Geld ins Land zu bringen: Es wird über P2P-Geschäfte und spezialisierte Wechsler in Bargeld getauscht oder einem Konto gutgeschrieben. In Alltagsgeschäften zahlt man kaum mit Krypto — man braucht Pesos oder Karte. Achte bei P2P auf Kurs, Gebühren und Ruf der Gegenseite sowie auf mögliche steuerliche Folgen bei großen Volumina. Aus Sicherheit große Geschäfte aufteilen und den Wechsler prüfen."
+          "short": "Ja, viele tun das: USDT wird bei lokalen Wechselstuben (Criptala, Nexchange) oder per P2P getauscht und mit Krypto-Karten ausgegeben; P2P riskiert eine Kontosperre.",
+          "body": "Viele bringen Geld als USDT/USDC ins Land, zahlen in Geschäften aber mit Karte oder in Pesos. Legal tauschen kann man bei lokalen Firmen: Criptala (Bargeld an einem RedPagos-Schalter oder Pesos auf die Karte, laut Mitgliedern 1–2 % Gebühr) und Nexchange (Beleg e-factura und Überweisung aufs Bankkonto für etwa 1 %). P2P auf Binance bietet einen etwas besseren Kurs, aber Prex und Banken sperren Konten wegen P2P, und die BROU schloss ein Konto wegen Geldes, das über USDT kam. Ohne Tausch kann man mit Krypto-Karten (RedotPay, ether.fi, Tuyo u. a.) ausgeben. Bewahren Sie bei großen Beträgen die Belege der Wechselstube und ein Herkunftszertifikat auf und klären Sie Steuerfragen mit einem contador. Details in der Karte „Krypto → Pesos oder Dollar“."
         }
       },
       "service": {
@@ -1098,23 +1098,23 @@
       "text": {
         "ru": {
           "title": "Работает ли Wise в Уругвае?",
-          "short": "Да, Wise активно используют для переводов и оплаты картой, но прямое зачисление на некоторые местные счета ограничено.",
-          "body": "Wise популярен у релокантов: мультивалютный баланс, выгодный курс, карта для оплат и снятия. Им удобно получать доход из-за рубежа и переводить деньги между странами. Ограничение — не на каждый уругвайский банковский счёт можно напрямую завести деньги через Wise, поэтому часто комбинируют с Prex, криптой или снятием наличных. Перед крупной операцией проверяйте текущие лимиты и поддерживаемые направления."
+          "short": "Да: счёт и балансы Wise открываются в Уругвае, песо уходят на любой местный счёт, но карту Wise здесь не выдают, а доллары идут только по SWIFT.",
+          "body": "Резидент Уругвая может открыть Wise онлайн, держать балансы и получать реквизиты в USD, EUR и других валютах. Песо из Wise отправляются на любой уругвайский банковский счёт (в банке платёж приходит от Prex, партнёра Wise), обычно до 2 рабочих дней; доллары — только по SWIFT с комиссиями банков. Карту Wise для Уругвая не выпускают. Пополнение Wise с уругвайской карты стоит около 5%. С декабря 2025 Wise блокирует карты россиян и белорусов без ВНЖ в ЕЭЗ, но их счета работают. Подробности — в карточке «Wise в Уругвае»."
         },
         "en": {
           "title": "Does Wise work in Uruguay?",
-          "short": "Yes, Wise is widely used for transfers and card payments, but direct credit to some local accounts is limited.",
-          "body": "Wise is popular with relocators: a multi-currency balance, a good rate, and a card for payments and withdrawals. It's handy for receiving income from abroad and moving money between countries. The limitation is that you can't fund every Uruguayan bank account directly via Wise, so people often combine it with Prex, crypto or cash withdrawals. Before a large operation, check the current limits and supported routes."
+          "short": "Yes: a Wise account and balances can be opened in Uruguay and pesos go to any local account, but no Wise card is issued here and US dollars go only by SWIFT.",
+          "body": "A Uruguay resident can open Wise online, hold balances and get receiving details in USD, EUR and other currencies. Pesos from Wise go to any Uruguayan bank account (at the bank the payment arrives from Prex, Wise’s partner), usually within 2 working days; US dollars go only by SWIFT, with bank fees. No Wise card is issued for Uruguay. Topping up Wise from a Uruguayan card costs about 5%. Since December 2025 Wise blocks the cards of Russians and Belarusians without EEA residence, but their accounts keep working. Details are in the “Wise in Uruguay” card."
         },
         "es": {
           "title": "¿Funciona Wise en Uruguay?",
-          "short": "Sí, Wise se usa mucho para transferencias y pagos con tarjeta, pero el acreditamiento directo a algunas cuentas locales es limitado.",
-          "body": "Wise es popular entre quienes se mudan: saldo multidivisa, buen tipo de cambio y una tarjeta para pagar y retirar. Es cómodo para recibir ingresos del exterior y mover dinero entre países. La limitación es que no se puede fondear directamente toda cuenta bancaria uruguaya con Wise, por eso muchos lo combinan con Prex, cripto o retiros de efectivo. Antes de una operación grande, revisa los límites vigentes y las rutas admitidas."
+          "short": "Sí: en Uruguay se pueden abrir cuenta y saldos de Wise y los pesos llegan a cualquier cuenta local, pero aquí no se emite la tarjeta Wise y los dólares van solo por SWIFT.",
+          "body": "Un residente en Uruguay puede abrir Wise online, tener saldos y obtener datos para recibir en USD, EUR y otras monedas. Los pesos desde Wise se envían a cualquier cuenta bancaria uruguaya (en el banco el pago llega de Prex, socio de Wise), en general en hasta 2 días hábiles; los dólares, solo por SWIFT, con comisiones bancarias. No se emite tarjeta Wise para Uruguay. Cargar Wise con una tarjeta uruguaya cuesta alrededor del 5%. Desde diciembre de 2025 Wise bloquea las tarjetas de rusos y bielorrusos sin residencia en el EEE, aunque sus cuentas siguen funcionando. Detalles en la tarjeta «Wise en Uruguay»."
         },
         "de": {
           "title": "Funktioniert Wise in Uruguay?",
-          "short": "Ja, Wise wird viel für Überweisungen und Kartenzahlungen genutzt, doch die direkte Gutschrift auf manche lokalen Konten ist begrenzt.",
-          "body": "Wise ist bei Umziehenden beliebt: Multiwährungsguthaben, guter Kurs und eine Karte zum Zahlen und Abheben. Praktisch, um Einkommen aus dem Ausland zu erhalten und Geld zwischen Ländern zu bewegen. Die Einschränkung: Nicht jedes uruguayische Bankkonto lässt sich direkt über Wise speisen, daher kombiniert man es oft mit Prex, Krypto oder Bargeldabhebungen. Prüfe vor einer großen Transaktion die aktuellen Limits und unterstützten Routen."
+          "short": "Ja: Konto und Guthaben bei Wise lassen sich in Uruguay eröffnen, und Pesos gehen auf jedes lokale Konto, aber eine Wise-Karte gibt es hier nicht, und US-Dollar gehen nur per SWIFT.",
+          "body": "Wer in Uruguay lebt, kann Wise online eröffnen, Guthaben halten und Empfangsdaten in USD, EUR und anderen Währungen erhalten. Pesos von Wise gehen auf jedes uruguayische Bankkonto (bei der Bank kommt die Zahlung von Prex, dem Partner von Wise), meist innerhalb von 2 Werktagen; US-Dollar nur per SWIFT mit Bankgebühren. Eine Wise-Karte wird für Uruguay nicht ausgegeben. Das Aufladen von Wise mit einer uruguayischen Karte kostet etwa 5 %. Seit Dezember 2025 sperrt Wise die Karten von Russen und Belarussen ohne EWR-Aufenthaltstitel, ihre Konten funktionieren aber weiter. Details in der Karte „Wise in Uruguay“."
         }
       },
       "service": {
@@ -3805,6 +3805,115 @@
           "title": "Soll ich Geburts- und Heiratsurkunden vor oder nach Migración beim Registro Civil einreichen?",
           "short": "Für die vorläufige cédula braucht man das Registro Civil nicht, es kann also nach Migración erfolgen; braucht Migración die Urkunden (Familie, Namensänderung), reicht man sie zuerst dort ein – das Registro Civil behält die Originale.",
           "body": "Laut Mitgliedern wird die vorläufige cédula (en trámite) auch ohne Registro Civil ausgestellt, die Urkunden können also nach dem Migración-Besuch eingereicht werden. Das Registro Civil behält die Originale, und Fehler dort werden mit Termin innerhalb von etwa zwei Monaten korrigiert – ein Mitglied konnte einen Fehler nicht rechtzeitig vor der Einreichung bei Migración beheben lassen. Wer allein und ohne Namensänderung beantragt, bucht laut einigen Mitgliedern gleich das Registro Civil; bei Familien oder nach einer Namensänderung braucht Migración die Urkunden, sie gehen daher zuerst dorthin. Steht eine Reise bevor und liegen die Unterlagen beim Registro Civil, rieten Mitglieder, frühzeitig hinzugehen und einen Aufschub zu erbitten, das Original dabei. Bedingungen ändern sich – prüfen."
+        }
+      }
+    },
+    {
+      "card_id": "card.faq_money_crypto.q05_paypal_withdraw",
+      "topic_id": "topic.faq_money_crypto",
+      "ask_signal": 189,
+      "sensitivity_tags": [
+        "financial"
+      ],
+      "service": {
+        "source_intent": "How do I withdraw money from PayPal in Uruguay (to a local card, Prex or a bank account) and what does it cost?",
+        "kind": "faq_answer",
+        "evidence": "telegram_chat_synthesis",
+        "note": "Answer card for the question of the same meaning; see dataset-patches/questions.json for the question + ask_frequency."
+      },
+      "text": {
+        "ru": {
+          "title": "Как вывести деньги с PayPal в Уругвае?",
+          "short": "На карту Visa местного банка (фикс около 5 USD) или в Prex (фикс около 4,88 USD); на банковский счёт — только в песо и невыгодно.",
+          "body": "Регион аккаунта PayPal должен быть Уругвай. Чаще всего выводят на дебетовую карту Visa уругвайского банка — фикс около 5 USD; Itaú и Santander зачисляют за минуты, BROU — только на карту Visa BROU и примерно за 2 рабочих дня. Второй вариант — привязать PayPal в приложении Prex: фикс 4,88 USD независимо от суммы. Вывод на банковский счёт возможен только в песо по курсу PayPal и с комиссией — невыгодно. Приём оплаты за услуги через PayPal Business стоит около 5,5%, а первый входящий платёж могут заморозить до 21 дня. Подробности — в карточке «PayPal в Уругвае»."
+        },
+        "en": {
+          "title": "How do I withdraw money from PayPal in Uruguay?",
+          "short": "To the Visa card of a local bank (a flat fee of about 5 USD) or to Prex (a flat fee of about 4.88 USD); to a bank account only in pesos and at a poor rate.",
+          "body": "Your PayPal account region must be Uruguay. Most people withdraw to the Visa debit card of a Uruguayan bank for a flat fee of about 5 USD; Itaú and Santander credit it within minutes, BROU only to a Visa BROU card and in about 2 working days. The other option is to link PayPal in the Prex app: a flat 4.88 USD regardless of the amount. Withdrawing to a bank account is possible only in pesos, at PayPal’s rate and with a fee — not worth it. Receiving payment for services through PayPal Business costs about 5.5%, and the first incoming payment may be held for up to 21 days. Details are in the “PayPal in Uruguay” card."
+        },
+        "es": {
+          "title": "¿Cómo retiro dinero de PayPal en Uruguay?",
+          "short": "A la tarjeta Visa de un banco local (costo fijo de unos 5 USD) o a Prex (costo fijo de unos 4,88 USD); a una cuenta bancaria, solo en pesos y con mal tipo de cambio.",
+          "body": "La región de su cuenta PayPal debe ser Uruguay. Lo más común es retirar a la tarjeta Visa de débito de un banco uruguayo por un costo fijo de unos 5 USD; Itaú y Santander acreditan en minutos, el BROU solo a una tarjeta Visa BROU y en unos 2 días hábiles. La otra opción es vincular PayPal en la app de Prex: fijo de 4,88 USD sin importar el monto. El retiro a cuenta bancaria solo es posible en pesos, al tipo de cambio de PayPal y con comisión: no conviene. Cobrar servicios con PayPal Business cuesta alrededor del 5,5%, y el primer pago entrante puede quedar retenido hasta 21 días. Detalles en la tarjeta «PayPal en Uruguay»."
+        },
+        "de": {
+          "title": "Wie zahle ich in Uruguay Geld von PayPal aus?",
+          "short": "Auf die Visa-Karte einer lokalen Bank (pauschal etwa 5 USD) oder auf Prex (pauschal etwa 4,88 USD); auf ein Bankkonto nur in Pesos und zu einem schlechten Kurs.",
+          "body": "Die Region Ihres PayPal-Kontos muss Uruguay sein. Meist wird auf die Visa-Debitkarte einer uruguayischen Bank ausgezahlt, pauschal etwa 5 USD; Itaú und Santander schreiben innerhalb von Minuten gut, die BROU nur auf eine Visa-BROU-Karte und in etwa 2 Werktagen. Alternativ verknüpfen Sie PayPal in der Prex-App: pauschal 4,88 USD unabhängig vom Betrag. Auf ein Bankkonto geht es nur in Pesos, zum PayPal-Kurs und mit Gebühr – lohnt sich nicht. Zahlungen für Dienstleistungen über PayPal Business kosten etwa 5,5 %, und die erste eingehende Zahlung kann bis zu 21 Tage zurückgehalten werden. Details in der Karte „PayPal in Uruguay“."
+        }
+      }
+    },
+    {
+      "card_id": "card.faq_money_crypto.q06_from_russia",
+      "topic_id": "topic.faq_money_crypto",
+      "ask_signal": 253,
+      "sensitivity_tags": [
+        "financial",
+        "legal"
+      ],
+      "service": {
+        "source_intent": "How can I transfer money (salary, savings, proceeds of a sale) from Russia to Uruguay given sanctions and the lack of direct SWIFT?",
+        "kind": "faq_answer",
+        "evidence": "telegram_chat_synthesis",
+        "note": "Answer card for the question of the same meaning; see dataset-patches/questions.json for the question + ask_frequency."
+      },
+      "text": {
+        "ru": {
+          "title": "Как перевести деньги из России в Уругвай?",
+          "short": "Прямого SWIFT нет: через банк третьей страны (Армения, Грузия, Казахстан) и затем SWIFT, через крипту и местный обменник; небольшие суммы — на карту.",
+          "body": "Российские банки напрямую в Уругвай не переводят. Для крупных сумм используют банк третьей страны: рубли переводят в банк Армении, Грузии или Казахстана, конвертируют в доллары или евро и отправляют SWIFT на свой счёт в Уругвае; до зачисления отдайте в банк нотариальный сертификат о происхождении средств. Второй путь — рубли в USDT через P2P и обмен в местном обменнике с чеком (Criptala, Nexchange); учтите, что российские банки блокируют карты за P2P. Небольшие суммы доходят переводом на карту Visa Itaú (быстро) или Visa BROU (около 2 дней). Наличные больше 10 000 USD декларируются на таможне. Подробности — в карточке «Как перевести деньги из России и СНГ»."
+        },
+        "en": {
+          "title": "How can I transfer money from Russia to Uruguay?",
+          "short": "There is no direct SWIFT: go via a bank in a third country (Armenia, Georgia, Kazakhstan) and then SWIFT, or via crypto and a local exchange; small amounts to a card.",
+          "body": "Russian banks do not transfer directly to Uruguay. For large amounts people use a bank in a third country: rubles go to a bank in Armenia, Georgia or Kazakhstan, are converted to dollars or euros and sent by SWIFT to your own account in Uruguay; before the money is credited, give the bank a notarial certificate of origin of funds. The second route is rubles into USDT via P2P and an exchange at a local exchange office that issues a receipt (Criptala, Nexchange); note that Russian banks block cards for P2P. Small amounts arrive as a transfer to an Itaú Visa card (fast) or a BROU Visa card (about 2 days). Cash over 10,000 USD must be declared at customs. Details are in the “Sending money from Russia and the CIS” card."
+        },
+        "es": {
+          "title": "¿Cómo transfiero dinero de Rusia a Uruguay?",
+          "short": "No hay SWIFT directo: a través de un banco de un tercer país (Armenia, Georgia, Kazajistán) y luego SWIFT, o vía cripto y una casa de cambio local; montos chicos, a una tarjeta.",
+          "body": "Los bancos rusos no transfieren directamente a Uruguay. Para montos grandes se usa un banco de un tercer país: los rublos se envían a un banco de Armenia, Georgia o Kazajistán, se convierten a dólares o euros y se envían por SWIFT a su propia cuenta en Uruguay; antes de la acreditación, entregue al banco un certificado notarial de origen de los fondos. La segunda vía es pasar rublos a USDT por P2P y cambiarlos en una casa de cambio local que emite comprobante (Criptala, Nexchange); tenga en cuenta que los bancos rusos bloquean tarjetas por P2P. Los montos chicos llegan por transferencia a una tarjeta Visa de Itaú (rápido) o Visa del BROU (unos 2 días). El efectivo de más de 10.000 USD se declara en Aduana. Detalles en la tarjeta «Cómo enviar dinero de Rusia y la CEI»."
+        },
+        "de": {
+          "title": "Wie überweise ich Geld aus Russland nach Uruguay?",
+          "short": "Es gibt kein direktes SWIFT: über eine Bank in einem Drittland (Armenien, Georgien, Kasachstan) und dann SWIFT oder über Krypto und eine lokale Wechselstube; kleine Beträge auf eine Karte.",
+          "body": "Russische Banken überweisen nicht direkt nach Uruguay. Für große Beträge nutzt man eine Bank in einem Drittland: Rubel gehen an eine Bank in Armenien, Georgien oder Kasachstan, werden in Dollar oder Euro getauscht und per SWIFT auf Ihr eigenes Konto in Uruguay geschickt; geben Sie der Bank vor der Gutschrift ein notarielles Herkunftszertifikat. Der zweite Weg: Rubel per P2P in USDT tauschen und bei einer lokalen Wechselstube mit Beleg umtauschen (Criptala, Nexchange); beachten Sie, dass russische Banken Karten wegen P2P sperren. Kleine Beträge kommen per Überweisung auf eine Itaú-Visa (schnell) oder BROU-Visa (etwa 2 Tage) an. Bargeld über 10.000 USD ist beim Zoll anzumelden. Details in der Karte „Geld aus Russland und der GUS nach Uruguay überweisen“."
+        }
+      }
+    },
+    {
+      "card_id": "card.faq_money_crypto.q07_swift_cost",
+      "topic_id": "topic.faq_money_crypto",
+      "ask_signal": 294,
+      "sensitivity_tags": [
+        "financial"
+      ],
+      "service": {
+        "source_intent": "How much does it cost to receive an international SWIFT transfer into a Uruguayan bank (BROU, Itaú), and what can go wrong?",
+        "kind": "faq_answer",
+        "evidence": "telegram_chat_synthesis",
+        "note": "Answer card for the question of the same meaning; see dataset-patches/questions.json for the question + ask_frequency."
+      },
+      "text": {
+        "ru": {
+          "title": "Сколько стоит получить SWIFT-перевод в уругвайский банк?",
+          "short": "BROU по тарифу берёт 0,4% (минимум 35, максимум 100 USD), Itaú — около 10 USD; сверху удерживают банки-корреспонденты.",
+          "body": "По тарифу BROU входящий перевод стоит 0,4% (минимум 35, максимум 100 USD), а переводы меньше 100 USD возвращаются отправителю; SWIFT BROU — BROUUYMMXXX, номер счёта — 14 цифр. В Itaú участники платят около 10 USD, а если отправитель указывает корреспондентом JP Morgan Chase (CHASUS33), больше ничего не удерживают. Каждый банк-посредник может забрать ещё 15–50 USD. BROU принимает переводы только от банков (не от платёжных систем) и может заморозить деньги до объяснения их происхождения — для крупных сумм заранее отдайте нотариальный сертификат о происхождении средств. Prex и OCA SWIFT не принимают. Подробности — в карточке «SWIFT в уругвайский банк»."
+        },
+        "en": {
+          "title": "How much does it cost to receive a SWIFT transfer into a Uruguayan bank?",
+          "short": "BROU charges 0.4% by tariff (minimum 35, maximum 100 USD), Itaú about 10 USD; correspondent banks deduct on top.",
+          "body": "By BROU’s tariff an incoming transfer costs 0.4% (minimum 35, maximum 100 USD), and transfers under 100 USD are returned to the sender; BROU’s SWIFT is BROUUYMMXXX and the account number has 14 digits. At Itaú members pay about 10 USD, and if the sender names JP Morgan Chase (CHASUS33) as the correspondent, nothing else is deducted. Each intermediary bank may take another 15–50 USD. BROU accepts transfers only from banks (not from payment systems) and may freeze the money until you explain its origin — for large amounts, hand in a notarial certificate of origin of funds in advance. Prex and OCA do not accept SWIFT. Details are in the “SWIFT into a Uruguayan bank” card."
+        },
+        "es": {
+          "title": "¿Cuánto cuesta recibir una transferencia SWIFT en un banco uruguayo?",
+          "short": "El BROU cobra por tarifa un 0,4% (mínimo 35, máximo 100 USD), Itaú unos 10 USD; los bancos corresponsales descuentan aparte.",
+          "body": "Según la tarifa del BROU, una transferencia recibida cuesta un 0,4% (mínimo 35, máximo 100 USD) y las transferencias menores a 100 USD se devuelven al emisor; el SWIFT del BROU es BROUUYMMXXX y el número de cuenta tiene 14 dígitos. En Itaú los miembros pagan unos 10 USD y, si el remitente indica como corresponsal a JP Morgan Chase (CHASUS33), no se descuenta nada más. Cada banco intermediario puede llevarse otros 15–50 USD. El BROU acepta transferencias solo de bancos (no de sistemas de pago) y puede congelar el dinero hasta que se explique su origen: para montos grandes, entregue con antelación un certificado notarial de origen de los fondos. Prex y OCA no aceptan SWIFT. Detalles en la tarjeta «SWIFT a un banco uruguayo»."
+        },
+        "de": {
+          "title": "Was kostet der Empfang einer SWIFT-Überweisung bei einer uruguayischen Bank?",
+          "short": "Die BROU berechnet laut Tarif 0,4 % (mindestens 35, höchstens 100 USD), Itaú etwa 10 USD; Korrespondenzbanken ziehen zusätzlich ab.",
+          "body": "Laut BROU-Tarif kostet eine eingehende Überweisung 0,4 % (mindestens 35, höchstens 100 USD), Überweisungen unter 100 USD gehen an den Absender zurück; der SWIFT-Code der BROU lautet BROUUYMMXXX, die Kontonummer hat 14 Ziffern. Bei Itaú zahlen Mitglieder etwa 10 USD, und wenn der Absender JP Morgan Chase (CHASUS33) als Korrespondenzbank angibt, wird nichts weiter abgezogen. Jede Zwischenbank kann weitere 15–50 USD einbehalten. Die BROU nimmt Überweisungen nur von Banken (nicht von Zahlungssystemen) an und kann das Geld bis zur Klärung der Herkunft einfrieren – geben Sie bei großen Beträgen vorab ein notarielles Herkunftszertifikat ab. Prex und OCA nehmen kein SWIFT an. Details in der Karte „SWIFT auf eine uruguayische Bank“."
         }
       }
     }

@@ -6050,5 +6050,780 @@
         "body": "Das Wichtigste\n• Den Umtausch macht die Intendencia Ihres Departamentos; die Regeln unterscheiden sich und ändern sich. Wählen Sie das Amt, bevor Sie Dokumente in Russland bestellen.\n• Laut Mitgliedern nimmt die Intendencia de Montevideo seit dem 21. Oktober 2026 keine notariellen Kopien russischer Führerscheine mit Apostille mehr an und verlangt eine GIBDD-Bescheinigung. Das passt zur offiziellen Anleitung von Montevideo, die für Länder ohne Umtauschabkommen eine Bescheinigung über die Fahrerlaubnisdaten der ausstellenden Behörde in legalisierter Form verlangt.\n• Eine Konsulatsbescheinigung wird in Montevideo laut einem Mitglied nicht akzeptiert; zwei Wochen zuvor akzeptierte sie Maldonado.\n\nMontevideo: GIBDD-Bescheinigung mit Apostille\n• Erfolgreicher Fall am 12. November 2026: Ein 10 Jahre gültiger Führerschein wurde aufgrund einer GIBDD-Bescheinigung mit Apostille ausgestellt.\n• In Russland kann man sich weigern, die Apostille direkt auf die GIBDD-Bescheinigung zu setzen. Dann fertigt man eine notarielle Kopie der Bescheinigung an und lässt die Kopie apostillieren. Das Original mit dem blauen Stempel, von dem die Kopie erstellt wurde, mitbringen – es kann verlangt werden.\n• In russischen Regionen muss die Bescheinigung persönlich bei der GIBDD bestellt werden, und man sollte auf einem Papierexemplar mit Dienstsiegel bestehen: Auch bei Bitte um Papier kann eine elektronische Fassung geschickt werden, die ohne zusätzliche Schritte nicht genügt. Ein Notar kann möglicherweise einen Papierausdruck einer elektronisch signierten Bescheinigung beglaubigen – das ist zu klären.\n• Dauer: Die Apostille auf einer notariellen Kopie dauert etwa 5 Tage (das Justizministerium hat Unterschriftsproben der Notare); auf dem Original bis zu etwa 30 Tage (die Unterschrift des GIBDD-Leiters muss geprüft werden). Bestellung über die Website des Innenministeriums: einige Tage bis zur Registrierung des Antrags, dann bis zu 30 Tage Bearbeitung.\n\nMaldonado (Fall vom 6. Oktober 2026)\n• Ärztliche Untersuchung am Vortag (Certificado de Aptitud Psicofísica) in einer von der Intendencia anerkannten Klinik – das Mitglied ging zu Bioeste, 990 Pesos, ohne Termin: Blutdruck und Sehvermögen wurden geprüft, die Bescheinigung gab es sofort.\n• In der Führerscheinstelle der Intendencia legte es vor: die ärztliche Bescheinigung; eine notariell beglaubigte Kopie des russischen Führerscheins (Plastikkarte) mit Apostille; eine Übersetzung dieser Kopie ins Spanische durch einen vereidigten Übersetzer in Uruguay.\n• Formulare ausgefüllt, Foto gemacht, etwa 15 Minuten später gab es eine Plastikkarte der Klasse A (Entsprechung der russischen B). Der Termin für „Reválidas de Conducir Extranjeras“ wird online gebucht.\n• Ein weiterer berichteter Weg: Bescheinigung des russischen Konsulats über Führerschein, Klassen und Fahrpraxis (am besten gleich mit spanischer Übersetzung) → Termin bei der Intendencia → ärztliche Untersuchung → Ausstellung.\n\nTipps\n• Wenn Sie noch keine GIBDD-Bescheinigung mit Apostille haben, nur die Führerscheinkarte, überlegen Sie, wo Sie umtauschen: Mitglieder raten, nicht zu zögern, bis sich die Regeln überall geändert haben.\n• Bestätigen Sie die aktuellen Anforderungen bei der gewählten Intendencia, bevor Sie Dokumente bestellen."
       }
     }
+  },
+  {
+    "card_id": "card.money_transfers_currency_crypto.reference.ref_marshruty_perevoda",
+    "topic_id": "topic.money_transfers_currency_crypto",
+    "content_category": "reference",
+    "card_type": "summary",
+    "visibility": "public",
+    "status": "active",
+    "needs_review": true,
+    "staleness_risk": "high",
+    "sensitivity_level": "medium",
+    "sensitivity_tags": [
+      "financial",
+      "practical"
+    ],
+    "confidence": "medium",
+    "confidence_score": 0.55,
+    "quality_score": 0.6,
+    "review_reasons": [
+      "editorially_authored_card",
+      "rules_change_over_time",
+      "community_reports_not_officially_confirmed"
+    ],
+    "subtopic_ids": [
+      "subtopic.money_transfers_currency_crypto.reference"
+    ],
+    "keyword_ids": [
+      "kw.curated.perevod",
+      "kw.curated.mezhdunarodnye_perevody",
+      "kw.curated.swift",
+      "kw.curated.wise",
+      "kw.curated.usdt",
+      "kw.curated.proishozhdenie_sredstv",
+      "kw.curated.nalichnye"
+    ],
+    "glossary_term_ids": [
+      "term.brou",
+      "term.escribano"
+    ],
+    "entity_ids": [
+      "entity.brou",
+      "entity.itau",
+      "entity.prex",
+      "entity.redpagos",
+      "entity.abitab",
+      "entity.aduanas"
+    ],
+    "resource_ids": [
+      "resource.entity.brou",
+      "resource.entity.redpagos",
+      "resource.entity.abitab",
+      "resource.entity.aduanas"
+    ],
+    "related_card_ids": [
+      "card.money_transfers_currency_crypto.reference.ref_wise",
+      "card.money_transfers_currency_crypto.reference.ref_paypal",
+      "card.money_transfers_currency_crypto.reference.ref_payoneer_deel",
+      "card.money_transfers_currency_crypto.reference.ref_swift_v_banki",
+      "card.money_transfers_currency_crypto.reference.ref_kripta_v_nalichnye",
+      "card.money_transfers_currency_crypto.reference.ref_perevody_iz_rossii",
+      "card.money_transfers_currency_crypto.reference.ref_prex_koshelki",
+      "card.money_transfers_currency_crypto.reference.ref_nalichnye_perevody",
+      "card.faq_money_crypto.q01_transfer"
+    ],
+    "last_updated_from_message_date": "2026-11-16",
+    "service": {
+      "source_intent": "Decision map: which channel people use to bring money into Uruguay depending on the source (foreign salary/invoices, freelance platforms, savings from Russia/CIS, crypto, small family transfers), with typical costs and the main pitfalls.",
+      "kind": "reference",
+      "evidence": "telegram_chat_synthesis (2023-2026, emphasis on 2026-06..11) + web verification: BROU incoming-transfer tariff (brou.com.uy), Wise UYU transfer guide (wise.com help), cash declaration threshold (Ley 19.574 art. 29, impo.com.uy) (2026-11)",
+      "note": "Summary card; details and dated examples live in the linked provider cards. Fees and bank policies change often."
+    },
+    "text": {
+      "ru": {
+        "title": "Как завести деньги в Уругвай: какой способ под какую ситуацию",
+        "short": "Карта маршрутов по источнику денег — зарплата из-за рубежа, фриланс-платформы, сбережения из России/СНГ, крипта, переводы от родственников: что обычно выбирают участники, сколько это стоит и где подвох (по опыту чата на ноябрь 2026).",
+        "body": "Два правила для любого способа\n• Уругвайские банки принимают переводы, но спрашивают о происхождении средств. Для крупной суммы заранее закажите у escribano нотариальный сертификат о происхождении средств (certificado de origen de los fondos) и отдайте его в банк до зачисления.\n• Не смешивайте каналы: деньги, пришедшие через P2P или крипту, — частая причина блокировок в банках и в Prex.\n\nЗарплата или инвойсы от иностранной компании\n• SWIFT на свой счёт в уругвайском банке: входящий в Itaú по отзывам стоит около 10 USD, в BROU по тарифу 0,4% (минимум 35, максимум 100 USD), плюс банки-корреспонденты.\n• Или получать в Wise и отправлять себе песо на любой местный счёт; доллары из Wise в Уругвай идут только по SWIFT.\n\nPayPal, Payoneer, Deel\n• Вывод на Prex (привязка в приложении Prex) или на карту Visa местного банка; Deel платит и в крипто-финтехи. Подробности — в отдельных карточках.\n\nСбережения из России и СНГ\n• Прямого SWIFT из российских банков в Уругвай нет. Работают схемы через банк третьей страны (Армения, Грузия, Казахстан) с последующим SWIFT или через крипту и местный обменник с чеком.\n\nКрипта (USDT/USDC)\n• Официальные обменники (Criptala, Nexchange) с документами: наличные или перевод на счёт, комиссия по отзывам 1–2%. P2P дешевле, но грозит блокировкой счёта.\n\nНебольшие суммы от родственников\n• Western Union или MoneyGram с выдачей наличных в Abitab/RedPagos; перевод на карту Visa Itaú (Visa Direct) приходит быстро.\n\nНаличные через границу\n• Ввоз и вывоз наличных на сумму больше 10 000 USD нужно декларировать на таможне (Ley 19.574, ст. 29); за недекларирование — штраф.\n\nКурс\n• В 2026 году P2P-курс в песо был на 1–2 песо за доллар выше официального, но это плата за риск. Сравнивайте итоговую сумму в песо, а не заявленную комиссию."
+      },
+      "en": {
+        "title": "Bringing money into Uruguay: which route for which situation",
+        "short": "A route map by source of funds — a foreign salary, freelance platforms, savings from Russia/CIS, crypto, transfers from relatives: what members usually choose, what it costs and where the catch is (chat experience as of November 2026).",
+        "body": "Two rules for any route\n• Uruguayan banks accept transfers but ask where the money comes from. For a large amount, have an escribano (notary) prepare a certificate of origin of funds (certificado de origen de los fondos) in advance and give it to the bank before the money arrives.\n• Do not mix channels: money that arrived via P2P or crypto is a common reason for account blocks at banks and at Prex.\n\nSalary or invoices from a foreign company\n• SWIFT to your own account at a Uruguayan bank: members report about 10 USD for an incoming transfer at Itaú; BROU charges 0.4% by tariff (minimum 35, maximum 100 USD), plus correspondent banks.\n• Or receive into Wise and send yourself pesos to any local account; US dollars from Wise reach Uruguay only via SWIFT.\n\nPayPal, Payoneer, Deel\n• Withdraw to Prex (linked in the Prex app) or to the Visa card of a local bank; Deel also pays out to crypto fintechs. Details are in separate cards.\n\nSavings from Russia and the CIS\n• There is no direct SWIFT from Russian banks to Uruguay. Working routes go through a bank in a third country (Armenia, Georgia, Kazakhstan) followed by SWIFT, or through crypto and a local exchange that issues a receipt.\n\nCrypto (USDT/USDC)\n• Official exchanges (Criptala, Nexchange) with documents: cash or a transfer to your account, with fees of 1–2% according to reviews. P2P is cheaper but can get your account blocked.\n\nSmall amounts from relatives\n• Western Union or MoneyGram with cash pick-up at Abitab/RedPagos; a transfer to an Itaú Visa card (Visa Direct) arrives quickly.\n\nCash across the border\n• Bringing in or taking out more than 10,000 USD in cash must be declared at customs (Ley 19.574, art. 29); failing to declare is fined.\n\nExchange rate\n• In 2026 the P2P peso rate was 1–2 pesos per dollar above the official rate, but that is the price of the risk. Compare the final amount in pesos, not the advertised fee."
+      },
+      "es": {
+        "title": "Cómo traer dinero a Uruguay: qué vía para cada situación",
+        "short": "Un mapa de vías según el origen del dinero — sueldo del exterior, plataformas freelance, ahorros de Rusia/CEI, cripto, envíos de familiares: qué suelen elegir los miembros, cuánto cuesta y cuál es la trampa (experiencia del chat a noviembre de 2026).",
+        "body": "Dos reglas para cualquier vía\n• Los bancos uruguayos aceptan transferencias, pero preguntan por el origen del dinero. Para un monto grande, pida con antelación a un escribano un certificado de origen de los fondos y entréguelo al banco antes de que llegue el dinero.\n• No mezcle canales: el dinero que llegó por P2P o cripto es un motivo frecuente de bloqueos en bancos y en Prex.\n\nSueldo o facturas de una empresa extranjera\n• SWIFT a su propia cuenta en un banco uruguayo: los miembros reportan unos 10 USD por transferencia recibida en Itaú; el BROU cobra por tarifa un 0,4% (mínimo 35, máximo 100 USD), más los bancos corresponsales.\n• O recibir en Wise y enviarse pesos a cualquier cuenta local; los dólares desde Wise llegan a Uruguay solo por SWIFT.\n\nPayPal, Payoneer, Deel\n• Retiro a Prex (vinculándolos en la app de Prex) o a la tarjeta Visa de un banco local; Deel también paga a fintechs cripto. Detalles en tarjetas aparte.\n\nAhorros de Rusia y la CEI\n• No hay SWIFT directo de bancos rusos a Uruguay. Funcionan las vías a través de un banco de un tercer país (Armenia, Georgia, Kazajistán) y luego SWIFT, o a través de cripto y una casa de cambio local que emite comprobante.\n\nCripto (USDT/USDC)\n• Casas de cambio formales (Criptala, Nexchange) con documentos: efectivo o transferencia a su cuenta, con comisión del 1–2% según los miembros. El P2P es más barato, pero puede llevar al bloqueo de la cuenta.\n\nMontos chicos de familiares\n• Western Union o MoneyGram con cobro en efectivo en Abitab/RedPagos; una transferencia a una tarjeta Visa de Itaú (Visa Direct) llega rápido.\n\nEfectivo en la frontera\n• Entrar o salir con más de 10.000 USD en efectivo debe declararse en Aduana (Ley 19.574, art. 29); no declararlo se multa.\n\nTipo de cambio\n• En 2026 el tipo de cambio P2P en pesos estuvo 1–2 pesos por dólar por encima del oficial, pero es el precio del riesgo. Compare el monto final en pesos, no la comisión anunciada."
+      },
+      "de": {
+        "title": "Geld nach Uruguay bringen: welcher Weg für welche Situation",
+        "short": "Eine Wegekarte nach Herkunft des Geldes – Gehalt aus dem Ausland, Freelance-Plattformen, Ersparnisse aus Russland/GUS, Krypto, Überweisungen von Angehörigen: was Mitglieder meist wählen, was es kostet und wo der Haken ist (Chat-Erfahrung, Stand November 2026).",
+        "body": "Zwei Regeln für jeden Weg\n• Uruguayische Banken nehmen Überweisungen an, fragen aber nach der Herkunft des Geldes. Lassen Sie für größere Beträge vorab von einem escribano (Notar) ein Herkunftszertifikat (certificado de origen de los fondos) erstellen und geben Sie es der Bank, bevor das Geld eintrifft.\n• Mischen Sie keine Kanäle: Geld, das über P2P oder Krypto kam, ist ein häufiger Grund für Kontosperren bei Banken und bei Prex.\n\nGehalt oder Rechnungen einer ausländischen Firma\n• SWIFT auf Ihr eigenes Konto bei einer uruguayischen Bank: Mitglieder berichten von etwa 10 USD für eingehende Überweisungen bei Itaú; die BROU berechnet laut Tarif 0,4 % (mindestens 35, höchstens 100 USD), dazu kommen Korrespondenzbanken.\n• Oder Geld auf Wise empfangen und sich selbst Pesos auf ein beliebiges lokales Konto schicken; US-Dollar kommen von Wise nur per SWIFT nach Uruguay.\n\nPayPal, Payoneer, Deel\n• Auszahlung auf Prex (in der Prex-App verknüpfen) oder auf die Visa-Karte einer lokalen Bank; Deel zahlt auch an Krypto-Fintechs aus. Details in eigenen Karten.\n\nErsparnisse aus Russland und der GUS\n• Es gibt kein direktes SWIFT von russischen Banken nach Uruguay. Es funktionieren Wege über eine Bank in einem Drittland (Armenien, Georgien, Kasachstan) mit anschließendem SWIFT oder über Krypto und eine lokale Wechselstube mit Beleg.\n\nKrypto (USDT/USDC)\n• Offizielle Wechselstuben (Criptala, Nexchange) mit Dokumenten: Bargeld oder Überweisung auf Ihr Konto, laut Mitgliedern 1–2 % Gebühr. P2P ist günstiger, kann aber zur Kontosperre führen.\n\nKleine Beträge von Angehörigen\n• Western Union oder MoneyGram mit Barauszahlung bei Abitab/RedPagos; eine Überweisung auf eine Itaú-Visa-Karte (Visa Direct) kommt schnell an.\n\nBargeld über die Grenze\n• Die Ein- oder Ausfuhr von mehr als 10.000 USD in bar muss beim Zoll angemeldet werden (Ley 19.574, Art. 29); Nichtanmeldung wird mit einer Geldbuße belegt.\n\nWechselkurs\n• 2026 lag der P2P-Peso-Kurs 1–2 Pesos pro Dollar über dem offiziellen Kurs – das ist der Preis des Risikos. Vergleichen Sie den Endbetrag in Pesos, nicht die beworbene Gebühr."
+      }
+    }
+  },
+  {
+    "card_id": "card.money_transfers_currency_crypto.reference.ref_wise",
+    "topic_id": "topic.money_transfers_currency_crypto",
+    "content_category": "reference",
+    "card_type": "summary",
+    "visibility": "public",
+    "status": "active",
+    "needs_review": true,
+    "staleness_risk": "high",
+    "sensitivity_level": "medium",
+    "sensitivity_tags": [
+      "financial",
+      "practical"
+    ],
+    "confidence": "medium",
+    "confidence_score": 0.55,
+    "quality_score": 0.6,
+    "review_reasons": [
+      "editorially_authored_card",
+      "rules_change_over_time",
+      "community_reports_not_officially_confirmed"
+    ],
+    "subtopic_ids": [
+      "subtopic.money_transfers_currency_crypto.reference"
+    ],
+    "keyword_ids": [
+      "kw.curated.wise",
+      "kw.curated.perevod",
+      "kw.curated.mezhdunarodnye_perevody",
+      "kw.curated.swift",
+      "kw.curated.komissii_i_sroki",
+      "kw.curated.blokirovka",
+      "kw.curated.karta"
+    ],
+    "glossary_term_ids": [
+      "term.brou",
+      "term.cedula"
+    ],
+    "entity_ids": [
+      "entity.prex",
+      "entity.brou",
+      "entity.itau",
+      "entity.santander",
+      "entity.bbva"
+    ],
+    "resource_ids": [
+      "resource.entity.brou"
+    ],
+    "related_card_ids": [
+      "card.money_transfers_currency_crypto.reference.ref_marshruty_perevoda",
+      "card.money_transfers_currency_crypto.reference.ref_swift_v_banki",
+      "card.money_transfers_currency_crypto.reference.ref_prex_koshelki",
+      "card.faq_money_crypto.q04_wise",
+      "card.bank_accounts_cards.reference.crypto_tuyo",
+      "card.bank_accounts_cards.reference.cards_crypto"
+    ],
+    "last_updated_from_message_date": "2026-11-16",
+    "service": {
+      "source_intent": "What Wise can and cannot do for a Uruguay resident in 2026: account/balances, no Wise card for Uruguay, sending UYU to local banks (via the Prex partner) vs USD only by SWIFT, top-up costs from Uruguayan cards, chains with crypto fintechs, sanctions-related card blocks.",
+      "kind": "reference",
+      "evidence": "telegram_chat_synthesis (2024-10..2026-11, ~110 messages since 2026-06) + web verification: Wise help \"Guide to UYU transfers\" (limit 10.5M UYU, ~2 working days, recipient cédula), Wise Uruguay blog (Dec 2025: account opening for Uruguay), Wise help + press on Russian/Belarusian card restrictions (Dec 2025, EU 19th sanctions package) (2026-11)",
+      "note": "Card availability for Uruguay is community-reported (official pages do not mention a card for Uruguay). Fee examples are dated user reports. The sanctions policy may have changed after the January 2026 deadline reported in the press."
+    },
+    "text": {
+      "ru": {
+        "title": "Wise в Уругвае: что работает и где подвох",
+        "short": "В Уругвае можно открыть Wise и держать балансы, но карту Wise здесь не выпускают. Песо уходят на любой местный счёт (через партнёра Wise — Prex), доллары — только по SWIFT. С декабря 2025 карты россиян и белорусов без ВНЖ в ЕЭЗ заблокированы.",
+        "body": "Что доступно резиденту Уругвая\n• Счёт и мультивалютные балансы с реквизитами для приёма (USD, EUR, GBP и др.) открываются онлайн — Wise официально пишет об этом для Уругвая (блог, декабрь 2025).\n• Карту Wise для Уругвая не выпускают (по опыту участников). Обход «оформить в Бразилии по CPF, получить карту и сменить регион на Уругвай» рискован: при смене региона карту могут заблокировать.\n• Подтверждение адреса бывает капризным: участнику не приняли полицейскую справку о проживании (constancia de domicilio) и форму DGI 6907, а приняли счёт интернет-провайдера.\n\nКак вывести деньги в Уругвай\n• В песо — на любой банковский счёт. Нужны имя и адрес получателя, номер его cédula (8 цифр), номер и тип счёта; лимит — 10,5 млн UYU за перевод, обычно до 2 рабочих дней (справка Wise). В банке платёж отображается как поступление от Prex, партнёра Wise. BROU такие песо принимает, но бывали задержки на недели и «потерянные» платежи; в Itaú и Santander обычно приходит быстро.\n• В долларах — только SWIFT. Пример (октябрь 2025): Wise 8,54 USD, банк-корреспондент 25 USD, Itaú 10 USD. EUR от Wise BROU однажды не принял («Wise — не банк»).\n• Конвертация USD→UYU в самом Wise: курс близок к Prex, но комиссия около 1% (отзыв 2025).\n\nКак пополнить Wise\n• С уругвайской карты — около 5%: 20 USD с дебетовой Santander обошлись в 1,03 USD комиссии (с американской карты — 0,25 USD). Apple Pay для пополнения принимает только карты банков США. Проходили BBVA (без комиссии за зарубежную покупку) и OCA Blue.\n• SWIFT из уругвайского банка в Wise дорог: Itaú → Wise 1500 USD ≈ 46 USD в сумме; Scotiabank 1000 USD → 60 USD + 26 USD по дороге (2026).\n• Из крипты: частая цепочка — Tuyo (USDC → EURC) → SEPA в Wise без комиссии, около 15 минут.\n• Обратно в крипто-финтехи: SEPA в EUR приходит почти мгновенно, ACH в USD — около 1,13 USD и 8–12 часов.\n\nОграничения\n• С декабря 2025 Wise блокирует карты клиентов-граждан России и Беларуси без гражданства или ВНЖ ЕЭЗ/Швейцарии (19-й пакет санкций ЕС). Счёт — переводы, балансы, конвертация — при этом работает.\n• Wise может приостановить входящий перевод и спросить данные отправителя; после ответа его обычно зачисляют.\n• Если переезжаете в Парагвай: там балансы Wise не поддерживаются."
+      },
+      "en": {
+        "title": "Wise in Uruguay: what works and where the catch is",
+        "short": "You can open Wise in Uruguay and hold balances, but no Wise card is issued here. Pesos go to any local account (via Wise’s partner Prex), US dollars only by SWIFT. Since December 2025 cards of Russians and Belarusians without EEA residence are blocked.",
+        "body": "What a Uruguay resident gets\n• An account and multi-currency balances with receiving details (USD, EUR, GBP and others) open online — Wise states this officially for Uruguay (blog, December 2025).\n• No Wise card is issued for Uruguay (member experience). The workaround “register in Brazil with a CPF, get the card, switch the region to Uruguay” is risky: the card may be blocked when the region changes.\n• Proof of address can be picky: one member had a police residence certificate (constancia de domicilio) and the DGI 6907 form rejected, but an internet provider’s bill accepted.\n\nGetting money into Uruguay\n• In pesos — to any bank account. You need the recipient’s name and address, their cédula number (8 digits), the account number and type; the limit is 10.5 million UYU per transfer, usually up to 2 working days (Wise help). The bank shows the payment as coming from Prex, Wise’s partner. BROU accepts these pesos, but there were delays of weeks and “lost” payments; at Itaú and Santander they usually arrive quickly.\n• In US dollars — only by SWIFT. Example (October 2025): Wise 8.54 USD, correspondent bank 25 USD, Itaú 10 USD. BROU once refused EUR from Wise (“Wise is not a bank”).\n• Converting USD→UYU inside Wise: the rate is close to Prex, but the fee is about 1% (2025 review).\n\nTopping up Wise\n• From a Uruguayan card — about 5%: 20 USD from a Santander debit card cost 1.03 USD in fees (0.25 USD from a US card). Apple Pay top-ups accept only US bank cards. BBVA (no foreign-purchase fee) and OCA Blue worked.\n• SWIFT from a Uruguayan bank to Wise is expensive: Itaú → Wise 1,500 USD ≈ 46 USD in total; Scotiabank 1,000 USD → 60 USD + 26 USD on the way (2026).\n• From crypto: a common chain is Tuyo (USDC → EURC) → SEPA to Wise with no fee, about 15 minutes.\n• Back to crypto fintechs: SEPA in EUR arrives almost instantly, ACH in USD costs about 1.13 USD and takes 8–12 hours.\n\nRestrictions\n• Since December 2025 Wise blocks the cards of customers who are Russian or Belarusian citizens without EEA/Swiss citizenship or residence (EU 19th sanctions package). The account — transfers, balances, conversion — keeps working.\n• Wise may pause an incoming transfer and ask about the sender; it is usually credited after you answer.\n• If you move to Paraguay: Wise balances are not supported there."
+      },
+      "es": {
+        "title": "Wise en Uruguay: qué funciona y cuál es la trampa",
+        "short": "En Uruguay se puede abrir Wise y tener saldos, pero aquí no se emite la tarjeta Wise. Los pesos llegan a cualquier cuenta local (a través de Prex, socio de Wise); los dólares, solo por SWIFT. Desde diciembre de 2025 están bloqueadas las tarjetas de rusos y bielorrusos sin residencia en el EEE.",
+        "body": "Qué obtiene un residente en Uruguay\n• Cuenta y saldos multidivisa con datos para recibir (USD, EUR, GBP y otros), que se abren online; Wise lo indica oficialmente para Uruguay (blog, diciembre de 2025).\n• No se emite tarjeta Wise para Uruguay (experiencia de los miembros). El atajo «registrarse en Brasil con CPF, obtener la tarjeta y cambiar la región a Uruguay» es riesgoso: al cambiar de región la tarjeta puede bloquearse.\n• La prueba de domicilio puede ser exigente: a un miembro le rechazaron la constancia de domicilio policial y el formulario DGI 6907, pero le aceptaron una factura de un proveedor de internet.\n\nCómo traer el dinero a Uruguay\n• En pesos — a cualquier cuenta bancaria. Se necesitan nombre y dirección del destinatario, su número de cédula (8 dígitos), número y tipo de cuenta; el límite es 10,5 millones de UYU por transferencia y suele tardar hasta 2 días hábiles (ayuda de Wise). En el banco el pago aparece como recibido de Prex, socio de Wise. El BROU acepta estos pesos, pero hubo demoras de semanas y pagos «perdidos»; en Itaú y Santander suelen llegar rápido.\n• En dólares — solo por SWIFT. Ejemplo (octubre de 2025): Wise 8,54 USD, banco corresponsal 25 USD, Itaú 10 USD. El BROU una vez rechazó EUR desde Wise («Wise no es un banco»).\n• Conversión USD→UYU dentro de Wise: el tipo de cambio es parecido al de Prex, pero la comisión ronda el 1% (opinión de 2025).\n\nCómo cargar Wise\n• Con una tarjeta uruguaya — alrededor del 5%: 20 USD desde una débito de Santander costaron 1,03 USD de comisión (0,25 USD con una tarjeta de EE. UU.). Apple Pay para cargar solo acepta tarjetas de bancos de EE. UU. Funcionaron BBVA (sin comisión por compra en el exterior) y OCA Blue.\n• Un SWIFT desde un banco uruguayo a Wise es caro: Itaú → Wise 1.500 USD ≈ 46 USD en total; Scotiabank 1.000 USD → 60 USD + 26 USD en el camino (2026).\n• Desde cripto: una cadena habitual es Tuyo (USDC → EURC) → SEPA a Wise sin comisión, unos 15 minutos.\n• De vuelta a fintechs cripto: SEPA en EUR llega casi al instante; ACH en USD cuesta unos 1,13 USD y tarda 8–12 horas.\n\nRestricciones\n• Desde diciembre de 2025 Wise bloquea las tarjetas de clientes con ciudadanía rusa o bielorrusa sin ciudadanía o residencia del EEE/Suiza (19.º paquete de sanciones de la UE). La cuenta — transferencias, saldos, conversión — sigue funcionando.\n• Wise puede pausar una transferencia entrante y preguntar por el remitente; tras responder, suele acreditarse.\n• Si se muda a Paraguay: allí no se admiten saldos de Wise."
+      },
+      "de": {
+        "title": "Wise in Uruguay: was funktioniert und wo der Haken ist",
+        "short": "In Uruguay kann man Wise eröffnen und Guthaben halten, aber eine Wise-Karte wird hier nicht ausgegeben. Pesos gehen auf jedes lokale Konto (über Wises Partner Prex), US-Dollar nur per SWIFT. Seit Dezember 2025 sind Karten von Russen und Belarussen ohne EWR-Aufenthaltstitel gesperrt.",
+        "body": "Was ein Einwohner Uruguays bekommt\n• Konto und Mehrwährungsguthaben mit Empfangsdaten (USD, EUR, GBP u. a.) werden online eröffnet – Wise schreibt das offiziell für Uruguay (Blog, Dezember 2025).\n• Eine Wise-Karte wird für Uruguay nicht ausgegeben (Erfahrung der Mitglieder). Der Umweg „in Brasilien mit CPF registrieren, Karte erhalten, Region auf Uruguay ändern“ ist riskant: Beim Regionswechsel kann die Karte gesperrt werden.\n• Der Adressnachweis kann wählerisch sein: Einem Mitglied wurden die polizeiliche Wohnsitzbescheinigung (constancia de domicilio) und das Formular DGI 6907 abgelehnt, eine Rechnung eines Internetanbieters aber akzeptiert.\n\nGeld nach Uruguay holen\n• In Pesos – auf jedes Bankkonto. Nötig sind Name und Adresse des Empfängers, seine cédula-Nummer (8 Ziffern), Kontonummer und Kontoart; Limit 10,5 Mio. UYU pro Überweisung, meist bis zu 2 Werktage (Wise-Hilfe). Bei der Bank erscheint die Zahlung als Eingang von Prex, dem Partner von Wise. Die BROU nimmt diese Pesos an, es gab aber wochenlange Verzögerungen und „verlorene“ Zahlungen; bei Itaú und Santander kommen sie meist schnell an.\n• In US-Dollar – nur per SWIFT. Beispiel (Oktober 2025): Wise 8,54 USD, Korrespondenzbank 25 USD, Itaú 10 USD. Die BROU lehnte einmal EUR von Wise ab („Wise ist keine Bank“).\n• Umtausch USD→UYU in Wise selbst: Der Kurs ähnelt dem von Prex, die Gebühr liegt aber bei etwa 1 % (Bericht von 2025).\n\nWise aufladen\n• Mit einer uruguayischen Karte – etwa 5 %: 20 USD von einer Santander-Debitkarte kosteten 1,03 USD Gebühr (mit einer US-Karte 0,25 USD). Apple Pay akzeptiert zum Aufladen nur Karten von US-Banken. Funktioniert haben BBVA (ohne Auslandseinsatzgebühr) und OCA Blue.\n• SWIFT von einer uruguayischen Bank zu Wise ist teuer: Itaú → Wise 1.500 USD ≈ 46 USD insgesamt; Scotiabank 1.000 USD → 60 USD + 26 USD unterwegs (2026).\n• Aus Krypto: Eine häufige Kette ist Tuyo (USDC → EURC) → SEPA zu Wise ohne Gebühr, etwa 15 Minuten.\n• Zurück zu Krypto-Fintechs: SEPA in EUR kommt fast sofort an, ACH in USD kostet etwa 1,13 USD und dauert 8–12 Stunden.\n\nEinschränkungen\n• Seit Dezember 2025 sperrt Wise die Karten von Kunden mit russischer oder belarussischer Staatsangehörigkeit ohne EWR-/Schweizer Staatsangehörigkeit oder Aufenthaltstitel (19. EU-Sanktionspaket). Das Konto – Überweisungen, Guthaben, Umtausch – funktioniert weiter.\n• Wise kann eine eingehende Überweisung anhalten und nach dem Absender fragen; nach der Antwort wird sie meist gutgeschrieben.\n• Bei einem Umzug nach Paraguay: Dort werden Wise-Guthaben nicht unterstützt."
+      }
+    }
+  },
+  {
+    "card_id": "card.money_transfers_currency_crypto.reference.ref_paypal",
+    "topic_id": "topic.money_transfers_currency_crypto",
+    "content_category": "reference",
+    "card_type": "summary",
+    "visibility": "public",
+    "status": "active",
+    "needs_review": true,
+    "staleness_risk": "high",
+    "sensitivity_level": "medium",
+    "sensitivity_tags": [
+      "financial",
+      "practical"
+    ],
+    "confidence": "medium",
+    "confidence_score": 0.55,
+    "quality_score": 0.6,
+    "review_reasons": [
+      "editorially_authored_card",
+      "rules_change_over_time",
+      "community_reports_not_officially_confirmed"
+    ],
+    "subtopic_ids": [
+      "subtopic.money_transfers_currency_crypto.reference"
+    ],
+    "keyword_ids": [
+      "kw.curated.perevod",
+      "kw.curated.prex",
+      "kw.curated.karta",
+      "kw.curated.komissii_i_sroki",
+      "kw.curated.dohod",
+      "kw.curated.itau",
+      "kw.curated.brou"
+    ],
+    "glossary_term_ids": [
+      "term.brou"
+    ],
+    "entity_ids": [
+      "entity.prex",
+      "entity.itau",
+      "entity.santander",
+      "entity.brou"
+    ],
+    "resource_ids": [
+      "resource.entity.brou"
+    ],
+    "related_card_ids": [
+      "card.money_transfers_currency_crypto.reference.ref_marshruty_perevoda",
+      "card.money_transfers_currency_crypto.reference.ref_prex_koshelki",
+      "card.money_transfers_currency_crypto.reference.ref_payoneer_deel",
+      "card.faq_money_crypto.q05_paypal_withdraw",
+      "card.bank_accounts_cards.reference.bank_prex",
+      "card.bank_accounts_cards.reference.bank_itau"
+    ],
+    "last_updated_from_message_date": "2026-11-16",
+    "service": {
+      "source_intent": "How people in Uruguay receive money on PayPal and get it out: account region, receiving fees and holds, withdrawal options (Visa debit card of a local bank, Prex, bank account in UYU, US ACH) with costs and timings, and using PayPal to pay merchants that decline Uruguayan cards.",
+      "kind": "reference",
+      "evidence": "telegram_chat_synthesis (2024-03..2026-11, ~300 messages) — fee figures are dated user reports; PayPal Uruguay fee page could not be fetched for verification (403) (2026-11)",
+      "note": "All fees are community-reported with dates; check the amount PayPal/Prex shows before confirming a withdrawal. Withdrawal-to-card behaviour differs by bank and changes."
+    },
+    "text": {
+      "ru": {
+        "title": "PayPal в Уругвае: как получать деньги и выводить их",
+        "short": "Регион аккаунта PayPal — Уругвай. Выводят обычно на карту Visa местного банка (фикс около 5 USD; в Itaú и Santander приходит быстро, в BROU — около 2 рабочих дней) или в Prex (фикс около 4,88 USD). Вывод на банковский счёт — только в песо и по невыгодному курсу.",
+        "body": "Аккаунт\n• Регион аккаунта должен быть Уругвай: иностранный PayPal (например, индонезийский) в Prex не выводит — для него Prex выглядит «предоплаченной», а не дебетовой картой.\n• Данные указывайте по документам. Старые аккаунты, привязанные к России, PayPal не обслуживает и может списывать комиссию за неактивность — участники советуют просто не входить в них.\n• Пополнить свой баланс PayPal со своей же карты нельзя: деньги на баланс приходят только переводом от другого человека.\n\nПолучение денег\n• Оплата за товары или услуги картой клиента через PayPal Business — дорого: участник заплатил 5,46% (186,84 USD с 3454,50 USD, 2024).\n• Перевод от знакомого из США: комиссию платит отправитель (пример 2024: 5%, максимум 4,99 USD).\n• Первый входящий платёж PayPal может заморозить до 21 дня. Регулярные и растущие поступления вызывают вопросы — держите инвойсы.\n\nВывод\n• На дебетовую карту Visa уругвайского банка — фикс 5 USD (данные 2024–2025). Itaú и Santander обычно зачисляют за минуты; в BROU — только на карту Visa BROU (на счёт BROU по номеру нельзя), около 2 рабочих дней, в выписке как «возврат покупки». Itaú можно привязать как дебетовую карту (как банковский счёт — не вышло); в 2026 вывод 100 USD стоил 3 USD.\n• В Prex — привязать PayPal в приложении Prex (раздел международного вывода): фикс 4,88 USD (около 4 USD + IVA) независимо от суммы; Prex иногда даёт бесплатный вывод по акции.\n• На банковский счёт — только в песо, по курсу PayPal и с комиссией около 200 UYU, 1 рабочий день (2024) — невыгодно.\n• На американский счёт по ACH из уругвайского PayPal — 3%.\n\nОплата покупок\n• PayPal выручает там, где уругвайские карты отклоняют (подписки, авиакомпании, сервисы с антифродом): привяжите карту к PayPal. Если сайт требует платить с баланса PayPal, конвертация идёт по курсу PayPal, а не банка."
+      },
+      "en": {
+        "title": "PayPal in Uruguay: receiving money and withdrawing it",
+        "short": "Set the PayPal account region to Uruguay. People usually withdraw to the Visa card of a local bank (a flat fee of about 5 USD; fast at Itaú and Santander, about 2 working days at BROU) or to Prex (a flat fee of about 4.88 USD). Withdrawing to a bank account is possible only in pesos and at a poor rate.",
+        "body": "The account\n• The account region must be Uruguay: a foreign PayPal (for example an Indonesian one) cannot withdraw to Prex — to it, Prex looks like a prepaid rather than a debit card.\n• Enter your details as in your documents. Old accounts tied to Russia are not served by PayPal and may be charged an inactivity fee — members advise simply not logging into them.\n• You cannot top up your own PayPal balance from your own card: money reaches the balance only as a transfer from someone else.\n\nReceiving money\n• Payment for goods or services by a client’s card through PayPal Business is expensive: one member paid 5.46% (186.84 USD out of 3,454.50 USD, 2024).\n• A transfer from a friend in the US: the sender pays the fee (2024 example: 5%, maximum 4.99 USD).\n• PayPal may hold the first incoming payment for up to 21 days. Regular and growing receipts trigger questions — keep invoices.\n\nWithdrawing\n• To the Visa debit card of a Uruguayan bank — a flat 5 USD (2024–2025 data). Itaú and Santander usually credit within minutes; at BROU only to a Visa BROU card (not to a BROU account number), about 2 working days, shown on the statement as a “purchase refund”. Itaú can be linked as a debit card (linking it as a bank account did not work); in 2026 withdrawing 100 USD cost 3 USD.\n• To Prex — link PayPal in the Prex app (international withdrawal section): a flat 4.88 USD (about 4 USD + VAT) regardless of the amount; Prex sometimes offers a free withdrawal as a promotion.\n• To a bank account — only in pesos, at PayPal’s rate and with a fee of about 200 UYU, 1 working day (2024) — not worth it.\n• To a US account via ACH from a Uruguayan PayPal — 3%.\n\nPaying for purchases\n• PayPal helps where Uruguayan cards are declined (subscriptions, airlines, services with strict anti-fraud): link your card to PayPal. If a site insists on paying from the PayPal balance, the conversion uses PayPal’s rate, not your bank’s."
+      },
+      "es": {
+        "title": "PayPal en Uruguay: cómo recibir dinero y retirarlo",
+        "short": "La región de la cuenta PayPal debe ser Uruguay. Lo habitual es retirar a la tarjeta Visa de un banco local (costo fijo de unos 5 USD; rápido en Itaú y Santander, unos 2 días hábiles en el BROU) o a Prex (costo fijo de unos 4,88 USD). El retiro a cuenta bancaria solo es en pesos y con mal tipo de cambio.",
+        "body": "La cuenta\n• La región de la cuenta debe ser Uruguay: un PayPal extranjero (por ejemplo, de Indonesia) no puede retirar a Prex, porque para él Prex es una tarjeta prepaga y no de débito.\n• Ponga sus datos como en sus documentos. PayPal no atiende cuentas antiguas vinculadas a Rusia y puede cobrarles una comisión por inactividad; los miembros aconsejan simplemente no entrar en ellas.\n• No se puede cargar el propio saldo de PayPal con la propia tarjeta: al saldo solo llega dinero como transferencia de otra persona.\n\nRecibir dinero\n• Cobrar bienes o servicios con la tarjeta del cliente a través de PayPal Business es caro: un miembro pagó un 5,46% (186,84 USD de 3.454,50 USD, 2024).\n• Una transferencia de un conocido en EE. UU.: la comisión la paga el remitente (ejemplo de 2024: 5%, máximo 4,99 USD).\n• PayPal puede retener el primer pago entrante hasta 21 días. Los ingresos regulares y crecientes generan preguntas: guarde las facturas.\n\nRetirar\n• A la tarjeta Visa de débito de un banco uruguayo — fijo de 5 USD (datos de 2024–2025). Itaú y Santander suelen acreditar en minutos; en el BROU solo a una tarjeta Visa BROU (no a un número de cuenta BROU), unos 2 días hábiles, y figura en el estado de cuenta como «devolución de compra». Itaú se puede vincular como tarjeta de débito (como cuenta bancaria no funcionó); en 2026 retirar 100 USD costó 3 USD.\n• A Prex — vincule PayPal en la app de Prex (sección de retiro internacional): fijo de 4,88 USD (unos 4 USD + IVA) sin importar el monto; a veces Prex ofrece un retiro gratis como promoción.\n• A una cuenta bancaria — solo en pesos, al tipo de cambio de PayPal y con una comisión de unos 200 UYU, 1 día hábil (2024): no conviene.\n• A una cuenta de EE. UU. por ACH desde un PayPal uruguayo — 3%.\n\nPagar compras\n• PayPal ayuda donde las tarjetas uruguayas son rechazadas (suscripciones, aerolíneas, servicios con antifraude estricto): vincule su tarjeta a PayPal. Si un sitio exige pagar con el saldo de PayPal, la conversión se hace al tipo de cambio de PayPal, no al de su banco."
+      },
+      "de": {
+        "title": "PayPal in Uruguay: Geld empfangen und auszahlen",
+        "short": "Die Region des PayPal-Kontos muss Uruguay sein. Meist wird auf die Visa-Karte einer lokalen Bank ausgezahlt (pauschal etwa 5 USD; schnell bei Itaú und Santander, etwa 2 Werktage bei der BROU) oder auf Prex (pauschal etwa 4,88 USD). Auf ein Bankkonto geht es nur in Pesos und zu einem schlechten Kurs.",
+        "body": "Das Konto\n• Die Kontoregion muss Uruguay sein: Ein ausländisches PayPal (z. B. ein indonesisches) kann nicht auf Prex auszahlen – dafür gilt Prex als Prepaid- statt als Debitkarte.\n• Geben Sie Ihre Daten wie in Ihren Dokumenten an. Alte, an Russland gebundene Konten bedient PayPal nicht und kann eine Inaktivitätsgebühr berechnen – Mitglieder raten, sich einfach nicht mehr dort anzumelden.\n• Das eigene PayPal-Guthaben lässt sich nicht mit der eigenen Karte aufladen: Guthaben entsteht nur durch eine Überweisung einer anderen Person.\n\nGeld empfangen\n• Zahlungen für Waren oder Dienstleistungen per Kundenkarte über PayPal Business sind teuer: Ein Mitglied zahlte 5,46 % (186,84 USD von 3.454,50 USD, 2024).\n• Eine Überweisung von Bekannten aus den USA: Die Gebühr zahlt der Absender (Beispiel 2024: 5 %, höchstens 4,99 USD).\n• PayPal kann die erste eingehende Zahlung bis zu 21 Tage zurückhalten. Regelmäßige und steigende Eingänge lösen Fragen aus – bewahren Sie Rechnungen auf.\n\nAuszahlen\n• Auf die Visa-Debitkarte einer uruguayischen Bank – pauschal 5 USD (Daten 2024–2025). Itaú und Santander schreiben meist innerhalb von Minuten gut; bei der BROU nur auf eine Visa-BROU-Karte (nicht auf eine BROU-Kontonummer), etwa 2 Werktage, im Auszug als „Kauferstattung“. Itaú lässt sich als Debitkarte verknüpfen (als Bankkonto klappte es nicht); 2026 kostete die Auszahlung von 100 USD 3 USD.\n• Auf Prex – PayPal in der Prex-App verknüpfen (Bereich internationale Auszahlung): pauschal 4,88 USD (etwa 4 USD + MwSt.) unabhängig vom Betrag; Prex bietet manchmal eine kostenlose Auszahlung als Aktion.\n• Auf ein Bankkonto – nur in Pesos, zum PayPal-Kurs und mit einer Gebühr von etwa 200 UYU, 1 Werktag (2024) – lohnt sich nicht.\n• Auf ein US-Konto per ACH aus einem uruguayischen PayPal – 3 %.\n\nEinkäufe bezahlen\n• PayPal hilft, wo uruguayische Karten abgelehnt werden (Abos, Fluggesellschaften, Dienste mit strenger Betrugsprüfung): Verknüpfen Sie Ihre Karte mit PayPal. Verlangt eine Website die Zahlung aus dem PayPal-Guthaben, erfolgt die Umrechnung zum PayPal-Kurs, nicht zum Kurs Ihrer Bank."
+      }
+    }
+  },
+  {
+    "card_id": "card.money_transfers_currency_crypto.reference.ref_payoneer_deel",
+    "topic_id": "topic.money_transfers_currency_crypto",
+    "content_category": "reference",
+    "card_type": "summary",
+    "visibility": "public",
+    "status": "active",
+    "needs_review": true,
+    "staleness_risk": "high",
+    "sensitivity_level": "medium",
+    "sensitivity_tags": [
+      "financial",
+      "tax",
+      "practical"
+    ],
+    "confidence": "medium",
+    "confidence_score": 0.55,
+    "quality_score": 0.6,
+    "review_reasons": [
+      "editorially_authored_card",
+      "rules_change_over_time",
+      "community_reports_not_officially_confirmed"
+    ],
+    "subtopic_ids": [
+      "subtopic.money_transfers_currency_crypto.reference"
+    ],
+    "keyword_ids": [
+      "kw.curated.perevod",
+      "kw.curated.prex",
+      "kw.curated.dohod",
+      "kw.curated.vypiska",
+      "kw.curated.proishozhdenie_sredstv"
+    ],
+    "glossary_term_ids": [
+      "term.dgi",
+      "term.empresa_unipersonal"
+    ],
+    "entity_ids": [
+      "entity.prex",
+      "entity.dgi"
+    ],
+    "resource_ids": [
+      "resource.entity.dgi"
+    ],
+    "related_card_ids": [
+      "card.money_transfers_currency_crypto.reference.ref_paypal",
+      "card.money_transfers_currency_crypto.reference.ref_prex_koshelki",
+      "card.money_transfers_currency_crypto.reference.ref_marshruty_perevoda",
+      "card.bank_accounts_cards.reference.crypto_tuyo",
+      "card.bank_accounts_cards.reference.crypto_offramp",
+      "card.faq_work.q02_remote_for_foreign"
+    ],
+    "last_updated_from_message_date": "2026-11-16",
+    "service": {
+      "source_intent": "How freelancers and remote workers in Uruguay get money out of Payoneer, Deel and similar payout platforms; Payoneer verification hurdle (bank statement), Deel payout routes and the tax caveat about Deel’s local entity, options for accepting client card payments (Stripe needs a US company).",
+      "kind": "reference",
+      "evidence": "telegram_chat_synthesis (2024-06..2026-11, ~50 messages); Payoneer→Prex withdrawal flow corroborated by Payoneer’s own Prex page (Argentina version) (2026-11)",
+      "note": "The tax point is member opinion, not DGI guidance — confirm with a contador. Deel/Tuyo fees are as announced in April 2026."
+    },
+    "text": {
+      "ru": {
+        "title": "Payoneer, Deel и выплаты фрилансерам: как довести деньги до Уругвая",
+        "short": "Payoneer выводят в Prex (привязка в приложении Prex), но для верификации Payoneer нужна выписка обычного банка — выписку Prex он не принимает. Deel платит в крипто-финтехи (Tuyo, Offramp) и на свою карту. Полноценный Stripe без компании в США недоступен.",
+        "body": "Payoneer\n• Вывод: в приложении Prex привяжите Payoneer в разделе международного вывода — деньги приходят на баланс Prex. Лучше работает аккаунт Payoneer, созданный в Уругвае, на тот же e-mail, что и Prex; перенести иностранный Payoneer бывает сложно.\n• Верификация: Payoneer просит банковскую выписку с вашим именем; выписку Prex не принимает. Значит, нужен счёт в обычном банке (участники советуют не BROU).\n• Банк может несколько раз принять платёж с Payoneer, а потом начать заворачивать — даже при наличии инвойсов. Держите договор и историю работы с клиентом.\n• В Payoneer можно приложить инвойс к поступлению — это помогает объяснить происхождение денег.\n\nDeel\n• Вывод в Tuyo — 1,63 USD за любую сумму (сотрудничество, объявленное в апреле 2026); в Offramp — около 5 USD плюс 0,5% сервиса Offramp (2024), деньги из США приходили меньше чем за 2 дня.\n• Своя карта Deel (Airwallex), виртуальная и физическая; лимит по запросу поднимали вдвое.\n• Налоговая оговорка (мнение участников, уточните у contador): если Deel платит через своё уругвайское юрлицо, у DGI может возникнуть вопрос, действительно ли ваши услуги экспортные, — а от этого зависит освобождение IT от IRPF и IVA. Поэтому часть участников предпочитает контракт с иностранным Deel и выплаты по SWIFT.\n• EasyStaff и подобные посредники работают похоже — до подписания выясните, как поступление будет выглядеть для DGI.\n\nПриём оплат от клиентов\n• Полноценный Stripe требует компании в США. В чате упоминали PayPal Business (около 5,5% за оплату картой) и dLocal Go — эквайринг для Латинской Америки.\n• Etsy в странах без Etsy Payments платит через Payoneer."
+      },
+      "en": {
+        "title": "Payoneer, Deel and freelancer payouts: getting the money to Uruguay",
+        "short": "Payoneer is withdrawn to Prex (linked in the Prex app), but Payoneer’s verification needs a statement from a regular bank — it does not accept a Prex statement. Deel pays out to crypto fintechs (Tuyo, Offramp) and to its own card. Full Stripe is not available without a US company.",
+        "body": "Payoneer\n• Withdrawal: in the Prex app, link Payoneer in the international withdrawal section — the money arrives on your Prex balance. A Payoneer account created in Uruguay, with the same e-mail as Prex, works best; moving a foreign Payoneer over can be difficult.\n• Verification: Payoneer asks for a bank statement with your name and does not accept a Prex statement. So you need an account at a regular bank (members advise not BROU).\n• A bank may accept Payoneer payments a few times and then start rejecting them — even with invoices. Keep your contract and your history with the client.\n• Payoneer lets you attach an invoice to an incoming payment — this helps explain where the money comes from.\n\nDeel\n• Payout to Tuyo — 1.63 USD for any amount (partnership announced in April 2026); to Offramp — about 5 USD plus Offramp’s 0.5% service fee (2024), with money from the US arriving in under 2 days.\n• Deel’s own card (Airwallex), virtual and physical; the limit was doubled on request.\n• Tax caveat (member opinion — check with a contador): if Deel pays through its Uruguayan entity, DGI may question whether your services really are exports — and the IT exemption from IRPF and IVA depends on that. That is why some members prefer a contract with a foreign Deel entity and payouts by SWIFT.\n• EasyStaff and similar intermediaries work in a similar way — before signing, find out how the incoming money will look to DGI.\n\nAccepting client payments\n• Full Stripe requires a US company. Members mentioned PayPal Business (about 5.5% for card payments) and dLocal Go, a payment processor for Latin America.\n• In countries without Etsy Payments, Etsy pays out through Payoneer."
+      },
+      "es": {
+        "title": "Payoneer, Deel y pagos a freelancers: cómo traer el dinero a Uruguay",
+        "short": "Payoneer se retira a Prex (vinculándolo en la app de Prex), pero para verificar Payoneer hace falta un estado de cuenta de un banco tradicional: no acepta el de Prex. Deel paga a fintechs cripto (Tuyo, Offramp) y a su propia tarjeta. Stripe completo no está disponible sin una empresa en EE. UU.",
+        "body": "Payoneer\n• Retiro: en la app de Prex, vincule Payoneer en la sección de retiro internacional y el dinero llega a su saldo de Prex. Funciona mejor una cuenta de Payoneer creada en Uruguay, con el mismo e-mail que Prex; pasar un Payoneer extranjero puede ser complicado.\n• Verificación: Payoneer pide un estado de cuenta bancario con su nombre y no acepta el de Prex. Por lo tanto, necesita una cuenta en un banco tradicional (los miembros aconsejan que no sea el BROU).\n• Un banco puede aceptar pagos de Payoneer varias veces y luego empezar a rechazarlos, incluso con facturas. Guarde el contrato y el historial con el cliente.\n• Payoneer permite adjuntar una factura a un cobro: ayuda a explicar el origen del dinero.\n\nDeel\n• Retiro a Tuyo — 1,63 USD por cualquier monto (alianza anunciada en abril de 2026); a Offramp — unos 5 USD más el 0,5% de servicio de Offramp (2024), y el dinero desde EE. UU. llegó en menos de 2 días.\n• Tarjeta propia de Deel (Airwallex), virtual y física; el límite se duplicó a pedido.\n• Advertencia fiscal (opinión de los miembros; consúltelo con un contador): si Deel paga a través de su empresa uruguaya, la DGI podría cuestionar si sus servicios son realmente de exportación, y de eso depende la exoneración de IRPF e IVA para TI. Por eso algunos miembros prefieren un contrato con una entidad extranjera de Deel y pagos por SWIFT.\n• EasyStaff e intermediarios similares funcionan parecido: antes de firmar, averigüe cómo verá la DGI el ingreso.\n\nCobrar a clientes\n• Stripe completo requiere una empresa en EE. UU. En el chat se mencionaron PayPal Business (alrededor del 5,5% por pago con tarjeta) y dLocal Go, un procesador de pagos para América Latina.\n• En países sin Etsy Payments, Etsy paga a través de Payoneer."
+      },
+      "de": {
+        "title": "Payoneer, Deel und Freelancer-Auszahlungen: wie das Geld nach Uruguay kommt",
+        "short": "Payoneer wird auf Prex ausgezahlt (in der Prex-App verknüpfen), aber für die Payoneer-Verifizierung braucht man einen Auszug einer normalen Bank – einen Prex-Auszug akzeptiert Payoneer nicht. Deel zahlt an Krypto-Fintechs (Tuyo, Offramp) und auf eine eigene Karte. Vollwertiges Stripe gibt es ohne US-Firma nicht.",
+        "body": "Payoneer\n• Auszahlung: In der Prex-App Payoneer im Bereich internationale Auszahlung verknüpfen – das Geld landet auf dem Prex-Guthaben. Am besten funktioniert ein in Uruguay angelegtes Payoneer-Konto mit derselben E-Mail wie bei Prex; ein ausländisches Payoneer umzuziehen, kann schwierig sein.\n• Verifizierung: Payoneer verlangt einen Kontoauszug mit Ihrem Namen und akzeptiert keinen Prex-Auszug. Sie brauchen also ein Konto bei einer normalen Bank (Mitglieder raten von der BROU ab).\n• Eine Bank kann Payoneer-Zahlungen ein paar Mal annehmen und dann ablehnen – selbst mit Rechnungen. Bewahren Sie Vertrag und Kundenhistorie auf.\n• Bei Payoneer kann man einem Zahlungseingang eine Rechnung beifügen – das hilft, die Herkunft des Geldes zu erklären.\n\nDeel\n• Auszahlung an Tuyo – 1,63 USD für jeden Betrag (im April 2026 angekündigte Kooperation); an Offramp – etwa 5 USD plus 0,5 % Servicegebühr von Offramp (2024), Geld aus den USA kam in weniger als 2 Tagen an.\n• Eigene Deel-Karte (Airwallex), virtuell und physisch; das Limit wurde auf Anfrage verdoppelt.\n• Steuerlicher Vorbehalt (Meinung von Mitgliedern – mit einem contador klären): Zahlt Deel über seine uruguayische Gesellschaft, könnte die DGI fragen, ob Ihre Leistungen wirklich Exporte sind – davon hängt die IT-Befreiung von IRPF und IVA ab. Deshalb bevorzugen manche Mitglieder einen Vertrag mit einer ausländischen Deel-Gesellschaft und Auszahlungen per SWIFT.\n• EasyStaff und ähnliche Vermittler funktionieren ähnlich – klären Sie vor der Unterschrift, wie der Zahlungseingang für die DGI aussieht.\n\nKundenzahlungen annehmen\n• Vollwertiges Stripe erfordert eine US-Firma. Im Chat genannt wurden PayPal Business (etwa 5,5 % für Kartenzahlungen) und dLocal Go, ein Zahlungsabwickler für Lateinamerika.\n• In Ländern ohne Etsy Payments zahlt Etsy über Payoneer aus."
+      }
+    }
+  },
+  {
+    "card_id": "card.money_transfers_currency_crypto.reference.ref_swift_v_banki",
+    "topic_id": "topic.money_transfers_currency_crypto",
+    "content_category": "reference",
+    "card_type": "summary",
+    "visibility": "public",
+    "status": "active",
+    "needs_review": true,
+    "staleness_risk": "high",
+    "sensitivity_level": "medium",
+    "sensitivity_tags": [
+      "financial",
+      "legal",
+      "practical"
+    ],
+    "confidence": "medium",
+    "confidence_score": 0.55,
+    "quality_score": 0.6,
+    "review_reasons": [
+      "editorially_authored_card",
+      "rules_change_over_time",
+      "community_reports_not_officially_confirmed"
+    ],
+    "subtopic_ids": [
+      "subtopic.money_transfers_currency_crypto.reference"
+    ],
+    "keyword_ids": [
+      "kw.curated.swift",
+      "kw.curated.mezhdunarodnye_perevody",
+      "kw.curated.komissii_i_sroki",
+      "kw.curated.proishozhdenie_sredstv",
+      "kw.curated.komplaens",
+      "kw.curated.brou",
+      "kw.curated.itau"
+    ],
+    "glossary_term_ids": [
+      "term.brou",
+      "term.escribano"
+    ],
+    "entity_ids": [
+      "entity.brou",
+      "entity.itau",
+      "entity.santander",
+      "entity.scotiabank",
+      "entity.prex"
+    ],
+    "resource_ids": [
+      "resource.entity.brou"
+    ],
+    "related_card_ids": [
+      "card.money_transfers_currency_crypto.reference.ref_marshruty_perevoda",
+      "card.money_transfers_currency_crypto.reference.ref_perevody_iz_rossii",
+      "card.money_transfers_currency_crypto.reference.ref_wise",
+      "card.faq_money_crypto.q07_swift_cost",
+      "card.bank_accounts_cards.reference.bank_brou",
+      "card.bank_accounts_cards.reference.bank_itau"
+    ],
+    "last_updated_from_message_date": "2026-11-16",
+    "service": {
+      "source_intent": "Receiving an international SWIFT transfer into a Uruguayan bank: BROU details and official tariff, what Itaú members actually pay, correspondent banks, who accepts what, source-of-funds certificate, plus outgoing SWIFT costs for comparison.",
+      "kind": "reference",
+      "evidence": "telegram_chat_synthesis (2023-12..2026-11, ~700 SWIFT messages) + web verification: BROU “recibir transferencias del exterior” page and tariff (0.4%, min 35 / max 100 USD; transfers under 100 USD returned; SWIFT BROUUYMMXXX) (2026-11)",
+      "note": "Itaú fees and correspondent are member reports; correspondent banks change — ask the bank before a large transfer. The Itaú account-refusal report (Nov 2026) is a single branch experience."
+    },
+    "text": {
+      "ru": {
+        "title": "SWIFT в уругвайский банк: сколько стоит и как не застрять на комплаенсе",
+        "short": "Входящий SWIFT в BROU стоит по тарифу 0,4% (минимум 35, максимум 100 USD), в Itaú участники платят около 10 USD; сверху удерживают банки-корреспонденты. Для крупной суммы заранее отнесите в банк нотариальный сертификат о происхождении средств.",
+        "body": "Реквизиты и стоимость\n• BROU (Banco República): SWIFT BROUUYMMXXX, номер счёта — 14 цифр подряд без пробелов и дефисов, имя получателя как в банке, адрес банка — Piedras 369, Montevideo. По тарифу BROU входящий перевод стоит 0,4% (минимум 35, максимум 100 USD); переводы меньше 100 USD возвращаются отправителю; расходы банков-посредников — сверху.\n• Itaú: участники стабильно платят около 10 USD за входящий. Если отправитель указывает банком-корреспондентом JP Morgan Chase (CHASUS33), больше ничего не удерживают (2026). Корреспондент иногда меняется — уточните у Itaú перед переводом.\n• Каждый банк-посредник может удержать 15–50 USD. Совет участников: найдите банк-корреспондент, общий для банка отправителя и вашего, и укажите его в переводе — тогда комиссия будет одна.\n\nКто что принимает\n• BROU принимает SWIFT только от банков с банковской лицензией, не от платёжных систем. При неясном происхождении денег может заморозить их до объяснений; были возвраты переводов и закрытие счёта, когда выяснилось, что часть денег пришла через USDT.\n• Prex и OCA SWIFT не принимают.\n• Itaú: в ноябре 2026 в одном отделении участникам отказали в открытии счёта иностранцам с IT-доходом из-за рубежа, сославшись на новую инструкцию. Это единичный отчёт — пробуйте другое отделение или банк.\n\nПроисхождение средств\n• Перед крупным переводом (или взносом наличных) отдайте в банк certificado de origen de los fondos — его составляет escribano по вашим документам: договор продажи с апостилем и переводом, трудовой договор, выписки.\n• Сначала отправьте небольшой тестовый перевод. При суммах от 10 000 USD банк почти наверняка спросит документы.\n\nИсходящий SWIFT из Уругвая (для сравнения)\n• BROU — только лично в отделении; пример 2026: 14 000 USD — 52 USD комиссии, во Францию дошло за сутки.\n• Itaú: около 40 USD фикс плюс около 30 USD корреспонденту (2025); перевод на Wise 1500 USD обошёлся в 46 USD (2026).\n• Scotiabank: 1000 USD — 60 USD плюс 26 USD по дороге (2026)."
+      },
+      "en": {
+        "title": "SWIFT into a Uruguayan bank: what it costs and how not to get stuck in compliance",
+        "short": "An incoming SWIFT to BROU costs 0.4% by tariff (minimum 35, maximum 100 USD); at Itaú members pay about 10 USD; correspondent banks deduct on top. For a large amount, bring the bank a notarial certificate of origin of funds in advance.",
+        "body": "Details and cost\n• BROU (Banco República): SWIFT BROUUYMMXXX, account number — 14 digits in a row with no spaces or hyphens, the recipient’s name exactly as at the bank, bank address — Piedras 369, Montevideo. By BROU’s tariff an incoming transfer costs 0.4% (minimum 35, maximum 100 USD); transfers under 100 USD are returned to the sender; intermediary bank charges come on top.\n• Itaú: members consistently pay about 10 USD per incoming transfer. If the sender names JP Morgan Chase (CHASUS33) as the correspondent bank, nothing else is deducted (2026). The correspondent sometimes changes — check with Itaú before sending.\n• Each intermediary bank may deduct 15–50 USD. Members’ tip: find a correspondent bank shared by the sender’s bank and yours and name it in the transfer — then there is only one fee.\n\nWho accepts what\n• BROU accepts SWIFT only from licensed banks, not from payment systems. If the origin of funds is unclear it may freeze the money until you explain; there were returned transfers and an account closure once it turned out that part of the money came via USDT.\n• Prex and OCA do not accept SWIFT.\n• Itaú: in November 2026 one branch refused to open accounts for foreigners with IT income from abroad, citing a new instruction. This is a single report — try another branch or bank.\n\nOrigin of funds\n• Before a large transfer (or cash deposit), give the bank a certificado de origen de los fondos — an escribano (notary) prepares it from your documents: a sale contract with apostille and translation, an employment contract, statements.\n• Send a small test transfer first. For amounts from 10,000 USD the bank will almost certainly ask for documents.\n\nOutgoing SWIFT from Uruguay (for comparison)\n• BROU — only in person at a branch; 2026 example: 14,000 USD — 52 USD fee, arrived in France within a day.\n• Itaú: about 40 USD flat plus about 30 USD for the correspondent (2025); a 1,500 USD transfer to Wise cost 46 USD (2026).\n• Scotiabank: 1,000 USD — 60 USD plus 26 USD on the way (2026)."
+      },
+      "es": {
+        "title": "Transferencias SWIFT a un banco uruguayo: cuánto cuestan y cómo no trabarse en el compliance",
+        "short": "Un SWIFT entrante al BROU cuesta por tarifa un 0,4% (mínimo 35, máximo 100 USD); en Itaú los miembros pagan unos 10 USD; los bancos corresponsales descuentan aparte. Para un monto grande, lleve al banco con antelación un certificado notarial de origen de los fondos.",
+        "body": "Datos y costo\n• BROU (Banco República): SWIFT BROUUYMMXXX, número de cuenta de 14 dígitos seguidos sin espacios ni guiones, nombre del beneficiario igual que en el banco, dirección del banco: Piedras 369, Montevideo. Según la tarifa del BROU, una transferencia recibida cuesta un 0,4% (mínimo 35, máximo 100 USD); las transferencias menores a 100 USD se devuelven al emisor; los gastos de bancos intermediarios se cobran aparte.\n• Itaú: los miembros pagan sistemáticamente unos 10 USD por transferencia recibida. Si el remitente indica como banco corresponsal a JP Morgan Chase (CHASUS33), no se descuenta nada más (2026). El corresponsal a veces cambia: confírmelo con Itaú antes de enviar.\n• Cada banco intermediario puede descontar 15–50 USD. Consejo de los miembros: busque un banco corresponsal común al banco emisor y al suyo e indíquelo en la transferencia; así hay una sola comisión.\n\nQuién acepta qué\n• El BROU acepta SWIFT solo de bancos con licencia bancaria, no de sistemas de pago. Si el origen del dinero no está claro, puede congelarlo hasta que lo explique; hubo transferencias devueltas y un cierre de cuenta al descubrirse que parte del dinero había llegado vía USDT.\n• Prex y OCA no aceptan SWIFT.\n• Itaú: en noviembre de 2026 una sucursal se negó a abrir cuentas a extranjeros con ingresos de TI del exterior, citando una nueva instrucción. Es un solo reporte: pruebe otra sucursal u otro banco.\n\nOrigen de los fondos\n• Antes de una transferencia grande (o un depósito en efectivo), entregue al banco un certificado de origen de los fondos, que prepara un escribano a partir de sus documentos: contrato de compraventa con apostilla y traducción, contrato de trabajo, estados de cuenta.\n• Envíe primero una transferencia de prueba pequeña. A partir de 10.000 USD el banco casi seguro pedirá documentos.\n\nSWIFT saliente desde Uruguay (para comparar)\n• BROU: solo en persona en una sucursal; ejemplo de 2026: 14.000 USD, 52 USD de comisión, llegó a Francia en un día.\n• Itaú: unos 40 USD fijos más unos 30 USD para el corresponsal (2025); una transferencia de 1.500 USD a Wise costó 46 USD (2026).\n• Scotiabank: 1.000 USD, 60 USD más 26 USD en el camino (2026)."
+      },
+      "de": {
+        "title": "SWIFT auf eine uruguayische Bank: was es kostet und wie man nicht in der Compliance hängen bleibt",
+        "short": "Ein eingehendes SWIFT bei der BROU kostet laut Tarif 0,4 % (mindestens 35, höchstens 100 USD); bei Itaú zahlen Mitglieder etwa 10 USD; Korrespondenzbanken ziehen zusätzlich ab. Bringen Sie für größere Beträge vorab ein notarielles Herkunftszertifikat zur Bank.",
+        "body": "Daten und Kosten\n• BROU (Banco República): SWIFT BROUUYMMXXX, Kontonummer – 14 Ziffern am Stück ohne Leerzeichen und Bindestriche, Name des Empfängers genau wie bei der Bank, Bankadresse – Piedras 369, Montevideo. Laut BROU-Tarif kostet eine eingehende Überweisung 0,4 % (mindestens 35, höchstens 100 USD); Überweisungen unter 100 USD gehen an den Absender zurück; Gebühren von Zwischenbanken kommen hinzu.\n• Itaú: Mitglieder zahlen durchweg etwa 10 USD pro eingehender Überweisung. Gibt der Absender JP Morgan Chase (CHASUS33) als Korrespondenzbank an, wird nichts weiter abgezogen (2026). Die Korrespondenzbank wechselt manchmal – vor dem Senden bei Itaú nachfragen.\n• Jede Zwischenbank kann 15–50 USD abziehen. Tipp der Mitglieder: Suchen Sie eine Korrespondenzbank, die die Bank des Absenders und Ihre Bank gemeinsam haben, und geben Sie sie in der Überweisung an – dann fällt nur eine Gebühr an.\n\nWer was annimmt\n• Die BROU nimmt SWIFT nur von Banken mit Banklizenz an, nicht von Zahlungssystemen. Ist die Herkunft unklar, kann sie das Geld bis zur Erklärung einfrieren; es gab Rücküberweisungen und eine Kontoschließung, als sich zeigte, dass ein Teil des Geldes über USDT kam.\n• Prex und OCA nehmen kein SWIFT an.\n• Itaú: Im November 2026 lehnte eine Filiale unter Verweis auf eine neue Anweisung ab, Konten für Ausländer mit IT-Einkommen aus dem Ausland zu eröffnen. Das ist ein Einzelbericht – versuchen Sie eine andere Filiale oder Bank.\n\nHerkunft der Mittel\n• Geben Sie vor einer großen Überweisung (oder Bareinzahlung) der Bank ein certificado de origen de los fondos – ein escribano (Notar) erstellt es anhand Ihrer Unterlagen: Kaufvertrag mit Apostille und Übersetzung, Arbeitsvertrag, Kontoauszüge.\n• Schicken Sie zuerst eine kleine Testüberweisung. Ab 10.000 USD wird die Bank fast sicher Unterlagen verlangen.\n\nAusgehendes SWIFT aus Uruguay (zum Vergleich)\n• BROU – nur persönlich in der Filiale; Beispiel 2026: 14.000 USD – 52 USD Gebühr, in Frankreich innerhalb eines Tages angekommen.\n• Itaú: etwa 40 USD pauschal plus etwa 30 USD für den Korrespondenten (2025); eine Überweisung von 1.500 USD an Wise kostete 46 USD (2026).\n• Scotiabank: 1.000 USD – 60 USD plus 26 USD unterwegs (2026)."
+      }
+    }
+  },
+  {
+    "card_id": "card.money_transfers_currency_crypto.reference.ref_kripta_v_nalichnye",
+    "topic_id": "topic.money_transfers_currency_crypto",
+    "content_category": "reference",
+    "card_type": "summary",
+    "visibility": "public",
+    "status": "active",
+    "needs_review": true,
+    "staleness_risk": "high",
+    "sensitivity_level": "medium",
+    "sensitivity_tags": [
+      "financial",
+      "legal",
+      "practical"
+    ],
+    "confidence": "medium",
+    "confidence_score": 0.55,
+    "quality_score": 0.6,
+    "review_reasons": [
+      "editorially_authored_card",
+      "rules_change_over_time",
+      "community_reports_not_officially_confirmed"
+    ],
+    "subtopic_ids": [
+      "subtopic.money_transfers_currency_crypto.reference"
+    ],
+    "keyword_ids": [
+      "kw.curated.usdt",
+      "kw.curated.kripta",
+      "kw.curated.obmen",
+      "kw.curated.nalichnye",
+      "kw.curated.blokirovka",
+      "kw.curated.proishozhdenie_sredstv",
+      "kw.curated.prex"
+    ],
+    "glossary_term_ids": [
+      "term.brou"
+    ],
+    "entity_ids": [
+      "entity.redpagos",
+      "entity.abitab",
+      "entity.prex",
+      "entity.brou",
+      "entity.mercadolibre"
+    ],
+    "resource_ids": [
+      "resource.entity.redpagos",
+      "resource.entity.abitab",
+      "resource.entity.brou",
+      "resource.entity.mercadolibre"
+    ],
+    "related_card_ids": [
+      "card.money_transfers_currency_crypto.reference.ref_marshruty_perevoda",
+      "card.money_transfers_currency_crypto.reference.ref_prex_koshelki",
+      "card.money_transfers_currency_crypto.reference.ref_perevody_iz_rossii",
+      "card.faq_money_crypto.q03_live_on_crypto",
+      "card.bank_accounts_cards.reference.cards_crypto",
+      "card.bank_accounts_cards.reference.crypto_redotpay"
+    ],
+    "last_updated_from_message_date": "2026-11-16",
+    "service": {
+      "source_intent": "Turning USDT/USDC into pesos or dollars in Uruguay: the legal frame (Ley 20.345, BCU VASP rules), official exchanges (Criptala, Nexchange, DonCambio) with fees/compliance, P2P pros and risks, how (not) to get exchange money into BROU/Prex, MoneyGram cash-out, and which crypto cards work in Mercado Pago for paying bills.",
+      "kind": "reference",
+      "evidence": "telegram_chat_synthesis (2024-04..2026-11, ~640 USDT/exchange messages) + web verification: Ley 20.345 (impo.com.uy, 2024) and BCU final VASP regulation (law-firm notes, July 2026); Criptala–Redpagos partnership (montevideo.com.uy, 2023) (2026-11)",
+      "note": "Exchange fees vary by amount and date (members report 1–2%, one saw 5% on the site); rates quoted are dated examples. Naming businesses is not an endorsement — check reviews and receipts."
+    },
+    "text": {
+      "ru": {
+        "title": "Крипта → песо или доллары в Уругвае: официальные обменники, P2P и риски",
+        "short": "Легально обменять USDT/USDC можно в местных компаниях: Criptala (онлайн, наличные в кассе RedPagos или в офисе) и Nexchange (чек e-factura, перевод на банковский счёт около 1%). P2P на Binance дешевле, но Prex и банки блокируют счета за P2P, а происхождение «из крипты» банкам часто не нравится.",
+        "body": "Правовой фон\n• Криптоактивы в Уругвае регулирует Ley 20.345 (2024); в июле 2026 BCU утвердил окончательные правила для провайдеров услуг с виртуальными активами (PSAV). Чек (e-factura) от обменника — ваш лучший документ для банка.\n\nОфициальные обменники\n• Criptala — уругвайская криптокомпания, работает с 2020 года. Продажа и покупка на сайте: небольшие заявки обрабатываются автоматически, песо приходят на карту в течение рабочего дня; наличные выдают в кассе RedPagos по документу; в офисе меняют и крупные суммы по договорённости. Комиссия по отзывам 1–2% (с конца 2024 RedPagos берёт ещё 1% за выдачу); на сайте видели и 5% — сравнивайте. Комплаенс: RedPagos запрашивал подтверждение дохода у клиентов, получивших в сумме больше ~15 000 USD; пополнение Prex с Criptala на 5000 USD вызвало предупреждение.\n• Nexchange (Монтевидео, nexchange SAS): покупает и продаёт USDT, BTC и ETH за доллары или песо, выдаёт e-factura и переводит деньги на банковский счёт (участнику назвали 1%). Ориентировочный курс — на сайте, точный — в WhatsApp; документы обязательны (ноябрь 2026). На Binance P2P работают под именем NexchangePro.\n• DonCambio — обмен с курьерской доставкой и пополнение местных карт: удобно, но курс хуже (2024: 37,5 песо плюс 3% при P2P-курсе около 40).\n\nP2P\n• Объявлений в песо больше на Binance P2P, на Bybit их мало. В 2026 году P2P-курс в песо был на 1–2 песо выше официального.\n• Риски: Prex блокирует аккаунты за P2P-операции; BROU закрывал счёт, когда часть денег пришла через USDT; контрагент может прислать деньги сомнительного происхождения. Безопаснее, если продавец пополняет ваш Prex наличными в Abitab или RedPagos по номеру документа.\n• Завести доллары с биржи напрямую на счёт BROU нельзя: только P2P в песо или обмен USDT на наличные доллары и взнос в кассу (для крупных сумм — с сертификатом о происхождении средств).\n\nДругие пути\n• MoneyGram: некоторые криптоприложения выводят наличными через MoneyGram с выдачей в RedPagos.\n• Тратить без обмена — крипто-картами (RedotPay, ether.fi, Tuyo, Bybit, Binance) — см. карточку «Крипто-карты и финтех». Для оплаты счетов (UTE, BPS, FONASA) через Mercado Pago в июне 2026 проходили RedotPay, Bitget, Fuse и (не сразу) Binance; не проходили Tuyo, ether.fi, Offramp и Bybit.\n• Налоговые последствия крупных обменов уточняйте у contador."
+      },
+      "en": {
+        "title": "Crypto → pesos or dollars in Uruguay: official exchanges, P2P and risks",
+        "short": "You can legally exchange USDT/USDC at local companies: Criptala (online, cash at a RedPagos counter or at the office) and Nexchange (an e-factura receipt, transfer to a bank account for about 1%). P2P on Binance is cheaper, but Prex and banks block accounts for P2P, and banks often dislike money “from crypto”.",
+        "body": "Legal background\n• Crypto assets in Uruguay are governed by Ley 20.345 (2024); in July 2026 the Central Bank (BCU) approved the final rules for virtual asset service providers (PSAV). A receipt (e-factura) from an exchange is your best document for a bank.\n\nOfficial exchanges\n• Criptala — a Uruguayan crypto company operating since 2020. Buying and selling on the website: small orders are processed automatically and pesos reach your card within a working day; cash is paid out at a RedPagos counter against ID; at the office they also exchange large amounts by arrangement. Fees according to reviews are 1–2% (since late 2024 RedPagos charges another 1% for the payout); 5% has also been seen on the site — compare. Compliance: RedPagos asked for proof of income from clients who had received more than ~15,000 USD in total; topping up Prex from Criptala with 5,000 USD triggered a warning.\n• Nexchange (Montevideo, nexchange SAS): buys and sells USDT, BTC and ETH for dollars or pesos, issues an e-factura and transfers the money to a bank account (a member was quoted 1%). An indicative rate is on the website, the exact one via WhatsApp; documents are mandatory (November 2026). On Binance P2P they trade as NexchangePro.\n• DonCambio — exchange with courier delivery and top-ups of local cards: convenient, but a worse rate (2024: 37.5 pesos plus 3% when P2P was about 40).\n\nP2P\n• There are more peso offers on Binance P2P; Bybit has few. In 2026 the P2P peso rate was 1–2 pesos above the official rate.\n• Risks: Prex blocks accounts for P2P activity; BROU closed an account when part of the money came via USDT; a counterparty may send money of questionable origin. It is safer if the seller tops up your Prex with cash at Abitab or RedPagos using your ID number.\n• You cannot move dollars from an exchange directly into a BROU account: only P2P in pesos, or exchanging USDT for cash dollars and depositing them at the counter (for large amounts, with a certificate of origin of funds).\n\nOther routes\n• MoneyGram: some crypto apps cash out via MoneyGram with pick-up at RedPagos.\n• Spend without exchanging — with crypto cards (RedotPay, ether.fi, Tuyo, Bybit, Binance); see the “Crypto cards and fintech” card. For paying bills (UTE, BPS, FONASA) via Mercado Pago, in June 2026 RedotPay, Bitget, Fuse and (after some tries) Binance worked; Tuyo, ether.fi, Offramp and Bybit did not.\n• Check the tax consequences of large exchanges with a contador."
+      },
+      "es": {
+        "title": "Cripto → pesos o dólares en Uruguay: casas de cambio formales, P2P y riesgos",
+        "short": "USDT/USDC se pueden cambiar legalmente en empresas locales: Criptala (online, efectivo en una caja de RedPagos o en la oficina) y Nexchange (comprobante e-factura, transferencia a cuenta bancaria por alrededor del 1%). El P2P en Binance es más barato, pero Prex y los bancos bloquean cuentas por P2P, y a los bancos a menudo no les gusta el dinero «de cripto».",
+        "body": "Marco legal\n• Los criptoactivos en Uruguay se rigen por la Ley 20.345 (2024); en julio de 2026 el BCU aprobó las normas definitivas para los proveedores de servicios de activos virtuales (PSAV). El comprobante (e-factura) de una casa de cambio es su mejor documento ante el banco.\n\nCasas de cambio formales\n• Criptala — empresa cripto uruguaya que opera desde 2020. Compra y venta en el sitio web: los pedidos chicos se procesan automáticamente y los pesos llegan a la tarjeta dentro de un día hábil; el efectivo se cobra en una caja de RedPagos presentando el documento; en la oficina también cambian montos grandes con coordinación previa. Comisión según los miembros: 1–2% (desde fines de 2024 RedPagos cobra otro 1% por el pago); también se vio un 5% en el sitio, compare. Compliance: RedPagos pidió comprobante de ingresos a clientes que habían cobrado en total más de unos 15.000 USD; cargar Prex desde Criptala con 5.000 USD generó una advertencia.\n• Nexchange (Montevideo, nexchange SAS): compra y vende USDT, BTC y ETH por dólares o pesos, emite e-factura y transfiere el dinero a una cuenta bancaria (a un miembro le indicaron 1%). El tipo de cambio orientativo está en el sitio y el exacto se da por WhatsApp; los documentos son obligatorios (noviembre de 2026). En Binance P2P operan como NexchangePro.\n• DonCambio — cambio con entrega a domicilio y carga de tarjetas locales: cómodo, pero con peor tipo de cambio (2024: 37,5 pesos más 3% cuando el P2P estaba alrededor de 40).\n\nP2P\n• Hay más ofertas en pesos en Binance P2P; en Bybit hay pocas. En 2026 el tipo de cambio P2P en pesos estuvo 1–2 pesos por encima del oficial.\n• Riesgos: Prex bloquea cuentas por operaciones P2P; el BROU cerró una cuenta cuando parte del dinero había llegado vía USDT; la contraparte puede enviar dinero de origen dudoso. Es más seguro que el vendedor cargue su Prex en efectivo en Abitab o RedPagos con su número de documento.\n• No se pueden pasar dólares de un exchange directamente a una cuenta del BROU: solo P2P en pesos, o cambiar USDT por dólares en efectivo y depositarlos en caja (para montos grandes, con certificado de origen de los fondos).\n\nOtras vías\n• MoneyGram: algunas apps cripto permiten retirar en efectivo vía MoneyGram con cobro en RedPagos.\n• Gastar sin cambiar, con tarjetas cripto (RedotPay, ether.fi, Tuyo, Bybit, Binance); vea la tarjeta «Tarjetas cripto y fintech». Para pagar facturas (UTE, BPS, FONASA) con Mercado Pago, en junio de 2026 funcionaron RedotPay, Bitget, Fuse y (tras varios intentos) Binance; no funcionaron Tuyo, ether.fi, Offramp ni Bybit.\n• Consulte con un contador las consecuencias fiscales de cambios grandes."
+      },
+      "de": {
+        "title": "Krypto → Pesos oder Dollar in Uruguay: offizielle Wechselstuben, P2P und Risiken",
+        "short": "USDT/USDC lassen sich legal bei lokalen Firmen tauschen: Criptala (online, Bargeld an einem RedPagos-Schalter oder im Büro) und Nexchange (Beleg e-factura, Überweisung aufs Bankkonto für etwa 1 %). P2P auf Binance ist günstiger, aber Prex und Banken sperren Konten wegen P2P, und Banken mögen Geld „aus Krypto“ oft nicht.",
+        "body": "Rechtlicher Rahmen\n• Kryptowerte regelt in Uruguay die Ley 20.345 (2024); im Juli 2026 hat die Zentralbank (BCU) die endgültigen Regeln für Anbieter von Dienstleistungen mit virtuellen Vermögenswerten (PSAV) beschlossen. Ein Beleg (e-factura) einer Wechselstube ist Ihr bestes Dokument gegenüber der Bank.\n\nOffizielle Wechselstuben\n• Criptala – ein uruguayisches Krypto-Unternehmen, seit 2020 tätig. Kauf und Verkauf auf der Website: Kleine Aufträge werden automatisch bearbeitet, Pesos kommen innerhalb eines Werktags auf die Karte; Bargeld gibt es gegen Ausweis an einem RedPagos-Schalter; im Büro werden nach Absprache auch große Beträge getauscht. Gebühr laut Mitgliedern 1–2 % (seit Ende 2024 nimmt RedPagos zusätzlich 1 % für die Auszahlung); auf der Website wurden auch 5 % gesehen – vergleichen Sie. Compliance: RedPagos verlangte Einkommensnachweise von Kunden, die insgesamt mehr als ~15.000 USD erhalten hatten; das Aufladen von Prex über Criptala mit 5.000 USD löste eine Warnung aus.\n• Nexchange (Montevideo, nexchange SAS): kauft und verkauft USDT, BTC und ETH gegen Dollar oder Pesos, stellt eine e-factura aus und überweist das Geld auf ein Bankkonto (einem Mitglied wurde 1 % genannt). Ein Richtkurs steht auf der Website, der genaue per WhatsApp; Dokumente sind Pflicht (November 2026). Auf Binance P2P handeln sie als NexchangePro.\n• DonCambio – Tausch mit Kurierlieferung und Aufladung lokaler Karten: bequem, aber schlechterer Kurs (2024: 37,5 Pesos plus 3 %, als P2P bei etwa 40 lag).\n\nP2P\n• Peso-Angebote gibt es vor allem auf Binance P2P, auf Bybit nur wenige. 2026 lag der P2P-Peso-Kurs 1–2 Pesos über dem offiziellen.\n• Risiken: Prex sperrt Konten wegen P2P-Aktivität; die BROU schloss ein Konto, als ein Teil des Geldes über USDT kam; ein Gegenüber kann Geld zweifelhafter Herkunft schicken. Sicherer ist es, wenn der Verkäufer Ihr Prex bar bei Abitab oder RedPagos mit Ihrer Ausweisnummer auflädt.\n• Dollar von einer Börse direkt auf ein BROU-Konto zu bringen, geht nicht: nur P2P in Pesos oder USDT in Bardollar tauschen und am Schalter einzahlen (bei großen Beträgen mit Herkunftszertifikat).\n\nAndere Wege\n• MoneyGram: Manche Krypto-Apps zahlen über MoneyGram mit Abholung bei RedPagos bar aus.\n• Ohne Tausch ausgeben – mit Krypto-Karten (RedotPay, ether.fi, Tuyo, Bybit, Binance); siehe die Karte „Krypto-Karten und Fintech“. Zum Bezahlen von Rechnungen (UTE, BPS, FONASA) über Mercado Pago funktionierten im Juni 2026 RedotPay, Bitget, Fuse und (nach einigen Versuchen) Binance; Tuyo, ether.fi, Offramp und Bybit nicht.\n• Steuerliche Folgen großer Tauschgeschäfte mit einem contador klären."
+      }
+    }
+  },
+  {
+    "card_id": "card.money_transfers_currency_crypto.reference.ref_perevody_iz_rossii",
+    "topic_id": "topic.money_transfers_currency_crypto",
+    "content_category": "reference",
+    "card_type": "summary",
+    "visibility": "public",
+    "status": "active",
+    "needs_review": true,
+    "staleness_risk": "high",
+    "sensitivity_level": "medium",
+    "sensitivity_tags": [
+      "financial",
+      "legal",
+      "practical"
+    ],
+    "confidence": "medium",
+    "confidence_score": 0.55,
+    "quality_score": 0.6,
+    "review_reasons": [
+      "editorially_authored_card",
+      "rules_change_over_time",
+      "community_reports_not_officially_confirmed"
+    ],
+    "subtopic_ids": [
+      "subtopic.money_transfers_currency_crypto.reference"
+    ],
+    "keyword_ids": [
+      "kw.curated.perevod",
+      "kw.curated.mezhdunarodnye_perevody",
+      "kw.curated.swift",
+      "kw.curated.usdt",
+      "kw.curated.proishozhdenie_sredstv",
+      "kw.curated.blokirovka",
+      "kw.curated.nalichnye"
+    ],
+    "glossary_term_ids": [
+      "term.brou",
+      "term.escribano",
+      "term.apostilla"
+    ],
+    "entity_ids": [
+      "entity.brou",
+      "entity.itau",
+      "entity.prex",
+      "entity.aduanas"
+    ],
+    "resource_ids": [
+      "resource.entity.brou",
+      "resource.entity.aduanas"
+    ],
+    "related_card_ids": [
+      "card.money_transfers_currency_crypto.reference.ref_marshruty_perevoda",
+      "card.money_transfers_currency_crypto.reference.ref_swift_v_banki",
+      "card.money_transfers_currency_crypto.reference.ref_kripta_v_nalichnye",
+      "card.faq_money_crypto.q06_from_russia",
+      "card.money_transfers_currency_crypto.instruction.kak_planirovat_perevod_deneg_v_urugvay"
+    ],
+    "last_updated_from_message_date": "2026-11-16",
+    "service": {
+      "source_intent": "How people move money from Russia, Belarus and Kazakhstan to Uruguay in 2026: no direct SWIFT; third-country bank routes (Armenia, Georgia, Kazakhstan) with dated examples; crypto route and Russian bank P2P blocks; small card transfers (Visa Direct, Paysend) and which Uruguayan cards accept them; cash declaration; source-of-funds certificate.",
+      "kind": "reference",
+      "evidence": "telegram_chat_synthesis (2024-05..2026-11, ~680 messages) + web verification of the cash declaration threshold (Ley 19.574 art. 29, Decreto 379/2018, impo.com.uy) (2026-11)",
+      "note": "Sanctions and bank policies shift quickly; every example is dated. The planned Russian P2P ban (from 1 July 2027) is a news report quoted in the chat, not verified here. Nothing here is legal advice on Russian currency control."
+    },
+    "text": {
+      "ru": {
+        "title": "Как перевести деньги из России и СНГ в Уругвай (2026)",
+        "short": "Прямого SWIFT из российских банков в Уругвай нет. Рабочие схемы: через банк третьей страны (Армения, Грузия, Казахстан) и затем SWIFT; через крипту и местный обменник с чеком; небольшие суммы — переводом на карту. Для уругвайского банка готовьте нотариальный сертификат о происхождении средств.",
+        "body": "Через банк третьей страны (крупные суммы)\n• Схема: российский банк (не под санкциями) → банк Армении, Грузии или Казахстана → конвертация в USD или EUR → SWIFT на свой счёт в Уругвае. До зачисления отдайте в уругвайский банк certificado de origen de los fondos от escribano — например, по договору продажи квартиры с апостилем и переводом на испанский.\n• Пример (июль 2026): Ardshinbank (Армения) → Citibank → BROU, деньги пришли в тот же день; лимит банка — 27 000 USD за перевод. По отзыву, Ardshinbank открывает счёт удалённо (около 500 USD) и принимал SWIFT в рублях из Райффайзенбанка.\n• Армянские банки по разным отзывам то отправляют в Уругвай, то нет; часто в цепочке есть посредник (например, Bank of Georgia). Перевод из Bank of Georgia в BROU однажды вернули без объяснений. Из белорусских банков USD в Уругвай не уходят; EUR дошёл, но через два дня BROU вернул его «по внутренней политике».\n• Freedom (Казахстан): SWIFT в USD на BROU у участников не получался; в июне 2026 Freedom Bank объявил о долларовом корреспонденте (BNY) — проверьте. Карты Freedom banker закрыты по закону (январь 2026), контроль трансграничных переводов в Казахстане усиливается.\n• Т-Банк: рубли в армянский Unibank через корсчёт (курс невыгодный); в 2026 появились переводы на карты Visa/Mastercard за рубежом (около 1%) — работает непредсказуемо.\n\nЧерез крипту\n• Рубли → USDT (P2P на бирже) → местный обменник (Criptala, Nexchange) с чеком → наличные или счёт. Российские банки блокируют карты за P2P; участнику разблокировали после звонка с объяснением.\n• В чате пересылали новость (ноябрь 2026): с 1 июля 2027 года уехавшим россиянам планируют запретить покупку крипты за рубли через P2P — только через посредников из реестра ЦБ. Следите за новостями.\n\nНа карту (небольшие суммы)\n• Visa Direct с зарубежной карты: на Visa Itaú — моментально; на Visa BROU — около 2 рабочих дней, иногда теряется; OCA может заблокировать аккаунт (у неё нет разрешения на международные переводы — блокировали тех, кто получал из стран СНГ); Prex переводы с иностранных карт, как правило, не принимает.\n• Paysend → Prex в песо работал (2025), комиссия больше 2,4%.\n\nНаличные\n• Ввозить можно, но суммы больше 10 000 USD декларируются на таможне (Ley 19.574). Для взноса в банк всё равно понадобится сертификат о происхождении средств."
+      },
+      "en": {
+        "title": "Sending money from Russia and the CIS to Uruguay (2026)",
+        "short": "There is no direct SWIFT from Russian banks to Uruguay. Working routes: via a bank in a third country (Armenia, Georgia, Kazakhstan) and then SWIFT; via crypto and a local exchange that issues a receipt; small amounts as a card transfer. For the Uruguayan bank, prepare a notarial certificate of origin of funds.",
+        "body": "Via a bank in a third country (large amounts)\n• Route: a Russian bank (not under sanctions) → a bank in Armenia, Georgia or Kazakhstan → conversion to USD or EUR → SWIFT to your own account in Uruguay. Before the money is credited, give the Uruguayan bank a certificado de origen de los fondos from an escribano — for example, based on an apartment sale contract with an apostille and a Spanish translation.\n• Example (July 2026): Ardshinbank (Armenia) → Citibank → BROU, the money arrived the same day; the bank’s limit is 27,000 USD per transfer. According to one review, Ardshinbank opens accounts remotely (about 500 USD) and accepted a SWIFT in rubles from Raiffeisenbank.\n• Reports differ on whether Armenian banks send to Uruguay; there is often an intermediary in the chain (e.g. Bank of Georgia). A transfer from Bank of Georgia to BROU was once returned without explanation. Belarusian banks do not send USD to Uruguay; EUR arrived, but two days later BROU returned it citing “internal policy”.\n• Freedom (Kazakhstan): members could not send USD by SWIFT to BROU; in June 2026 Freedom Bank announced a USD correspondent (BNY) — check. Freedom banker cards were closed by law (January 2026), and Kazakhstan is tightening control of cross-border transfers.\n• T-Bank: rubles to Armenia’s Unibank via a correspondent account (poor rate); in 2026 transfers to Visa/Mastercard cards abroad appeared (about 1%) — they work unpredictably.\n\nVia crypto\n• Rubles → USDT (P2P on an exchange) → a local exchange (Criptala, Nexchange) with a receipt → cash or an account. Russian banks block cards for P2P; one member’s card was unblocked after a call explaining it.\n• A news item forwarded in the chat (November 2026): from 1 July 2027 Russia plans to bar emigrants from buying crypto for rubles via P2P — only through intermediaries on the Central Bank’s register. Follow the news.\n\nTo a card (small amounts)\n• Visa Direct from a foreign card: to an Itaú Visa — instant; to a BROU Visa — about 2 working days, occasionally lost; OCA may block the account (it has no authorisation for international transfers — people receiving from CIS countries were blocked); Prex generally does not accept transfers from foreign cards.\n• Paysend → Prex in pesos worked (2025), with a fee above 2.4%.\n\nCash\n• You may bring cash in, but amounts over 10,000 USD must be declared at customs (Ley 19.574). To deposit it at a bank you will still need a certificate of origin of funds."
+      },
+      "es": {
+        "title": "Cómo enviar dinero de Rusia y la CEI a Uruguay (2026)",
+        "short": "No hay SWIFT directo de bancos rusos a Uruguay. Vías que funcionan: a través de un banco de un tercer país (Armenia, Georgia, Kazajistán) y luego SWIFT; vía cripto y una casa de cambio local que emite comprobante; montos chicos, por transferencia a tarjeta. Para el banco uruguayo, prepare un certificado notarial de origen de los fondos.",
+        "body": "A través de un banco de un tercer país (montos grandes)\n• Esquema: banco ruso (no sancionado) → banco de Armenia, Georgia o Kazajistán → conversión a USD o EUR → SWIFT a su propia cuenta en Uruguay. Antes de la acreditación, entregue al banco uruguayo un certificado de origen de los fondos de un escribano, por ejemplo basado en un contrato de venta de un apartamento con apostilla y traducción al español.\n• Ejemplo (julio de 2026): Ardshinbank (Armenia) → Citibank → BROU, el dinero llegó el mismo día; el límite del banco es de 27.000 USD por transferencia. Según un miembro, Ardshinbank abre cuentas a distancia (unos 500 USD) y aceptó un SWIFT en rublos desde Raiffeisenbank.\n• Los reportes difieren sobre si los bancos armenios envían a Uruguay; a menudo hay un intermediario en la cadena (por ejemplo, Bank of Georgia). Una transferencia de Bank of Georgia al BROU fue devuelta una vez sin explicación. Los bancos bielorrusos no envían USD a Uruguay; EUR llegó, pero dos días después el BROU lo devolvió por «política interna».\n• Freedom (Kazajistán): los miembros no lograron enviar USD por SWIFT al BROU; en junio de 2026 Freedom Bank anunció un corresponsal en USD (BNY), verifíquelo. Las tarjetas Freedom banker se cerraron por ley (enero de 2026) y Kazajistán endurece el control de las transferencias transfronterizas.\n• T-Bank: rublos al Unibank de Armenia mediante cuenta corresponsal (mal tipo de cambio); en 2026 aparecieron transferencias a tarjetas Visa/Mastercard en el exterior (alrededor del 1%), que funcionan de forma impredecible.\n\nVía cripto\n• Rublos → USDT (P2P en un exchange) → casa de cambio local (Criptala, Nexchange) con comprobante → efectivo o cuenta. Los bancos rusos bloquean tarjetas por P2P; a un miembro se la desbloquearon tras llamar y explicar.\n• Noticia reenviada en el chat (noviembre de 2026): desde el 1 de julio de 2027 Rusia planea prohibir a quienes emigraron comprar cripto con rublos vía P2P, solo a través de intermediarios del registro del Banco Central. Siga las noticias.\n\nA una tarjeta (montos chicos)\n• Visa Direct desde una tarjeta extranjera: a una Visa de Itaú, al instante; a una Visa del BROU, unos 2 días hábiles, a veces se pierde; OCA puede bloquear la cuenta (no tiene autorización para transferencias internacionales; bloquearon a quienes recibían de países de la CEI); Prex en general no acepta transferencias desde tarjetas extranjeras.\n• Paysend → Prex en pesos funcionó (2025), con una comisión superior al 2,4%.\n\nEfectivo\n• Se puede ingresar efectivo, pero los montos de más de 10.000 USD se declaran en Aduana (Ley 19.574). Para depositarlo en un banco igual necesitará el certificado de origen de los fondos."
+      },
+      "de": {
+        "title": "Geld aus Russland und der GUS nach Uruguay überweisen (2026)",
+        "short": "Ein direktes SWIFT von russischen Banken nach Uruguay gibt es nicht. Funktionierende Wege: über eine Bank in einem Drittland (Armenien, Georgien, Kasachstan) und dann SWIFT; über Krypto und eine lokale Wechselstube mit Beleg; kleine Beträge per Kartenüberweisung. Für die uruguayische Bank ein notarielles Herkunftszertifikat vorbereiten.",
+        "body": "Über eine Bank in einem Drittland (große Beträge)\n• Ablauf: russische Bank (nicht sanktioniert) → Bank in Armenien, Georgien oder Kasachstan → Umtausch in USD oder EUR → SWIFT auf Ihr eigenes Konto in Uruguay. Geben Sie der uruguayischen Bank vor der Gutschrift ein certificado de origen de los fondos von einem escribano – etwa auf Basis eines Wohnungskaufvertrags mit Apostille und spanischer Übersetzung.\n• Beispiel (Juli 2026): Ardshinbank (Armenien) → Citibank → BROU, das Geld kam am selben Tag an; das Limit der Bank liegt bei 27.000 USD pro Überweisung. Laut einem Bericht eröffnet die Ardshinbank Konten aus der Ferne (etwa 500 USD) und nahm ein SWIFT in Rubel von der Raiffeisenbank an.\n• Berichte widersprechen sich, ob armenische Banken nach Uruguay senden; oft gibt es einen Vermittler in der Kette (z. B. Bank of Georgia). Eine Überweisung von der Bank of Georgia an die BROU wurde einmal ohne Begründung zurückgeschickt. Belarussische Banken senden keine USD nach Uruguay; EUR kam an, wurde aber zwei Tage später von der BROU unter Verweis auf „interne Richtlinien“ zurücküberwiesen.\n• Freedom (Kasachstan): Mitgliedern gelang kein SWIFT in USD an die BROU; im Juni 2026 kündigte die Freedom Bank eine USD-Korrespondenzbank (BNY) an – prüfen. Freedom-banker-Karten wurden per Gesetz geschlossen (Januar 2026), und Kasachstan verschärft die Kontrolle grenzüberschreitender Überweisungen.\n• T-Bank: Rubel an die armenische Unibank über ein Korrespondenzkonto (schlechter Kurs); 2026 kamen Überweisungen auf Visa-/Mastercard-Karten im Ausland hinzu (etwa 1 %) – sie funktionieren unberechenbar.\n\nÜber Krypto\n• Rubel → USDT (P2P an einer Börse) → lokale Wechselstube (Criptala, Nexchange) mit Beleg → Bargeld oder Konto. Russische Banken sperren Karten wegen P2P; bei einem Mitglied wurde die Karte nach einem erklärenden Anruf entsperrt.\n• Im Chat weitergeleitete Meldung (November 2026): Ab dem 1. Juli 2027 will Russland Ausgewanderten den Kauf von Krypto gegen Rubel per P2P verbieten – nur noch über Vermittler aus dem Register der Zentralbank. Verfolgen Sie die Nachrichten.\n\nAuf eine Karte (kleine Beträge)\n• Visa Direct von einer ausländischen Karte: auf eine Itaú-Visa – sofort; auf eine BROU-Visa – etwa 2 Werktage, gelegentlich verloren; OCA kann das Konto sperren (sie hat keine Genehmigung für internationale Überweisungen – gesperrt wurden Empfänger aus GUS-Ländern); Prex nimmt Überweisungen von ausländischen Karten in der Regel nicht an.\n• Paysend → Prex in Pesos funktionierte (2025), mit einer Gebühr von über 2,4 %.\n\nBargeld\n• Bargeld darf eingeführt werden, Beträge über 10.000 USD sind aber beim Zoll anzumelden (Ley 19.574). Für die Einzahlung bei einer Bank brauchen Sie trotzdem ein Herkunftszertifikat."
+      }
+    }
+  },
+  {
+    "card_id": "card.money_transfers_currency_crypto.reference.ref_prex_koshelki",
+    "topic_id": "topic.money_transfers_currency_crypto",
+    "content_category": "reference",
+    "card_type": "summary",
+    "visibility": "public",
+    "status": "active",
+    "needs_review": true,
+    "staleness_risk": "high",
+    "sensitivity_level": "medium",
+    "sensitivity_tags": [
+      "financial",
+      "practical"
+    ],
+    "confidence": "medium",
+    "confidence_score": 0.55,
+    "quality_score": 0.6,
+    "review_reasons": [
+      "editorially_authored_card",
+      "rules_change_over_time",
+      "community_reports_not_officially_confirmed"
+    ],
+    "subtopic_ids": [
+      "subtopic.money_transfers_currency_crypto.reference"
+    ],
+    "keyword_ids": [
+      "kw.curated.prex",
+      "kw.curated.perevod",
+      "kw.curated.blokirovka",
+      "kw.curated.dohod",
+      "kw.curated.nalichnye",
+      "kw.curated.karta"
+    ],
+    "glossary_term_ids": [
+      "term.cedula",
+      "term.bps"
+    ],
+    "entity_ids": [
+      "entity.prex",
+      "entity.abitab",
+      "entity.redpagos",
+      "entity.mercadolibre",
+      "entity.itau"
+    ],
+    "resource_ids": [
+      "resource.entity.abitab",
+      "resource.entity.redpagos",
+      "resource.entity.mercadolibre"
+    ],
+    "related_card_ids": [
+      "card.money_transfers_currency_crypto.reference.ref_paypal",
+      "card.money_transfers_currency_crypto.reference.ref_payoneer_deel",
+      "card.money_transfers_currency_crypto.reference.ref_kripta_v_nalichnye",
+      "card.bank_accounts_cards.reference.bank_prex",
+      "card.faq_banking.q03_what_is_prex",
+      "card.bank_accounts_cards.overview.payment_methods_overview"
+    ],
+    "last_updated_from_message_date": "2026-11-16",
+    "service": {
+      "source_intent": "Local e-money wallets as the landing point for money from abroad: how Prex can (and cannot) be funded from abroad, Prex annual top-up limits by document type and how members raised them, Prex blocks and fees; Midinero (RedPagos) and Mercado Pago basics; AstroPay not useful for Uruguay.",
+      "kind": "reference",
+      "evidence": "telegram_chat_synthesis (2024-06..2026-11, ~1,900 Prex messages; limits reported 2025-12 and 2026-11) (2026-11)",
+      "note": "Prex limits are not published in a single official place; the 15,000/9,800 USD figures are a member test (Dec 2025). Check the current limit in the Prex app or with support."
+    },
+    "text": {
+      "ru": {
+        "title": "Prex, Midinero, Mercado Pago: как пополнять из-за границы и какие лимиты",
+        "short": "Prex из-за границы безналом пополняется только выводом из PayPal или Payoneer (привязка в приложении), иначе — наличными в Abitab/RedPagos или переводом с местного банка. Годовой лимит пополнений без подтверждения дохода — 15 000 USD для аккаунта на cédula и 9 800 USD на паспорт; лимит поднимают через поддержку с документами.",
+        "body": "Prex: как пополнить\n• Из-за границы безналом — только вывод из PayPal (фикс 4,88 USD) или Payoneer, привязанных в приложении Prex. SWIFT Prex не принимает; переводы с иностранных карт обычно отклоняются (июль 2026: «Ваша покупка P2P не может быть совершена»).\n• Наличными — в Abitab или RedPagos по номеру документа или счёта; обычно зачисляют за 5 минут, изредка за 2 часа.\n• С местного банка — переводом. Из Itaú первый перевод на Prex иногда требует, чтобы Prex «разрешил» приём; суммы больше 500 USD или 22 000 UYU идут обычным, не мгновенным переводом.\n• Не путайте: песо из Wise на счёт в банке идут через Prex как партнёра Wise — это не пополнение вашего Prex.\n\nPrex: лимиты, блокировки, комиссии\n• Годовой лимит пополнений без подтверждения дохода (проверка участника, декабрь 2025): 15 000 USD для аккаунта на cédula и 9 800 USD на паспорт.\n• Лимит поднимают через поддержку: участник с аккаунтом на паспорт РФ приложил документы о работе через Deel, уругвайском ИП, доходах, оплатах BPS/FONASA и коммуналке — лимит подняли до ~20 000, затем до ~50 000 USD (ноябрь 2026). Нотариальный сертификат и история PayPal другому участнику не помогли.\n• Prex блокирует аккаунты за P2P-операции и за попытки переводить с карты Prex на зарубежные счета (например, через Apple Pay в банк Казахстана).\n• Снятие наличных: 42 UYU (песо) или 2,4 USD (доллары). С июня 2026 Prex выдаёт только неименные карты.\n\nMidinero\n• Кошелёк RedPagos: счета в USD и UYU, обмен в приложении. Пополнение наличными через терминал TUCajero в RedPagos бесплатное; через кассира — со второй операции с комиссией.\n\nMercado Pago\n• Для кошелька нужна cédula (новый формат cédula Mercado Pago и Prex долго не принимали — 2026). Через Mercado Pago удобно платить счета (UTE, BPS, FONASA, Antel) привязанной картой; собственную карту Mercado Pago в 2026 выдают не всем.\n\nAstroPay\n• Для Уругвая почти бесполезен: аккаунт даёт только личные IBAN в EUR/GBP, без карты и без реквизитов в USD (2025)."
+      },
+      "en": {
+        "title": "Prex, Midinero, Mercado Pago: funding from abroad and the limits",
+        "short": "Prex can be funded from abroad without cash only by withdrawing from PayPal or Payoneer (linked in the app); otherwise with cash at Abitab/RedPagos or by a transfer from a local bank. The annual top-up limit without proof of income is 15,000 USD for an account on a cédula and 9,800 USD on a passport; support raises it against documents.",
+        "body": "Prex: how to fund it\n• From abroad without cash — only by withdrawing from PayPal (flat 4.88 USD) or Payoneer linked in the Prex app. Prex does not accept SWIFT; transfers from foreign cards are usually declined (July 2026: “Your P2P purchase cannot be completed”).\n• With cash — at Abitab or RedPagos using your ID or account number; usually credited within 5 minutes, occasionally after 2 hours.\n• From a local bank — by transfer. From Itaú, the first transfer to Prex sometimes requires Prex to “allow” receiving; amounts above 500 USD or 22,000 UYU go as a regular, non-instant transfer.\n• Do not confuse: pesos from Wise to a bank account travel via Prex as Wise’s partner — this is not a top-up of your Prex.\n\nPrex: limits, blocks, fees\n• Annual top-up limit without proof of income (member test, December 2025): 15,000 USD for an account on a cédula and 9,800 USD on a passport.\n• Support raises the limit: a member with an account on a Russian passport attached documents on work via Deel, a Uruguayan sole proprietorship, income, BPS/FONASA payments and utility bills — the limit went to ~20,000 and then ~50,000 USD (November 2026). For another member a notarial certificate and PayPal history did not help.\n• Prex blocks accounts for P2P activity and for attempts to send money from a Prex card to foreign accounts (for example via Apple Pay to a Kazakh bank).\n• Cash withdrawal: 42 UYU (pesos) or 2.4 USD (dollars). Since June 2026 Prex issues only non-personalised cards.\n\nMidinero\n• The RedPagos wallet: USD and UYU accounts, exchange in the app. Cash top-ups via the TUCajero terminal at RedPagos are free; via a cashier there is a fee from the second operation.\n\nMercado Pago\n• The wallet requires a cédula (Mercado Pago and Prex took a long time to accept the new cédula format — 2026). Mercado Pago is handy for paying bills (UTE, BPS, FONASA, Antel) with a linked card; its own Mercado Pago card was not offered to everyone in 2026.\n\nAstroPay\n• Almost useless for Uruguay: the account gives only personal EUR/GBP IBANs, with no card and no USD details (2025)."
+      },
+      "es": {
+        "title": "Prex, Midinero, Mercado Pago: cómo cargar desde el exterior y qué límites hay",
+        "short": "Prex se carga desde el exterior sin efectivo solo retirando desde PayPal o Payoneer (vinculados en la app); si no, con efectivo en Abitab/RedPagos o con una transferencia desde un banco local. El límite anual de carga sin justificar ingresos es de 15.000 USD para una cuenta con cédula y 9.800 USD con pasaporte; soporte lo aumenta con documentos.",
+        "body": "Prex: cómo cargarlo\n• Desde el exterior sin efectivo, solo retirando desde PayPal (fijo de 4,88 USD) o Payoneer vinculados en la app de Prex. Prex no acepta SWIFT; las transferencias desde tarjetas extranjeras suelen rechazarse (julio de 2026: «Tu compra P2P no pudo realizarse»).\n• En efectivo, en Abitab o RedPagos con el número de documento o de cuenta; suele acreditarse en 5 minutos y, a veces, en 2 horas.\n• Desde un banco local, por transferencia. Desde Itaú, la primera transferencia a Prex a veces requiere que Prex «habilite» la recepción; los montos de más de 500 USD o 22.000 UYU van como transferencia común, no instantánea.\n• No confundir: los pesos de Wise a una cuenta bancaria pasan por Prex como socio de Wise; no es una carga de su Prex.\n\nPrex: límites, bloqueos, comisiones\n• Límite anual de carga sin justificar ingresos (prueba de un miembro, diciembre de 2025): 15.000 USD para una cuenta con cédula y 9.800 USD con pasaporte.\n• Soporte aumenta el límite: un miembro con cuenta a nombre de un pasaporte ruso adjuntó documentos sobre su trabajo vía Deel, su empresa unipersonal uruguaya, ingresos, pagos de BPS/FONASA y facturas de servicios, y el límite subió a ~20.000 y luego a ~50.000 USD (noviembre de 2026). A otro miembro no le sirvieron un certificado notarial ni el historial de PayPal.\n• Prex bloquea cuentas por operaciones P2P y por intentos de enviar dinero desde una tarjeta Prex a cuentas del exterior (por ejemplo, con Apple Pay a un banco de Kazajistán).\n• Retiro de efectivo: 42 UYU (pesos) o 2,4 USD (dólares). Desde junio de 2026 Prex emite solo tarjetas innominadas.\n\nMidinero\n• La billetera de RedPagos: cuentas en USD y UYU, cambio en la app. Cargar efectivo en la terminal TUCajero de RedPagos es gratis; con un cajero, desde la segunda operación se cobra comisión.\n\nMercado Pago\n• La billetera requiere cédula (Mercado Pago y Prex tardaron en aceptar la cédula de nuevo formato, 2026). Mercado Pago es práctico para pagar facturas (UTE, BPS, FONASA, Antel) con una tarjeta vinculada; su propia tarjeta no se ofrecía a todos en 2026.\n\nAstroPay\n• Casi inútil para Uruguay: la cuenta da solo IBAN personales en EUR/GBP, sin tarjeta y sin datos en USD (2025)."
+      },
+      "de": {
+        "title": "Prex, Midinero, Mercado Pago: Aufladen aus dem Ausland und die Limits",
+        "short": "Prex lässt sich aus dem Ausland bargeldlos nur per Auszahlung von PayPal oder Payoneer aufladen (in der App verknüpft), sonst bar bei Abitab/RedPagos oder per Überweisung von einer lokalen Bank. Das Jahreslimit ohne Einkommensnachweis beträgt 15.000 USD für ein Konto auf cédula und 9.800 USD auf Reisepass; der Support erhöht es gegen Unterlagen.",
+        "body": "Prex: so wird aufgeladen\n• Aus dem Ausland bargeldlos – nur per Auszahlung von PayPal (pauschal 4,88 USD) oder Payoneer, die in der Prex-App verknüpft sind. SWIFT nimmt Prex nicht an; Überweisungen von ausländischen Karten werden meist abgelehnt (Juli 2026: „Ihr P2P-Kauf kann nicht durchgeführt werden“).\n• Bar – bei Abitab oder RedPagos mit Ausweis- oder Kontonummer; meist in 5 Minuten gutgeschrieben, gelegentlich nach 2 Stunden.\n• Von einer lokalen Bank – per Überweisung. Bei Itaú erfordert die erste Überweisung auf Prex manchmal, dass Prex den Empfang „freigibt“; Beträge über 500 USD oder 22.000 UYU laufen als normale, nicht sofortige Überweisung.\n• Nicht verwechseln: Pesos von Wise auf ein Bankkonto laufen über Prex als Wise-Partner – das ist keine Aufladung Ihres Prex.\n\nPrex: Limits, Sperren, Gebühren\n• Jahreslimit für Aufladungen ohne Einkommensnachweis (Test eines Mitglieds, Dezember 2025): 15.000 USD für ein Konto auf cédula und 9.800 USD auf Reisepass.\n• Der Support erhöht das Limit: Ein Mitglied mit einem Konto auf einen russischen Pass reichte Unterlagen zu Arbeit über Deel, einem uruguayischen Einzelunternehmen, Einkommen, BPS/FONASA-Zahlungen und Nebenkostenrechnungen ein – das Limit stieg auf ~20.000 und dann auf ~50.000 USD (November 2026). Einem anderen Mitglied halfen ein notarielles Zertifikat und die PayPal-Historie nicht.\n• Prex sperrt Konten wegen P2P-Aktivität und wegen Versuchen, Geld von einer Prex-Karte auf ausländische Konten zu schicken (z. B. per Apple Pay an eine kasachische Bank).\n• Barabhebung: 42 UYU (Pesos) oder 2,4 USD (Dollar). Seit Juni 2026 gibt Prex nur noch nicht personalisierte Karten aus.\n\nMidinero\n• Die Wallet von RedPagos: Konten in USD und UYU, Umtausch in der App. Bareinzahlungen am TUCajero-Terminal bei RedPagos sind kostenlos; über einen Kassierer fällt ab der zweiten Einzahlung eine Gebühr an.\n\nMercado Pago\n• Die Wallet verlangt eine cédula (Mercado Pago und Prex akzeptierten die cédula im neuen Format lange nicht – 2026). Mercado Pago ist praktisch, um Rechnungen (UTE, BPS, FONASA, Antel) mit einer verknüpften Karte zu bezahlen; eine eigene Mercado-Pago-Karte bekam 2026 nicht jeder.\n\nAstroPay\n• Für Uruguay fast nutzlos: Das Konto bietet nur persönliche EUR-/GBP-IBANs, ohne Karte und ohne USD-Kontodaten (2025)."
+      }
+    }
+  },
+  {
+    "card_id": "card.money_transfers_currency_crypto.reference.ref_nalichnye_perevody",
+    "topic_id": "topic.money_transfers_currency_crypto",
+    "content_category": "reference",
+    "card_type": "summary",
+    "visibility": "public",
+    "status": "active",
+    "needs_review": true,
+    "staleness_risk": "high",
+    "sensitivity_level": "medium",
+    "sensitivity_tags": [
+      "financial",
+      "practical"
+    ],
+    "confidence": "medium",
+    "confidence_score": 0.55,
+    "quality_score": 0.6,
+    "review_reasons": [
+      "editorially_authored_card",
+      "rules_change_over_time",
+      "community_reports_not_officially_confirmed"
+    ],
+    "subtopic_ids": [
+      "subtopic.money_transfers_currency_crypto.reference"
+    ],
+    "keyword_ids": [
+      "kw.curated.perevod",
+      "kw.curated.nalichnye",
+      "kw.curated.komissii_i_sroki",
+      "kw.curated.mezhdunarodnye_perevody"
+    ],
+    "glossary_term_ids": [
+      "term.cedula"
+    ],
+    "entity_ids": [
+      "entity.abitab",
+      "entity.redpagos",
+      "entity.correo_uruguayo"
+    ],
+    "resource_ids": [
+      "resource.entity.abitab",
+      "resource.entity.redpagos",
+      "resource.entity.correo_uruguayo"
+    ],
+    "related_card_ids": [
+      "card.money_transfers_currency_crypto.reference.ref_marshruty_perevoda",
+      "card.money_transfers_currency_crypto.reference.ref_kripta_v_nalichnye",
+      "card.money_transfers_currency_crypto.reference.ref_prex_koshelki",
+      "card.faq_money_crypto.q01_transfer"
+    ],
+    "last_updated_from_message_date": "2026-11-16",
+    "service": {
+      "source_intent": "Cash remittances to and from Uruguay: receiving Western Union and MoneyGram (where to collect, what to bring, member-reported fees and limits), Correo Uruguayo transfers, sending Western Union from Uruguay (limit/fee), cashing a foreign bank cheque.",
+      "kind": "reference",
+      "evidence": "telegram_chat_synthesis (2023-03..2026-10, ~115 messages) + Wise Uruguay blog (Dec 2025) for Western Union agents (Abitab, Gales) and Correo Uruguayo transfer pick-up (2026-11)",
+      "note": "Fees are dated member reports; Western Union’s fee is built partly into the exchange rate. Large cash payouts may need to be arranged with the branch in advance."
+    },
+    "text": {
+      "ru": {
+        "title": "Western Union, MoneyGram и наличные через RedPagos/Abitab",
+        "short": "Получить наличные из-за рубежа можно через Western Union (агенты — Abitab, Gales и др.) и MoneyGram (выдача в RedPagos). Удобно для небольших сумм от родственников; на крупных суммах дорого, а несколько тысяч долларов касса может не выдать за раз.",
+        "body": "Получение\n• Western Union: выдача наличными у агентов (Abitab, Gales и др.). Нужны документ, имя отправителя, страна отправки, сумма и номер перевода (MTCN). Комиссию обычно платит отправитель, но наценка заложена в курс.\n• MoneyGram: выдача наличными в RedPagos. Участник отправлял — перевод шёл около 10 минут, комиссия 1,2% за первый перевод и 2,15% за последующие (2026). Некоторые криптоприложения тоже выводят наличными через MoneyGram.\n• Correo Uruguayo выдаёт переводы на почте по документу и секретному коду от отправителя; тариф — по шкале в зависимости от суммы.\n• Больше ~3000 USD за раз в кассе может не оказаться наличных — договаривайтесь заранее. RedPagos с конца 2024 года берёт 1% за выдачу.\n\nОтправка из Уругвая\n• Western Union из Уругвая (2024): максимум 7500 USD, комиссия 4% плюс налог на комиссию (в примере 1,94 USD на 40 USD).\n• В Аргентину WU часто удобнее банковского перевода: получатель забирает наличные по выгодному курсу, а банковский перевод там долгий и облагается.\n\nЧеки\n• Иностранный банковский чек (США) обналичивает Gales: 18 USD плюс 5% (для чеков от 100 USD), выдают только наличными; внести их на счёт можно там же через POS RedPagos (2026)."
+      },
+      "en": {
+        "title": "Western Union, MoneyGram and cash via RedPagos/Abitab",
+        "short": "You can collect cash sent from abroad via Western Union (agents include Abitab and Gales) and MoneyGram (payout at RedPagos). Handy for small amounts from relatives; expensive for large ones, and a counter may not pay out several thousand dollars at once.",
+        "body": "Receiving\n• Western Union: cash payout at agents (Abitab, Gales and others). You need ID, the sender’s name, the sending country, the amount and the transfer number (MTCN). The sender usually pays the fee, but a margin is built into the exchange rate.\n• MoneyGram: cash payout at RedPagos. A member who sent money saw it arrive in about 10 minutes, with a fee of 1.2% for the first transfer and 2.15% for later ones (2026). Some crypto apps also cash out via MoneyGram.\n• Correo Uruguayo pays out transfers at post offices against ID and a secret code from the sender; the fee follows a scale by amount.\n• Above ~3,000 USD at once, the counter may not have enough cash — arrange in advance. Since late 2024 RedPagos charges 1% for payouts.\n\nSending from Uruguay\n• Western Union from Uruguay (2024): maximum 7,500 USD, fee of 4% plus tax on the fee (in the example, 1.94 USD on 40 USD).\n• To Argentina, WU is often more convenient than a bank transfer: the recipient collects cash at a good rate, while a bank transfer there is slow and taxed.\n\nCheques\n• A foreign bank cheque (US) can be cashed at Gales: 18 USD plus 5% (for cheques from 100 USD), paid out only in cash; you can deposit it into an account at the same place via a RedPagos POS (2026)."
+      },
+      "es": {
+        "title": "Western Union, MoneyGram y efectivo a través de RedPagos/Abitab",
+        "short": "El dinero enviado desde el exterior se puede cobrar en efectivo con Western Union (agentes como Abitab y Gales) y MoneyGram (pago en RedPagos). Práctico para montos chicos de familiares; caro para montos grandes, y una caja puede no pagar varios miles de dólares de una vez.",
+        "body": "Recibir\n• Western Union: pago en efectivo en agentes (Abitab, Gales y otros). Se necesitan documento, nombre del remitente, país de envío, monto y número de envío (MTCN). La comisión suele pagarla el remitente, pero el tipo de cambio incluye un margen.\n• MoneyGram: pago en efectivo en RedPagos. Un miembro que envió dinero vio que llegó en unos 10 minutos, con una comisión del 1,2% en el primer envío y del 2,15% en los siguientes (2026). Algunas apps cripto también permiten retirar en efectivo vía MoneyGram.\n• El Correo Uruguayo paga giros en sus oficinas presentando el documento y la clave secreta del remitente; la tarifa es escalonada según el monto.\n• Por encima de unos 3.000 USD de una vez, la caja puede no tener efectivo suficiente: coordine antes. Desde fines de 2024 RedPagos cobra un 1% por los pagos.\n\nEnviar desde Uruguay\n• Western Union desde Uruguay (2024): máximo 7.500 USD, comisión del 4% más el impuesto sobre la comisión (en el ejemplo, 1,94 USD sobre 40 USD).\n• A Argentina, WU suele ser más práctico que una transferencia bancaria: el destinatario cobra en efectivo a buen tipo de cambio, mientras que allí la transferencia bancaria es lenta y está gravada.\n\nCheques\n• Un cheque bancario extranjero (EE. UU.) se cobra en Gales: 18 USD más 5% (cheques desde 100 USD), solo en efectivo; se puede depositar en una cuenta en el mismo lugar mediante un POS de RedPagos (2026)."
+      },
+      "de": {
+        "title": "Western Union, MoneyGram und Bargeld über RedPagos/Abitab",
+        "short": "Aus dem Ausland gesendetes Geld lässt sich bar über Western Union (Agenten u. a. Abitab und Gales) und MoneyGram (Auszahlung bei RedPagos) abholen. Praktisch für kleine Beträge von Angehörigen; teuer bei großen, und ein Schalter zahlt mehrere Tausend Dollar eventuell nicht auf einmal aus.",
+        "body": "Empfangen\n• Western Union: Barauszahlung bei Agenten (Abitab, Gales u. a.). Nötig sind Ausweis, Name des Absenders, Absendeland, Betrag und Überweisungsnummer (MTCN). Die Gebühr zahlt meist der Absender, im Wechselkurs steckt aber ein Aufschlag.\n• MoneyGram: Barauszahlung bei RedPagos. Bei einem Mitglied kam das Geld in etwa 10 Minuten an, mit 1,2 % Gebühr für die erste und 2,15 % für weitere Überweisungen (2026). Auch manche Krypto-Apps zahlen über MoneyGram bar aus.\n• Die Correo Uruguayo zahlt Überweisungen in Postfilialen gegen Ausweis und einen Geheimcode des Absenders aus; die Gebühr ist nach Betrag gestaffelt.\n• Bei mehr als ~3.000 USD auf einmal hat der Schalter eventuell nicht genug Bargeld – vorher absprechen. Seit Ende 2024 berechnet RedPagos 1 % für Auszahlungen.\n\nSenden aus Uruguay\n• Western Union aus Uruguay (2024): höchstens 7.500 USD, Gebühr 4 % plus Steuer auf die Gebühr (im Beispiel 1,94 USD auf 40 USD).\n• Nach Argentinien ist WU oft praktischer als eine Banküberweisung: Der Empfänger holt Bargeld zu einem guten Kurs ab, während eine Banküberweisung dort langsam ist und besteuert wird.\n\nSchecks\n• Einen ausländischen Bankscheck (USA) löst Gales ein: 18 USD plus 5 % (Schecks ab 100 USD), nur in bar; einzahlen kann man ihn am selben Ort über ein RedPagos-POS (2026)."
+      }
+    }
   }
 ]

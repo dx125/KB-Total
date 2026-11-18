@@ -3,6 +3,49 @@
 Newest first. Each entry: what changed, why, and the raw dataset version it was authored
 against. See `README.md` for the reproducibility model.
 
+## 2026-11-17 — External payment providers and money transfers (v8.4)
+
+Targeted pass over the whole chat export (180,302 messages after the 2026-11-17 incremental fetch)
+for how people move money into Uruguay: provider-mention counts (Prex 1,890, SWIFT 630, Wise 471,
+USDT 405, Bybit 351, PayPal 303, Mercado Pago 269, Russian banks 267, …), then the most informative
+answer-like messages per provider with their reply context (personal handles/phones stripped), read
+and synthesised. Time-sensitive facts were corroborated on the web where an official source exists.
+
+**+9 editorial cards** in `topic.money_transfers_currency_crypto` (RU first, then EN/ES/DE; no `pt` —
+outside the pt-scoped topics; all `needs_review`, `staleness_risk: high`, every fee dated):
+`ref_marshruty_perevoda` (route map by source of money), `ref_wise`, `ref_paypal`,
+`ref_payoneer_deel` (Payoneer, Deel, Stripe/dLocal, EasyStaff), `ref_swift_v_banki` (BROU/Itaú
+incoming costs, correspondents, source-of-funds certificate, outgoing costs), `ref_kripta_v_nalichnye`
+(Criptala, Nexchange, DonCambio, P2P risks, MoneyGram, crypto cards in Mercado Pago),
+`ref_perevody_iz_rossii` (third-country bank routes, crypto route, card transfers, cash declaration),
+`ref_prex_koshelki` (Prex funding from abroad + annual limits 15,000/9,800 USD and how they were
+raised; Midinero; Mercado Pago; AstroPay), `ref_nalichnye_perevody` (Western Union, MoneyGram, Correo,
+cheques). The money topic previously had only internal stub reference cards.
+
+**FAQ**: +3 answers in `topic.faq_money_crypto` — `q05_paypal_withdraw`, `q06_from_russia`,
+`q07_swift_cost` (90 → 93 questions). **Rewrote 3 outdated answers** (titles unchanged, so the
+questions are unchanged): `q04_wise` claimed a Wise card for paying/withdrawing and that some local
+accounts can't receive Wise money — in fact no Wise card is issued for Uruguay and UYU payouts reach
+any local bank (via the Prex partner), USD only by SWIFT; `q01_transfer` and `q03_live_on_crypto`
+updated to the same facts and to name the official exchanges.
+
+**Web-verified:** Wise "Guide to UYU transfers" (any bank, 10.5M UYU limit, ~2 working days,
+recipient cédula) and Wise Uruguay blog (Dec 2025, account opening); Wise card block for
+Russian/Belarusian customers without EEA/Swiss status (Dec 2025, EU 19th package); BROU incoming
+tariff (0.4%, min 35 / max 100 USD; <100 USD returned; BROUUYMMXXX); cash declaration >10,000 USD
+(Ley 19.574 art. 29); Ley 20.345 and the BCU's final VASP regulation (July 2026); Criptala–Redpagos
+cash partnership. **Not verifiable** (kept as dated member reports): PayPal Uruguay fees (official
+fee page returned 403), Prex limits, Itaú's 10 USD incoming fee, exchange-office commissions.
+
+**Considered, not added:** a per-card list of the fast-moving crypto-card long tail (MEXC, Wirex,
+Solid, KAST, Plasma, Bitget, Nebeus, …) — mostly short-lived cashback promos; the existing
+`cards_crypto` card covers the selection logic. Russian-domestic news (SORM, Binance data leak case)
+— not actionable for the KB.
+
+`scripts/build-questions.mjs`: three new `PROBE_OVERRIDES`, and overrides may now carry `all` — term
+groups that must each match (AND), used for "transfers *from Russia*" so that every question
+mentioning Russia does not count (580 → 253).
+
 ## 2026-11-13 — New cards from the post-2026-06-24 chat corpus (v8.3)
 
 Mined the ~27k messages added since the last build (2026-06-24) for information the KB does not

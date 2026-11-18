@@ -53,6 +53,8 @@ const isQuestion = (t) => t.includes('?') || QWORDS.some((w) => { const l = t.to
 // Optional per-card probe override for answer-cards whose RU title is made of generic words
 // (e.g. "документы", "свидетельства") and would otherwise match far too many messages.
 // `terms` are lower-case substrings; `need` = how many must appear (default MIN_HITS rule).
+// Optional `all`: extra term groups that must EACH match at least once (AND across groups) —
+// for questions that only make sense as "topic X about Y" (e.g. money transfers *from Russia*).
 // Keep this list short — it exists to stop inflated counts, not to hand-tune demand.
 const PROBE_OVERRIDES = {
   'card.faq_residency.q08_permiso_reingreso': { terms: ['permiso', 'reingreso', 'пермисо', 'реингрес', 'повторный въезд'], need: 2 },
@@ -60,6 +62,12 @@ const PROBE_OVERRIDES = {
   'card.faq_residency.q10_migracion_appointment': { terms: ['запис', 'agenda', 'агенд', 'migraci', 'миграц', 'слот', 'cupos'], need: 2 },
   'card.faq_residency.q11_registro_civil_order': { terms: ['registro civil', 'регистро сивиль', 'регистро сиви'], need: 1 },
   'card.faq_transport.q09_licence_exchange_docs': { terms: ['водительск', 'гибдд', 'licencia de conducir', 'обменять права', 'поменять права', 'замена прав', 'обмен прав', 'права на местн'], need: 1 },
+  'card.faq_money_crypto.q05_paypal_withdraw': { terms: ['paypal', 'пейпал', 'пэйпал', 'пайпал', 'палк'], need: 1 },
+  'card.faq_money_crypto.q06_from_russia': {
+    terms: ['из рф', 'из россии', 'из ру ', 'с рф ', 'российск', 'т-банк', 'тинькоф', 'сбер', 'рубл'], need: 1,
+    all: [['перев', 'деньг', 'вывест', 'вывод', 'завест', 'swift', 'свифт', 'usdt', 'долл']],
+  },
+  'card.faq_money_crypto.q07_swift_cost': { terms: ['swift', 'свифт'], need: 1 },
 };
 
 function probesFromTitle(title) {
@@ -80,6 +88,7 @@ async function countFrequencies(cards) {
     id: c.card_id,
     p: PROBE_OVERRIDES[c.card_id]?.terms ?? probesFromTitle(c.text?.ru?.title),
     need: PROBE_OVERRIDES[c.card_id]?.need,
+    all: PROBE_OVERRIDES[c.card_id]?.all ?? [],
   }));
   const counts = Object.fromEntries(probes.map((x) => [x.id, 0]));
   const rl = readline.createInterface({ input: createReadStream(MESSAGES_FILE), crlfDelay: Infinity });
@@ -91,12 +100,12 @@ async function countFrequencies(cards) {
     if (!text || text.length < 10 || text.length > 600 || !isQuestion(text)) continue;
     q++;
     const low = text.toLowerCase();
-    for (const { id, p, need: needOverride } of probes) {
+    for (const { id, p, need: needOverride, all } of probes) {
       if (!p.length) continue;
       const need = needOverride ?? Math.min(MIN_HITS, p.length);
       let hits = 0;
       for (const term of p) { if (low.includes(term)) { hits++; if (hits >= need) break; } }
-      if (hits >= need) counts[id]++;
+      if (hits >= need && all.every((group) => group.some((term) => low.includes(term)))) counts[id]++;
     }
   }
   console.log(`Scanned ${total} msgs · ${q} question-like.`);

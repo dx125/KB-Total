@@ -12,6 +12,15 @@ vendor versions are `kb_dataset_uy <semver>`.
 
 ## Our changes (after taking ownership of the dataset)
 
+### v8.4 — External payment providers and money transfers · 2026-11-17
+- +9 editorial cards and +3 FAQ answers (424 → 436 cards, 90 → 93 questions) on bringing money into
+  Uruguay: a route map by source of money, Wise, PayPal, Payoneer/Deel, SWIFT into Uruguayan banks,
+  crypto → pesos/dollars (official exchanges, P2P risks), transfers from Russia/CIS, Prex and other
+  local wallets (limits, funding from abroad), cash remittances. Three outdated FAQ answers rewritten
+  (Wise in Uruguay: no card is issued, pesos reach any local bank). RU authored, EN/ES/DE translated;
+  official facts web-verified, the rest dated and flagged `needs_review`. Chat export refreshed
+  2026-11-17 (+816 messages) and `ask_frequency` recomputed. Detail in `../dataset-patches/CHANGELOG.md`.
+
 ### v8.3 — New cards from the post-2026-06-24 chat corpus · 2026-11-13
 - +4 editorial cards and +5 FAQ answers (415 → 424 cards, 85 → 90 questions): permiso de reingreso,
   the new-format cédula and which services reject it, Migración appointment scarcity / filing from
