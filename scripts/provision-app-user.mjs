@@ -9,7 +9,8 @@
 // `Authorization: Bearer <jwt>`. The credentials live only on that backend —
 // never shipped to the mobile device. See docs/MOBILE_INTEGRATION.md.
 //
-// Requires in .env:  VITE_SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, DATABASE_URL.
+// Requires in .env:  SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, DATABASE_URL.
+// (A legacy VITE_SUPABASE_URL is still accepted as a fallback for SUPABASE_URL.)
 // (service_role key: Dashboard → Project Settings → API → service_role secret.)
 // Alternative: create the user by hand in Dashboard → Authentication → Users.
 // =============================================================================
@@ -29,11 +30,11 @@ const val = (n) => {
   return i >= 0 ? argv[i + 1] : undefined;
 };
 
-const SUPABASE_URL = process.env.VITE_SUPABASE_URL;
+const SUPABASE_URL = process.env.SUPABASE_URL ?? process.env.VITE_SUPABASE_URL;
 const SERVICE_ROLE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY;
 const { DATABASE_URL } = process.env;
 if (!SUPABASE_URL || !SERVICE_ROLE_KEY) {
-  console.error('Missing VITE_SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY in .env.');
+  console.error('Missing SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY in .env.');
   console.error('Get the service_role secret from Dashboard → Project Settings → API.');
   process.exit(1);
 }

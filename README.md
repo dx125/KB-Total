@@ -15,9 +15,11 @@ from community chats).
 - **Access control:** v5 cards carry `visibility` (public/internal) and `status`
   (active / needs_review / needs_expert_review). Default view = **public + active**;
   signed-in users can toggle "show internal/unreviewed" to see the rest (flagged).
-- **Frontend:** Vite + React + TypeScript + Tailwind, talking to the API over
-  `fetch`. Login/signup gate, browse topics, search the base or a topic, switch
-  locale (which saves as the account default), toggle internal cards.
+- **Clients:** this repo is the **backend only** (database, API, data pipeline). The
+  browser app lives in its own repo, **KnowledgeBaseWeb** (Vite + React), and the mobile
+  app integrates through [docs/MOBILE_INTEGRATION.md](docs/MOBILE_INTEGRATION.md). Both
+  consume the HTTP API below; neither touches the database.
+  Backend work requested by the web roadmap is listed in KnowledgeBaseWeb `docs/BACKEND-REQUESTS.md`.
 - **Locales:** per request → user default → `ru`. Invalid locale → `en`. Supported
   `ru/en/es/de`.
 
@@ -27,7 +29,8 @@ KnowledgeBase/
 │  ├─ migrations/         # 0001 schema · 0002 RPCs · 0003 versions · 0004 lock-down · 0005 auth/profiles · 0006 version-text · 0007/0008 (app-tokens, then dropped)
 │  └─ functions/kb/       # public HTTP API (Edge Function)
 ├─ scripts/               # one-click atomic data deploy (dataset → Supabase)
-└─ web/                   # React app (auth + calls the API)
+├─ dataset/ · dataset-patches/   # dataset definition + the patch layers we own
+└─ docs/                  # backend / dataset notes, mobile integration
 ```
 
 ### Request flow
@@ -174,10 +177,10 @@ Then enable **Email** auth: Dashboard → Authentication → Providers → Email
 quick local testing you can turn **off** "Confirm email" so sign-up logs in
 immediately; leave it on for production.
 
-### 2. Configure environment (one file for everything)
+### 2. Configure environment
 
-There is a **single `.env` at the project root**, shared by the web app and the
-deploy script. Copy the example and fill it in:
+The backend reads a single **server-side** `.env` at the repo root (git-ignored).
+Copy the example and fill it in:
 
 ```bash
 cp .env.example .env
@@ -185,13 +188,13 @@ cp .env.example .env
 
 | Variable | Used by | Notes |
 |---|---|---|
-| `VITE_SUPABASE_URL` | web app | project URL; the API base is derived as `<url>/functions/v1/kb` |
-| `VITE_SUPABASE_ANON_KEY` | web app | anon key — used for auth + as the `apikey` header (no direct DB access) |
+| `SUPABASE_URL` | `provision-app-user.mjs` | project URL; the API base is `<url>/functions/v1/kb` |
+| `SUPABASE_SERVICE_ROLE_KEY` | `provision-app-user.mjs` (optional) | powerful secret — server-side only |
 | `DATABASE_URL` | deploy | Postgres **Session pooler** string (port 5432), Dashboard → Connect |
 | `DATASET_DIR` | deploy | absolute path to the unzipped dataset folder |
 
-Vite only exposes `VITE_`-prefixed variables to the browser, so `DATABASE_URL`
-stays server-side even though it lives in the same file.
+Nothing in this file is ever shipped to a client. The web app has its own `.env`
+(public `VITE_*` values only) in the KnowledgeBaseWeb repo.
 
 ### 3. Deploy the API (Edge Function)
 
@@ -227,16 +230,11 @@ Use `npm run deploy -- --dry-run` to validate row counts without touching the DB
 Expected: 20 topics · 437 cards (161 public+active) · 97 subtopics · 889 keywords ·
 5772 translations · 49 alias rows.
 
-### 5. Run the web app
+### 5. Run a client
 
-```bash
-cd web
-npm install
-npm run dev
-```
-
-Open the printed URL. RU is the default locale; use the switcher (top right) to
-change it — the choice persists in `localStorage`.
+- **Web app:** clone **KnowledgeBaseWeb** and follow its README (it needs only the
+  project URL + anon key and talks to the API deployed in step 3).
+- **Mobile:** see [docs/MOBILE_INTEGRATION.md](docs/MOBILE_INTEGRATION.md).
 
 ## Dataset v5 — review & what we use
 

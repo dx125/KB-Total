@@ -51,7 +51,7 @@ vendor versions are `kb_dataset_uy <semver>`.
 ### v7.9 — Add Portuguese (pt-BR) as a 5th locale · 2026-07-27
 - Added Brazilian Portuguese end-to-end: deploy-pipeline plumbing (`deploy.mjs` + the `apply-*.mjs`
   patch-layer scripts), a DB migration (`0010_add_pt_locale.sql` — `kb_effective_locale`,
-  `kb_regconfig`, `profiles.default_locale`), and the web app's i18n. Translated 106 cards + 11 FAQ
+  `kb_regconfig`, `profiles.default_locale`). Translated 106 cards + 11 FAQ
   question phrasings + 3 FAQ topic blurbs: the full `real_estate_rent` (21) and `real_estate_purchase`
   (18) topics, all `locations_neighborhoods_living` cards (12 vendor + 44 editorial district/city
   cards), and the matching FAQ (`faq_rent`/`faq_realestate_buy`/`faq_locations`, 11 answer-cards).
@@ -103,8 +103,7 @@ vendor versions are `kb_dataset_uy <semver>`.
   lives **once** as a card (the `topic.faq_*` answer-cards); a **question** is stored separately in
   `dataset-patches/questions.json` and only *references* its `answer_card_id`. New DB tables
   `questions` / `question_translations` + `list_questions` RPC (`0009_questions.sql`), `GET /questions`
-  endpoint, and a reworked web Q&A view (a **global "Most asked"** list ranked by `ask_frequency`,
-  plus per-topic browse).
+  endpoint (consumed by the web Q&A view, tracked in KnowledgeBaseWeb).
 - **ask_frequency** computed from the 145k-message chat by `scripts/build-questions.mjs` (documented,
   reproducible method) — surfaces the globally most-asked questions, not just per-topic.
 - **Removed the 14 duplicate KB reference cards** added in v7.2 (their content is the FAQ answer-cards).
@@ -123,7 +122,7 @@ fine schedule, bank fees, monotributo/SAS thresholds). Each of those four topics
 
 ### v7.0 — Q&A (FAQ) section · 2026-06-24
 Mined the chat for the most-asked questions; authored **19 `topic.faq_*` topics + 71 answer-cards**
-(RU + EN/ES/DE). Added `scripts/lib/apply-faq.mjs` (registers FAQ topics + cards) and a Q&A web view.
+(RU + EN/ES/DE). Added `scripts/lib/apply-faq.mjs` (registers FAQ topics + cards).
 
 ### v6.9 — City overview cards · 2026-06-21
 General-feel overviews for Montevideo and Punta del Este, linking to their district/zone cards.

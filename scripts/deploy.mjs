@@ -12,7 +12,7 @@
 //     insert all content rows from the dataset (FK-safe order)
 //     insert one row into kb_data_versions
 //   COMMIT
-// Readers (the web app's RPCs) keep seeing the previous version on their own
+// Readers (the API's RPCs) keep seeing the previous version on their own
 // snapshot until COMMIT, then atomically see the new one. If anything fails the
 // transaction rolls back and the live data is untouched — safe to re-run.
 //

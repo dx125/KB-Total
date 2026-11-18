@@ -20,8 +20,9 @@ Work in this order. P0 is operational; P1 are ~5-line wins; P2 is the one real f
 | F | — | Body templating (dataset-side; regressed in v5.7 — see note) | n/a |
 
 After **any** change touching SQL, re-apply the changed migration(s); after deploy
-changes, run `npm run deploy -- --dry-run`; after web changes, `npm run build`; after
-the Edge Function, `node web/node_modules/esbuild/bin/esbuild supabase/functions/kb/index.ts`.
+changes, run `npm run deploy -- --dry-run`; after the Edge Function, syntax-check it with
+`npx --yes esbuild supabase/functions/kb/index.ts > /dev/null`. (Web UI work is tracked in the
+KnowledgeBaseWeb repo.)
 
 ---
 
@@ -60,14 +61,8 @@ order by (c.card_type in ('summary','public_overview')) desc, c.search_boost des
 Do the same to the tiebreak in `search_cards` (`order by ... (card_type = 'summary') desc` →
 `(card_type in ('summary','public_overview')) desc`).
 
-**2. `web/src/components/CardItem.tsx`** — treat overview as a landing card for styling:
-```ts
-const isSummary = card.card_type === 'summary';
-// →
-const isLanding = card.card_type === 'summary' || card.card_type === 'public_overview';
-```
-Use `isLanding` wherever `isSummary` drove the indigo "landing" styling. Optionally add an
-"Overview" pill for `public_overview` (new i18n key `overviewBadge`, see §A6 for the i18n pattern).
+**2. Web:** treating `public_overview` as a landing card in the UI moved to the KnowledgeBaseWeb repo
+(`docs/POLISH-web.md`, item B).
 
 **Acceptance:** re-apply `0002`; in a topic with an internal `summary` and a public
 `public_overview`, the overview card renders first and highlighted in public (toggle-off) mode.
@@ -120,7 +115,7 @@ than precision for your use.
 ## A (P2) — Related glossary / resources / entities panel
 
 > **Status: ✅ FULLY SHIPPED (v6.3).** Glossary, entities **and resources** all live in
-> `get_card` + the web panel. The resource half was gated until v6.3 made 22 resources public
+> `get_card` (the web panel lives in KnowledgeBaseWeb). The resource half was gated until v6.3 made 22 resources public
 > with verified URLs; it now ingests `visibility='public'` resources (`resources` /
 > `resource_translations` / `card_resources` tables in `0001`, a public-only `resources` block in
 > `get_card`, and an "Official resources" panel row that links each org by `url`). Internal
@@ -281,37 +276,8 @@ Add inside the returned `jsonb_build_object` (alongside the existing `keywords`/
 (Optional: add an `entities` block the same way. No Edge Function change — `GET /cards/:id`
 already returns this `get_card` JSON verbatim.)
 
-### A4. Web — fetch + render
-`web/src/lib/api.ts`: add a `getCard` call and types.
-```ts
-export interface GlossaryRef { term: string | null; definition: string | null }
-export interface ResourceRef { name: string | null; url: string | null; type: string | null }
-export interface CardDetail {
-  card_id: string; title: string | null; body: string | null;
-  keywords: string[]; subtopics: string[];
-  glossary: GlossaryRef[]; resources: ResourceRef[];
-  /* …other get_card fields as needed… */
-}
-export async function getCard(cardId: string, locale: string): Promise<CardDetail> {
-  const data = await apiGet<{ card: CardDetail }>(`/cards/${encodeURIComponent(cardId)}`, { locale });
-  return data.card;
-}
-```
-`web/src/components/CardItem.tsx`: add a "Details" toggle that lazy-loads `getCard(card.card_id, locale)`
-and renders a panel under the body:
-- **Glossary** — list of `term — definition` (skip null terms).
-- **Resources** — list of `name` linking to `url` (open in new tab; show `type`).
-Gate rendering on non-empty arrays so cards without links show nothing extra.
-
-### A6. i18n — `web/src/i18n.ts`
-Add keys to the `StringKey` union and all four dicts (`en/ru/es/de`), following the existing
-pattern (EN is the fallback). Suggested keys/values:
-| key | en | ru | es | de |
-|---|---|---|---|---|
-| `relatedTerms` | Related terms | Связанные термины | Términos relacionados | Verwandte Begriffe |
-| `relatedResources` | Resources | Ресурсы | Recursos | Ressourcen |
-| `details` | Details | Подробности | Detalles | Details |
-| `overviewBadge` | Overview | Обзор | Resumen | Übersicht |
+### A4 / A6. Web — fetch + render, i18n
+Moved to the KnowledgeBaseWeb repo (`docs/POLISH-web.md`, item A). The backend half (A1–A3) stays here.
 
 > **v5.5 schema note:** add `origin` to the `glossary_terms` table (and `visibility` to
 > `entities`) so the panel can show curated terms first and filter internal records. Counts
@@ -323,8 +289,8 @@ pattern (EN is the fallback). Suggested keys/values:
   card-link rows).
 - `GET /cards/card.summary.bank_accounts_cards?locale=ru` returns non-empty `glossary` and
   `resources` arrays with localized text.
-- In the app, opening a linked card shows the related-terms panel (resources gated to the
-  internal toggle per the caveat above); an unlinked card shows none.
+- (Verified in the web app — see KnowledgeBaseWeb `docs/POLISH-web.md`: opening a linked card
+  shows the related-terms panel; an unlinked card shows none.)
 
 ---
 
@@ -399,6 +365,6 @@ same query.
 ## Suggested execution order
 1. **E** (redeploy v5.7) — validate the baseline (no leaked IDs; 180 public).
 2. **B, C, D, H** together (small, independent; re-apply `0001`/`0002` for B/H, deploy for C/D/H).
-3. **A** (feature) — schema `0006` + `0004` edit + deploy ingest + `get_card` + web panel + i18n.
-4. Re-run the standard checks: `npm run deploy -- --dry-run`, `npm run build`,
-   `esbuild …/kb/index.ts`, and apply changed migrations.
+3. **A** (feature) — schema `0006` + `0004` edit + deploy ingest + `get_card` (web panel + i18n in KnowledgeBaseWeb).
+4. Re-run the standard checks: `npm run deploy -- --dry-run`, the Edge Function syntax check,
+   and apply changed migrations.

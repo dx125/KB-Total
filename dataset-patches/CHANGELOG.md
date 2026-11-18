@@ -153,8 +153,7 @@ family plus its FAQ, authored directly from the RU source (the editorial source 
   `pt`, but **not yet redeployed** — the Supabase CLI in this environment isn't linked to this
   project, so `?locale=pt` still resolves to `en` at the API layer until someone runs
   `supabase functions deploy kb` (or pastes the file into the Dashboard editor).
-- **Web app** `web/src/i18n.ts`: `pt` added to `SUPPORTED_LOCALES`/`LOCALE_LABELS`, a full
-  Brazilian-Portuguese UI-chrome dictionary authored and registered.
+- (The matching web UI-chrome `pt` dictionary is recorded in the KnowledgeBaseWeb repo's CHANGELOG.)
 - Everything outside this scope (other topics, keyword synonyms, glossary/entity/resource names, the
   other 16 FAQ topics) has no `pt` row and gracefully falls back to `en` — every RPC already does
   `coalesce(<locale-row>, <en-row>)`, so this degrades safely rather than erroring.
@@ -303,8 +302,8 @@ Restructured for restore-from-scratch + de-duplication (deployed **v7.3**; raw r
 - **Normalized Q&A**: each answer lives once as a card (the `topic.faq_*` answer-cards); questions
   now live in a separate **`questions.json`** that only references `answer_card_id` (no duplicated
   answer text), each with a computed **`ask_frequency`**. New `questions` / `question_translations`
-  tables + `list_questions` RPC (`0009_questions.sql`), `GET /questions` endpoint, reworked web Q&A
-  view (global "Most asked" + per-topic). `scripts/build-questions.mjs` regenerates it reproducibly.
+  tables + `list_questions` RPC (`0009_questions.sql`), `GET /questions` endpoint (the web Q&A view that
+  consumes it is tracked in KnowledgeBaseWeb). `scripts/build-questions.mjs` regenerates it reproducibly.
 - **Removed the 14 duplicate KB reference cards** added on 2026-06-23 (their content is the FAQ
   answer-cards; keeping both duplicated answers).
 - **`service` block** on every editorial card + FAQ topic (`source_intent` / `kind` / `evidence`) —
@@ -375,8 +374,8 @@ authored canonical question→answer cards grounded in that evidence + the exist
 - Because FAQ topics are first-class topics, the existing API already serves the Q&A view:
   load a topic (`GET /topics/topic.faq_*/cards`), search in it (`/search?topic=`), keyword/
   plain-text (`/search?q=`). Added an optional `/search?category=faq` scope to the Edge Function
-  (filters to `topic.faq_*`; deploy with `supabase functions deploy kb`). New **Q&A web view**
-  (KB | Q&A tab, topic list → question/answer accordion, search). Dataset → **374 cards** (deployed v7.0).
+  (filters to `topic.faq_*`; deploy with `supabase functions deploy kb`). Dataset → **374 cards** (deployed v7.0).
+  (The Q&A web view is tracked in KnowledgeBaseWeb.)
 
 ## 2026-06-21 — City overview cards (Montevideo, Punta del Este)
 
