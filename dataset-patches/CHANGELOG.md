@@ -3,6 +3,31 @@
 Newest first. Each entry: what changed, why, and the raw dataset version it was authored
 against. See `README.md` for the reproducibility model.
 
+## 2026-11-18 — Crypto end-to-end guide: buy, convert, get dollars (v8.5)
+
+Follow-up to v8.4, prompted by "is there anything on buying crypto with PayPal?". Mined the
+2026-11-17 export for PayPal+crypto (36 messages), Wise+crypto (174), buying crypto with cards / at
+exchanges / P2P (180), crypto → US dollars (44) and exchange/fintech provider mentions (~200), with
+reply context; read and synthesised.
+
+**+1 editorial card** `card.money_transfers_currency_crypto.reference.ref_kripta_kupit_obmenyat`
+(RU first, then EN/ES/DE; `needs_review`, `staleness_risk: high`, every figure dated): a hub covering
+how to buy USDT/USDC (Binance/Bybit with a local card — Itaú worked, BROU declined/suspended; Criptala
+and Nexchange; P2P; the non-withdrawable "crypto" in Prex/OCA/Midinero), **buying from PayPal money**
+(no crypto purchase in a Uruguayan PayPal; withdraw to a Visa card/Prex or to a fintech ACH account
+first), **from Wise money** (Wise forbids crypto; ACH/SEPA to your own Tuyo/Fuse/Offramp account, then
+USDC), converting to pesos, getting US dollars (Criptala cash 1:1 minus fee, RedPagos 2,500 USD/day;
+Nexchange bank transfer; the costly fintech → Wise → SWIFT chain), and which exchanges/fintechs
+members use or avoid. It links to, rather than repeats, `ref_kripta_v_nalichnye` and `cards_crypto`.
+
+**FAQ**: +1 answer `card.faq_money_crypto.q08_buy_crypto` (93 → 94 questions), with a
+`PROBE_OVERRIDES` entry (explicit "buy USDT/crypto" phrases) so the generic title words don't
+inflate `ask_frequency` (14).
+
+**Web-checked:** PayPal newsroom, "PayPal brings PayPal USD to users across 70 markets"
+(2026-03-17) — Uruguay is not among the named markets; PayPal's PYUSD country page returned 403, so
+the card says only that Uruguay was not among the markets named at launch.
+
 ## 2026-11-17 — External payment providers and money transfers (v8.4)
 
 Targeted pass over the whole chat export (180,302 messages after the 2026-11-17 incremental fetch)

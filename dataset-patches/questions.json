@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-17T19:36:29.587Z",
+  "generated_at": "2026-11-18T21:34:34.413Z",
   "source_messages": "D:/Code/MyGitRepos/Settle/tools/telegram-export/exports/general/messages.jsonl",
   "method": "ask_frequency = count of question-like source messages matching >=2 probe terms (1 if a single probe) derived from each answer-card RU title; counts overlap across cards (relative-demand signal). See scripts/build-questions.mjs.",
-  "count": 93,
+  "count": 94,
   "questions": [
     {
       "question_id": "q.faq_banking.q03_what_is_prex",
@@ -1220,6 +1220,26 @@
         ],
         "de": [
           "Kann ich remote für eine ausländische Firma arbeiten?"
+        ]
+      }
+    },
+    {
+      "question_id": "q.faq_money_crypto.q08_buy_crypto",
+      "answer_card_id": "card.faq_money_crypto.q08_buy_crypto",
+      "topic_id": "topic.faq_money_crypto",
+      "ask_frequency": 14,
+      "locales": {
+        "ru": [
+          "Как купить крипту в Уругвае — с карты, через PayPal или Wise?"
+        ],
+        "en": [
+          "How do I buy crypto in Uruguay — with a card, via PayPal or Wise?"
+        ],
+        "es": [
+          "¿Cómo compro cripto en Uruguay: con tarjeta, con PayPal o con Wise?"
+        ],
+        "de": [
+          "Wie kaufe ich in Uruguay Krypto – mit Karte, über PayPal oder Wise?"
         ]
       }
     },

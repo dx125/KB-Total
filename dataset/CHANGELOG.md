@@ -12,6 +12,14 @@ vendor versions are `kb_dataset_uy <semver>`.
 
 ## Our changes (after taking ownership of the dataset)
 
+### v8.5 — Crypto guide: buy, convert, get dollars · 2026-11-18
+- +1 editorial card and +1 FAQ answer (436 → 438 cards, 93 → 94 questions): how to buy USDT/USDC in
+  Uruguay (local card on an exchange, official exchange offices, P2P), buying with PayPal or Wise
+  money (neither sells crypto directly; route via a card/Prex or a fintech ACH/SEPA account),
+  converting to pesos, getting US dollars in cash or into a bank account, and which exchanges and
+  fintechs members use. RU authored, EN/ES/DE translated, `needs_review`. Detail in
+  `../dataset-patches/CHANGELOG.md`.
+
 ### v8.4 — External payment providers and money transfers · 2026-11-17
 - +9 editorial cards and +3 FAQ answers (424 → 436 cards, 90 → 93 questions) on bringing money into
   Uruguay: a route map by source of money, Wise, PayPal, Payoneer/Deel, SWIFT into Uruguayan banks,

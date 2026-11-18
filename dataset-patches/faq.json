@@ -3916,6 +3916,42 @@
           "body": "Laut BROU-Tarif kostet eine eingehende Überweisung 0,4 % (mindestens 35, höchstens 100 USD), Überweisungen unter 100 USD gehen an den Absender zurück; der SWIFT-Code der BROU lautet BROUUYMMXXX, die Kontonummer hat 14 Ziffern. Bei Itaú zahlen Mitglieder etwa 10 USD, und wenn der Absender JP Morgan Chase (CHASUS33) als Korrespondenzbank angibt, wird nichts weiter abgezogen. Jede Zwischenbank kann weitere 15–50 USD einbehalten. Die BROU nimmt Überweisungen nur von Banken (nicht von Zahlungssystemen) an und kann das Geld bis zur Klärung der Herkunft einfrieren – geben Sie bei großen Beträgen vorab ein notarielles Herkunftszertifikat ab. Prex und OCA nehmen kein SWIFT an. Details in der Karte „SWIFT auf eine uruguayische Bank“."
         }
       }
+    },
+    {
+      "card_id": "card.faq_money_crypto.q08_buy_crypto",
+      "topic_id": "topic.faq_money_crypto",
+      "ask_signal": 0,
+      "sensitivity_tags": [
+        "financial"
+      ],
+      "service": {
+        "source_intent": "How do I buy crypto (USDT/USDC) in Uruguay — with a local card, with PayPal or Wise money — and what are the risks?",
+        "kind": "faq_answer",
+        "evidence": "telegram_chat_synthesis",
+        "note": "Answer card for the question of the same meaning; see dataset-patches/questions.json for the question + ask_frequency."
+      },
+      "text": {
+        "ru": {
+          "title": "Как купить крипту в Уругвае — с карты, через PayPal или Wise?",
+          "short": "Картой местного банка на бирже (Binance), у официальных обменников (Criptala, Nexchange) или через P2P. В PayPal и Wise крипту напрямую не купить — сначала выведите деньги на свой счёт в крипто-финтехе.",
+          "body": "USDT/USDC чаще всего покупают на Binance картой местного банка: с Itaú покупка прошла без вопросов, карты BROU биржи отклоняли, а после покупки на Bybit карту BROU временно заблокировали. За наличные или переводом крипту продают официальные обменники Criptala и Nexchange — по документам и с чеком. P2P на Binance за песо работает, но Prex и банки следят за такими переводами. В уругвайском PayPal покупки крипты нет: выведите деньги на карту Visa или в Prex либо на долларовый счёт (ACH) в крипто-финтехе и купите там. Wise запрещает операции с криптой, поэтому деньги переводят на свой счёт в Tuyo, Fuse или Offramp (ACH или SEPA) и конвертируют в USDC там. «Крипта» в приложениях Prex и OCA ненастоящая — вывести её нельзя. Подробности — в карточке «Крипта в Уругвае: как купить, обменять на песо и получить доллары»."
+        },
+        "en": {
+          "title": "How do I buy crypto in Uruguay — with a card, via PayPal or Wise?",
+          "short": "With a local bank card on an exchange (Binance), from official exchange offices (Criptala, Nexchange) or via P2P. You cannot buy crypto directly in PayPal or Wise — first move the money to your own account at a crypto fintech.",
+          "body": "Most people buy USDT/USDC on Binance with a local bank card: a purchase with an Itaú card went through without questions, exchanges declined BROU cards, and after a purchase on Bybit a BROU card was temporarily blocked. The official exchange offices Criptala and Nexchange sell crypto for cash or by transfer — with ID and a receipt. P2P on Binance for pesos works, but Prex and the banks watch these transfers. A Uruguayan PayPal account has no crypto purchase: withdraw the money to a Visa card or Prex, or to a USD account (ACH) at a crypto fintech, and buy there. Wise forbids crypto transactions, so people send the money to their own account at Tuyo, Fuse or Offramp (ACH or SEPA) and convert it to USDC there. The “crypto” in the Prex and OCA apps is not real — it cannot be withdrawn. Details are in the card “Crypto in Uruguay: how to buy it, exchange it for pesos and get dollars”."
+        },
+        "es": {
+          "title": "¿Cómo compro cripto en Uruguay: con tarjeta, con PayPal o con Wise?",
+          "short": "Con la tarjeta de un banco local en un exchange (Binance), en casas de cambio oficiales (Criptala, Nexchange) o por P2P. En PayPal y Wise no se puede comprar cripto directamente: primero pase el dinero a su propia cuenta en una fintech cripto.",
+          "body": "Lo más común es comprar USDT/USDC en Binance con la tarjeta de un banco local: con una tarjeta de Itaú la compra pasó sin preguntas, los exchanges rechazaron tarjetas del BROU y, tras una compra en Bybit, una tarjeta del BROU quedó bloqueada temporalmente. Las casas de cambio oficiales Criptala y Nexchange venden cripto por efectivo o transferencia, con documento y comprobante. El P2P en Binance por pesos funciona, pero Prex y los bancos vigilan esas transferencias. Una cuenta PayPal uruguaya no permite comprar cripto: retire el dinero a una tarjeta Visa o a Prex, o a una cuenta en dólares (ACH) en una fintech cripto, y compre allí. Wise prohíbe las operaciones con cripto, por eso el dinero se envía a una cuenta propia en Tuyo, Fuse u Offramp (ACH o SEPA) y se convierte allí a USDC. La «cripto» de las apps de Prex y OCA no es real: no se puede retirar. Detalles en la tarjeta «Cripto en Uruguay: cómo comprarla, cambiarla por pesos y obtener dólares»."
+        },
+        "de": {
+          "title": "Wie kaufe ich in Uruguay Krypto – mit Karte, über PayPal oder Wise?",
+          "short": "Mit der Karte einer lokalen Bank an einer Börse (Binance), bei offiziellen Wechselstuben (Criptala, Nexchange) oder per P2P. Direkt in PayPal oder Wise lässt sich kein Krypto kaufen – bringen Sie das Geld zuerst auf Ihr eigenes Konto bei einem Krypto-Fintech.",
+          "body": "Meist kauft man USDT/USDC bei Binance mit der Karte einer lokalen Bank: Ein Kauf mit einer Itaú-Karte ging ohne Rückfragen durch, BROU-Karten lehnten Börsen ab, und nach einem Kauf bei Bybit wurde eine BROU-Karte vorübergehend gesperrt. Die offiziellen Wechselstuben Criptala und Nexchange verkaufen Krypto gegen Bargeld oder Überweisung – mit Ausweis und Beleg. P2P bei Binance gegen Pesos funktioniert, aber Prex und die Banken beobachten solche Überweisungen. Ein uruguayisches PayPal-Konto bietet keinen Krypto-Kauf: Zahlen Sie das Geld auf eine Visa-Karte oder Prex oder auf ein Dollarkonto (ACH) bei einem Krypto-Fintech aus und kaufen Sie dort. Wise verbietet Krypto-Transaktionen, daher überweist man das Geld auf ein eigenes Konto bei Tuyo, Fuse oder Offramp (ACH oder SEPA) und tauscht es dort in USDC. Das „Krypto“ in den Apps von Prex und OCA ist nicht echt – es lässt sich nicht abheben. Details in der Karte „Krypto in Uruguay: kaufen, in Pesos tauschen und Dollar erhalten“."
+        }
+      }
     }
   ]
 }

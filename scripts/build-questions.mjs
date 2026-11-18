@@ -68,6 +68,10 @@ const PROBE_OVERRIDES = {
     all: [['перев', 'деньг', 'вывест', 'вывод', 'завест', 'swift', 'свифт', 'usdt', 'долл']],
   },
   'card.faq_money_crypto.q07_swift_cost': { terms: ['swift', 'свифт'], need: 1 },
+  'card.faq_money_crypto.q08_buy_crypto': {
+    terms: ['купить usdt', 'купить usdc', 'купить юсдт', 'купить крипт', 'покупать крипт', 'покупать usdt', 'покупка крипт', 'покупка usdt',
+      'покупки крипт', 'купить биткоин', 'купить btc', 'купить стейбл', 'купить тезер'], need: 1,
+  },
 };
 
 function probesFromTitle(title) {
