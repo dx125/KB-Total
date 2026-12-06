@@ -1,0 +1,26 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# Env files: real values are never committed; the examples and the mock profile are
+.env
+.env.*
+!.env.example
+!.env.mock
+
+# Local tooling and data
+supabase/.temp/
+.pgdata/
+test-results/
+playwright-report/
+.claude/
+
+# Archives and logs
+*.zip
+*.tar.gz
+*.log
+.DS_Store
+Thumbs.db
