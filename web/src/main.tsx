@@ -2,10 +2,13 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
 
-// Small fixed label so a mock build is never mistaken for the real backend.
+// Small fixed label so a mock build is never mistaken for the real backend. It is a landmark
+// so the axe "region" rule (all content inside landmarks) still passes in the mock build.
 function MockBadge() {
   return (
     <div
+      role="complementary"
+      aria-label="Mock data"
       style={{
         position: 'fixed', bottom: 8, left: 8, zIndex: 9999, padding: '2px 8px',
         borderRadius: 4, fontSize: 11, background: '#f59e0b', color: '#000',
