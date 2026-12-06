@@ -54,6 +54,9 @@
     "vite": "^5.3.4",
     "vitest": "^3.2.7"
   },
+  "overrides": {
+    "@inquirer/confirm": "^5.1.21"
+  },
   "msw": {
     "workerDirectory": [
       "public"
