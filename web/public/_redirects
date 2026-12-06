@@ -1,0 +1,8 @@
+# Single-page app fallback, in the format Cloudflare Pages and Netlify read (Cloudflare Pages is
+# a likely host; hosting is not decided yet — other hosts ignore this file and need their own
+# rule, see README "Deploying"). Serves index.html, status 200, for any request that isn't an
+# existing static file: every screen in src/app/routes.tsx is handled in the browser, not by the
+# host. Explicit, so it doesn't depend on how a host guesses whether a path "looks like a file"
+# (a card URL can end in a dot if a chat app glued one to it: /ru/topics/renting/cards/overview-main.).
+# Existing files (the JS/CSS bundles, mockServiceWorker.js) are still served as themselves.
+/*    /index.html   200
