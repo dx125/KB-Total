@@ -5,11 +5,13 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "dev:real": "vite --mode development",
     "dev:mock": "vite --mode mock",
     "build": "tsc && vite build",
     "build:mock": "tsc && vite build --mode mock",
     "size": "node scripts/check-bundle-size.mjs",
     "preview": "vite preview",
+    "preview:mock": "vite preview --mode mock",
     "typecheck": "tsc && tsc -p tsconfig.node.json",
     "lint": "eslint . --max-warnings=0",
     "test": "vitest run",
