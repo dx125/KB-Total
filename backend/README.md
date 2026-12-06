@@ -15,16 +15,16 @@ from community chats).
 - **Access control:** v5 cards carry `visibility` (public/internal) and `status`
   (active / needs_review / needs_expert_review). Default view = **public + active**;
   signed-in users can toggle "show internal/unreviewed" to see the rest (flagged).
-- **Clients:** this repo is the **backend only** (database, API, data pipeline). The
-  browser app lives in its own repo, **KnowledgeBaseWeb** (Vite + React), and the mobile
+- **Clients:** this directory (`backend/`) is the **backend only** (database, API, data pipeline). The
+  browser app lives in `web/` (Vite + React), and the mobile
   app integrates through [docs/MOBILE_INTEGRATION.md](docs/MOBILE_INTEGRATION.md). Both
   consume the HTTP API below; neither touches the database.
-  Backend work requested by the web roadmap is listed in KnowledgeBaseWeb `docs/BACKEND-REQUESTS.md`.
+  Backend work requested by the web roadmap is listed in `web/docs/BACKEND-REQUESTS.md`.
 - **Locales:** per request → user default → `ru`. Invalid locale → `en`. Supported
   `ru/en/es/de`.
 
 ```
-KnowledgeBase/
+backend/
 ├─ supabase/
 │  ├─ migrations/         # 0001 schema · 0002 RPCs · 0003 versions · 0004 lock-down · 0005 auth/profiles · 0006 version-text · 0007/0008 (app-tokens, then dropped)
 │  └─ functions/kb/       # public HTTP API (Edge Function)
@@ -194,7 +194,7 @@ cp .env.example .env
 | `DATASET_DIR` | deploy | absolute path to the unzipped dataset folder |
 
 Nothing in this file is ever shipped to a client. The web app has its own `.env`
-(public `VITE_*` values only) in the KnowledgeBaseWeb repo.
+(public `VITE_*` values only) in `web/`.
 
 ### 3. Deploy the API (Edge Function)
 
@@ -232,7 +232,7 @@ Expected: 20 topics · 437 cards (161 public+active) · 97 subtopics · 889 keyw
 
 ### 5. Run a client
 
-- **Web app:** clone **KnowledgeBaseWeb** and follow its README (it needs only the
+- **Web app:** follow `web/README.md` (it needs only the
   project URL + anon key and talks to the API deployed in step 3).
 - **Mobile:** see [docs/MOBILE_INTEGRATION.md](docs/MOBILE_INTEGRATION.md).
 

@@ -41,7 +41,7 @@ query builder that ANDs its synonyms would polish the wrong results.
 | URL state | `q`, `topic`, `cat`, `type`, `sort` in the query string | back button, shareable searches (Plan 1) |
 | One search for everything | merge KB and Q&A search; `type` facet separates Questions from Cards | users don't know which tab holds the answer |
 
-## 3. Backend work (KnowledgeBase repo — see BACKEND-REQUESTS.md)
+## 3. Backend work (`backend/` — see BACKEND-REQUESTS.md)
 
 ### BR-1 — Query builder: OR the synonyms, AND the user's words, prefix the last word  *(P0, ~1 d)*
 
@@ -135,7 +135,7 @@ Return `matched_via: 'keyword' | 'fuzzy'` (fuzzy = passed only via trigram simil
 
 ### BR-9 — Relevance eval harness (shared with Plan 3)  *(P0 start in week 1)*
 
-`scripts/eval-search.mjs` in the backend repo: for each `(locale, query, expected_card_id)` compute Recall@1/3/10
+`scripts/eval-search.mjs` in `backend/`: for each `(locale, query, expected_card_id)` compute Recall@1/3/10
 and MRR per locale and per query class. Gold set sources: the 90 question phrasings (note: these are
 title-derived and therefore lexically easy), **independently written paraphrases**, accent-less / typo /
 transliteration variants (`cedula`, `седула`), mixed-language queries, and a reviewed sample of real chat

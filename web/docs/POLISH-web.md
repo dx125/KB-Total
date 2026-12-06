@@ -1,6 +1,6 @@
 # Web-side polish items
 
-Split out of the backend repo's `docs/POLISH.md` when the web app moved to this repo. The
+Split out of `backend/docs/POLISH.md` when the web app moved to `web/`. The
 backend halves (schema, `deploy.mjs`, SQL functions) stay in the backend plan; item letters
 match it. Status: **both items are implemented** in the current code (see `CardItem.tsx`,
 `lib/api.ts`, `i18n.ts`). The code snippets below are the original plan; since Phase 0 (2026-11-16) the
@@ -27,7 +27,7 @@ Use `isLanding` wherever `isSummary` drove the indigo "landing" styling. Optiona
 
 ## A (P2) — Related glossary / resources / entities panel (web half) — ✅ done
 
-Backend half (A1–A3: tables, ingest, `get_card`) is in the backend repo's POLISH plan.
+Backend half (A1–A3: tables, ingest, `get_card`) is in the `backend/docs/POLISH.md` plan.
 Resources are public-only (22 public resources since dataset v6.3); entities and curated
 glossary terms are shown; internal resources are never ingested.
 

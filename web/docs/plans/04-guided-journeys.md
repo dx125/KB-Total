@@ -110,7 +110,7 @@ sources, no automatic generation of journeys from chat data.
   derived guidance — confirm with the official source". Time- or law-sensitive claims need a `source` or are
   marked `community experience`.
 
-## 4. Backend implementation (KnowledgeBase repo, BR-12)
+## 4. Backend implementation (`backend/`, BR-12)
 
 ### 4.1 Authoring format — `dataset-patches/journeys.json`
 RU is the source language; EN/ES/DE added like cards; `pt` optional. Everything for a journey is **one JSON
@@ -209,7 +209,7 @@ src/features/journeys/
    `staleness_risk: high`).
 
 Missing step-level content found while mapping (e.g. documents/apostille, healthcare enrolment, moving/import
-procedure) becomes new cards in the backend repo's `new-cards.json` — those cards are useful on their own.
+procedure) becomes new cards in `backend/dataset-patches/new-cards.json` — those cards are useful on their own.
 
 ## 7. Testing
 

@@ -22,7 +22,7 @@ Work in this order. P0 is operational; P1 are ~5-line wins; P2 is the one real f
 After **any** change touching SQL, re-apply the changed migration(s); after deploy
 changes, run `npm run deploy -- --dry-run`; after the Edge Function, syntax-check it with
 `npx --yes esbuild supabase/functions/kb/index.ts > /dev/null`. (Web UI work is tracked in the
-KnowledgeBaseWeb repo.)
+`web/`.)
 
 ---
 
@@ -61,8 +61,8 @@ order by (c.card_type in ('summary','public_overview')) desc, c.search_boost des
 Do the same to the tiebreak in `search_cards` (`order by ... (card_type = 'summary') desc` →
 `(card_type in ('summary','public_overview')) desc`).
 
-**2. Web:** treating `public_overview` as a landing card in the UI moved to the KnowledgeBaseWeb repo
-(`docs/POLISH-web.md`, item B).
+**2. Web:** treating `public_overview` as a landing card in the UI moved to `web/`
+(`web/docs/POLISH-web.md`, item B).
 
 **Acceptance:** re-apply `0002`; in a topic with an internal `summary` and a public
 `public_overview`, the overview card renders first and highlighted in public (toggle-off) mode.
@@ -115,7 +115,7 @@ than precision for your use.
 ## A (P2) — Related glossary / resources / entities panel
 
 > **Status: ✅ FULLY SHIPPED (v6.3).** Glossary, entities **and resources** all live in
-> `get_card` (the web panel lives in KnowledgeBaseWeb). The resource half was gated until v6.3 made 22 resources public
+> `get_card` (the web panel lives in `web/`). The resource half was gated until v6.3 made 22 resources public
 > with verified URLs; it now ingests `visibility='public'` resources (`resources` /
 > `resource_translations` / `card_resources` tables in `0001`, a public-only `resources` block in
 > `get_card`, and an "Official resources" panel row that links each org by `url`). Internal
@@ -277,7 +277,7 @@ Add inside the returned `jsonb_build_object` (alongside the existing `keywords`/
 already returns this `get_card` JSON verbatim.)
 
 ### A4 / A6. Web — fetch + render, i18n
-Moved to the KnowledgeBaseWeb repo (`docs/POLISH-web.md`, item A). The backend half (A1–A3) stays here.
+Moved to `web/` (`web/docs/POLISH-web.md`, item A). The backend half (A1–A3) stays here.
 
 > **v5.5 schema note:** add `origin` to the `glossary_terms` table (and `visibility` to
 > `entities`) so the panel can show curated terms first and filter internal records. Counts
@@ -289,7 +289,7 @@ Moved to the KnowledgeBaseWeb repo (`docs/POLISH-web.md`, item A). The backend h
   card-link rows).
 - `GET /cards/card.summary.bank_accounts_cards?locale=ru` returns non-empty `glossary` and
   `resources` arrays with localized text.
-- (Verified in the web app — see KnowledgeBaseWeb `docs/POLISH-web.md`: opening a linked card
+- (Verified in the web app — see `web/docs/POLISH-web.md`: opening a linked card
   shows the related-terms panel; an unlinked card shows none.)
 
 ---
@@ -365,6 +365,6 @@ same query.
 ## Suggested execution order
 1. **E** (redeploy v5.7) — validate the baseline (no leaked IDs; 180 public).
 2. **B, C, D, H** together (small, independent; re-apply `0001`/`0002` for B/H, deploy for C/D/H).
-3. **A** (feature) — schema `0006` + `0004` edit + deploy ingest + `get_card` (web panel + i18n in KnowledgeBaseWeb).
+3. **A** (feature) — schema `0006` + `0004` edit + deploy ingest + `get_card` (web panel + i18n in `web/`).
 4. Re-run the standard checks: `npm run deploy -- --dry-run`, the Edge Function syntax check,
    and apply changed migrations.

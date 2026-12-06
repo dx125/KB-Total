@@ -1,6 +1,6 @@
 # API contract the web app consumes
 
-Owned by the backend repo (`supabase/functions/kb/index.ts`, README "HTTP API"). This is the
+Owned by `backend/` (`backend/supabase/functions/kb/index.ts`, README "HTTP API"). This is the
 client's working summary; if the two disagree, the backend wins — and fix this file.
 The offline mock in `src/mocks/` (MSW) implements this contract and is what `npm run dev:mock`, every Vitest
 test and the Playwright suite run against — keep it in sync with this file (an endpoint change updates the

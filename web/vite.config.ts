@@ -2,7 +2,7 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { securityHeadersPlugin } from './build/security-headers';
 
-// Environment variables are read from this repo's own `.env` (see `.env.example`).
+// Environment variables are read from this app's own `.env` (see `.env.example`).
 // Only VITE_-prefixed vars are exposed to the client bundle.
 export default defineConfig({
   // securityHeadersPlugin: dist/_headers (CSP etc.) at build time; `vite preview` serves them too.

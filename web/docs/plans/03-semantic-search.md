@@ -91,7 +91,7 @@ the best. Record the decision, model id, dimension and date in this file.
 use the provider's no-training / zero-retention option, and state this in the app's privacy note. Never embed or
 send user profile data or journey answers (Plan 4).
 
-## 4. Backend implementation (KnowledgeBase repo)
+## 4. Backend implementation (`backend/`)
 
 ### 4.1 Schema — `0012_embeddings.sql` (BR-10)
 ```sql
@@ -188,7 +188,7 @@ a lazy chunk/download triggered by the first search and must stay outside the `n
 
 Build the harness first (BR-9, week 1) — it also validates Plan 2.
 
-- **Gold set** (backend repo, **not** published): ≥ 300 `(locale, query, expected_card_ids)` cases:
+- **Gold set** (`backend/`, **not** published): ≥ 300 `(locale, query, expected_card_ids)` cases:
   - question phrasings (easy; lexically biased),
   - independently written paraphrases with no word overlap,
   - accent-less, typo and transliteration variants (`cedula`, `седула`),
@@ -229,7 +229,7 @@ Build the harness first (BR-9, week 1) — it also validates Plan 2.
 | Multilingual model weak on Russian domain terms (`седула`, `ВНЖ`) | bake-off on our gold set; keep alias expansion (BR-1) as a second route |
 | Vector dimension / model change invalidates data | `model` column + hash includes model + recipe; re-embed deliberately via cache |
 | Deploy becomes slow or flaky | embedding is a separate pre-step; deploy only reads the cache |
-| Gold set leaks personal data | strip names/handles/phones, store in backend repo outside published artifacts, review before committing |
+| Gold set leaks personal data | strip names/handles/phones, store in `backend/` outside published artifacts, review before committing |
 
 ## 10. Estimate
 

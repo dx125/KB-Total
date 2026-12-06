@@ -40,7 +40,7 @@ The raw, per-card editorial corrections themselves live one level up in
         └── dataset-patches/questions.json        questions → answer-cards (+ ask_frequency)
         │
         ▼   scripts/deploy.mjs  (one atomic transaction: delete-all + insert-all + version row)
- Supabase Postgres  ──►  Edge Function API (supabase/functions/kb)  ──►  clients (web app: KnowledgeBaseWeb repo · mobile)
+ Supabase Postgres  ──►  Edge Function API (supabase/functions/kb)  ──►  clients (web app: `web/` · mobile)
 ```
 
 Key property: the raw files on disk are **never edited**. Every change we own is a
@@ -67,7 +67,7 @@ deletions; nothing stale lingers.
 3. Restore the raw vendor dataset into `DATASET_DIR` (the v6.6 folder, or rebuild it with
    `node build-dataset-version.mjs` from an earlier raw + `card-overrides.json`).
 4. `node deploy.mjs --label "restore"` — the patch layers are re-applied automatically.
-5. `supabase functions deploy kb`. (The web app is a separate repo, KnowledgeBaseWeb — redeploy it only if its own code changed.)
+5. `supabase functions deploy kb`. (The web app lives in `web/` — redeploy it only if its own code changed.)
 6. Verify with `node smoke.mjs` and `GET /version`.
 
 Nothing in this restore depends on un-committed state except the raw vendor dataset and

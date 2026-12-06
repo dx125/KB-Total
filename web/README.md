@@ -3,8 +3,8 @@
 Browser client for the **Uruguay Knowledge Base** — practical, multilingual relocation
 knowledge distilled from community chats. Vite + React + TypeScript + Tailwind.
 
-This repo is **web only**. The database, HTTP API (Supabase Edge Function), data pipeline
-and dataset live in the separate **KnowledgeBase** (backend) repo. The web app is a pure
+This directory (`web/`) is **web only**. The database, HTTP API (Supabase Edge Function), data pipeline
+and dataset live in `backend/`. The web app is a pure
 API client: it never talks to Postgres.
 
 ## What it does today
@@ -42,7 +42,7 @@ npm run build            # type-check + production build into dist/
 | `npm run test:coverage` | the same with coverage (fails under the thresholds in `vitest.config.ts`) |
 | `npm run e2e` | Playwright browser tests against a mock-mode build (first time: `npx playwright install chromium`) |
 
-You need a deployed backend (Edge Function `kb` + data) — see the KnowledgeBase repo README.
+You need a deployed backend (Edge Function `kb` + data) — see `backend/README.md`.
 No backend at hand? Use mock mode below.
 
 ## Choosing a mode: real backend or mock
@@ -284,7 +284,7 @@ build/security-headers.ts # Vite plugin: CSP + security headers → dist/_header
 docs/
   DEVELOPMENT.md          # how to work in this codebase: structure, recipes, testing rules
   API-CONTRACT.md         # the backend endpoints (and auth endpoints) this client consumes
-  BACKEND-REQUESTS.md     # backend work the web roadmap needs (tracked in the backend repo)
+  BACKEND-REQUESTS.md     # backend work the web roadmap needs (tracked in `backend/`)
   POLISH-web.md           # web-side items split out of the old backend POLISH plan
   plans/                  # implementation plans (roadmap, links, search, semantic, journeys)
 CHANGELOG.md

@@ -14,7 +14,7 @@ Estimates are **developer-days for one engineer, ±40 %**, excluding review wait
 **content authoring and verification dominates Plan 4** and is wall-clock, not engineering time.
 Rough total: 14–16 calendar weeks for one person; ~10–11 weeks if backend, web and content run in
 parallel (see [Schedule](#schedule)). Backend work is tracked in
-[../BACKEND-REQUESTS.md](../BACKEND-REQUESTS.md) and lands in the **KnowledgeBase** repo.
+[../BACKEND-REQUESTS.md](../BACKEND-REQUESTS.md) and lands in `backend/`.
 
 ## Current state of the web app (2026-11-16, after Phase 0)
 
