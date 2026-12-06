@@ -32,7 +32,7 @@ const FAQ_PATH = join(HERE, '..', 'dataset-patches', 'faq.json');
 const OUT_PATH = join(HERE, '..', 'dataset-patches', 'questions.json');
 const MESSAGES_FILE =
   process.env.MESSAGES_FILE ||
-  'D:/Code/MyGitRepos/Settle/tools/telegram-export/exports/general/messages.jsonl';
+  '/path/to/messages.jsonl';
 
 const LOCALES = ['ru', 'en', 'es', 'de', 'pt'];
 const MIN_HITS = 2;

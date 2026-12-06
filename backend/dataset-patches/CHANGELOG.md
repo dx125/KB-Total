@@ -545,7 +545,7 @@ alongside.
 - **Piriápolis (1):** the quiet, safe, budget seaside town ~30 min from Punta.
 
 All grounded in the Telegram general chat
-(`Settle/tools/telegram-export/exports/general/messages.jsonl`, ~140 k messages) — ratings and
+(~140 k messages) — ratings and
 "who lives there / vibe" synthesized from per-district mention/sentence mining (e.g. the recurring
 barrio-classification message, the wealth/safety voting-map, and explicit "avoid" lists). Subjective
 community opinion that shifts over time, so all 20 are `needs_review: true` /

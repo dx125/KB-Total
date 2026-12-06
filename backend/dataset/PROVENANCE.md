@@ -58,10 +58,10 @@ carry — read it before changing the build.
 ## Security caveats (do not regress)
 
 - **`.env` holds real secrets and is git-ignored — never commit or stage it.** `DATABASE_URL` and
-  `VITE_SUPABASE_URL` belong to Supabase project ref **`bzqpqncoeilhzukohynz`**.
+  `VITE_SUPABASE_URL` belong to your Supabase project ref (**`YOUR_PROJECT_REF`**).
 - **`SUPABASE_SERVICE_ROLE_KEY` must never reach a client and never be prefixed `VITE_`.** A past
   issue: the configured service_role key was for the *wrong* project ref — always verify the key
-  matches `bzqpqncoeilhzukohynz`.
+  matches `YOUR_PROJECT_REF`.
 - Only the Edge Function (service_role) touches Postgres; RLS denies anon/authenticated. Clients send
   the anon key + a user JWT. The anon key is public; the service_role key is not.
 - Private contacts (personal phone numbers, etc.) are **not** published unless verified and

@@ -9,7 +9,7 @@
 // eventually retire.
 //
 //   node scripts/build-dataset-version.mjs \
-//     --dest "C:/Users/alezd/Downloads/kb_dataset_uy_v6_6" \
+//     --dest "/path/to/kb_dataset_uy_v6_6" \
 //     --version 6.6.0-decollapsed
 //
 //   # --src defaults to DATASET_DIR from .env

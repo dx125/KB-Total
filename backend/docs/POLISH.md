@@ -33,7 +33,7 @@ bodies, top-level `confidence_score`, rich locale synonyms, full glossary/resour
 
 1. Edit root `.env`:
    ```
-   DATASET_DIR=C:/Users/alezd/Downloads/kb_dataset_uy_v5_5_curated/kb_dataset_uy_v5_5_curated
+   DATASET_DIR=/path/to/kb_dataset_uy_v5_5_curated
    ```
 2. From `scripts/`: `npm run deploy -- --label "v5.7"` (migrations already applied; deploy
    is a full atomic replace).

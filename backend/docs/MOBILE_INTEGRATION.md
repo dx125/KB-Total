@@ -5,7 +5,7 @@ most important rent advices**. The mobile app talks to **its own backend**; that
 the KB API **server-to-server** using standard Supabase auth (**anon key + a user JWT**). The
 KB credentials never ship to the device.
 
-- **Base URL:** `https://bzqpqncoeilhzukohynz.supabase.co/functions/v1/kb`
+- **Base URL:** `https://YOUR_PROJECT_REF.supabase.co/functions/v1/kb`
 - **Auth:** `apikey: <anon key>` + `Authorization: Bearer <user access token>` on every request
   (except `GET /`). The anon key is public and safe to hold; the JWT comes from a dedicated
   **service-account** user whose password lives only on the app backend.
@@ -194,7 +194,7 @@ const res = await fetch(`${BASE}/topics/topic.real_estate_rent/cards?category=ad
 ## 4. Quick test with curl
 
 ```bash
-URL="https://bzqpqncoeilhzukohynz.supabase.co"; ANON="<anon key>"; BASE="$URL/functions/v1/kb"
+URL="https://YOUR_PROJECT_REF.supabase.co"; ANON="<anon key>"; BASE="$URL/functions/v1/kb"
 TOKEN=$(curl -s "$URL/auth/v1/token?grant_type=password" \
   -H "apikey: $ANON" -H "content-type: application/json" \
   -d '{"email":"app-ios@kb.local","password":"<secret>"}' | jq -r .access_token)

@@ -1,4 +1,4 @@
-project_id = "bzqpqncoeilhzukohynz"
+project_id = "kb-total"
 
 # The kb function uses standard Supabase auth: the gateway verifies the JWT
 # (anon key / user access token) and the function additionally requires a real
