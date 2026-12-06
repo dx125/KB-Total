@@ -59,10 +59,18 @@ test('language switch keeps the page; the account language sticks across links',
 });
 
 test('unknown pages show not found with a way home', async ({ page }) => {
-  await startSignedIn(page, '/ru/topics/nope');
+  await startSignedIn(page, '/ru/nothing/here');
   await expect(page.getByRole('heading', { name: ru('notFoundTitle') })).toBeVisible();
   await page.getByRole('link', { name: ru('backToTopics') }).click();
   await expect(page.getByRole('heading', { name: ru('topicsHeading') })).toBeVisible();
+});
+
+test('an unknown topic suggests popular topics; one click opens it', async ({ page }) => {
+  await startSignedIn(page, '/ru/topics/nope');
+  await expect(page.getByRole('heading', { name: ru('topicNotFoundTitle') })).toBeVisible();
+  await page.getByRole('link', { name: 'Аренда жилья' }).click();
+  await expect(page).toHaveURL(/\/ru\/topics\/renting$/);
+  await expect(page.getByRole('heading', { level: 2, name: 'Аренда жилья' })).toBeVisible();
 });
 
 test('new pages start at the top; back restores the scroll position', async ({ page }) => {

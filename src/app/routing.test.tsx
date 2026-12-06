@@ -183,10 +183,14 @@ describe('redirects and not found', () => {
     expect(screen.getByRole('link', { name: ru('backToTopics') })).toHaveAttribute('href', '/ru');
   });
 
-  it.each(['/ru/topics/does_not_exist', '/ru/topics/Bad-Slug', '/ru/nothing/here'])('%s → not found', async (url) => {
+  it.each([
+    ['/ru/topics/does_not_exist', 'topicNotFoundTitle', 'topicNotFoundHint'],
+    ['/ru/topics/Bad-Slug', 'topicNotFoundTitle', 'topicNotFoundHint'],
+    ['/ru/nothing/here', 'notFoundTitle', 'notFoundHint'],
+  ] as const)('%s → not found', async (url, title, hint) => {
     await signedInAt(url);
-    expect(await screen.findByRole('heading', { name: ru('notFoundTitle') })).toBeInTheDocument();
-    expect(screen.getByText(ru('notFoundHint'))).toBeInTheDocument();
+    expect(await screen.findByRole('heading', { name: ru(title) })).toBeInTheDocument();
+    expect(screen.getByText(ru(hint))).toBeInTheDocument();
   });
 
   it('a Q&A topic under /topics moves to /faq/topics (and back)', async () => {
@@ -202,7 +206,7 @@ describe('redirects and not found', () => {
 
   it('an internal-only topic is not found unless the toggle is on', async () => {
     const { user } = await signedInAt('/ru/topics/pets');
-    expect(await screen.findByRole('heading', { name: ru('notFoundTitle') })).toBeInTheDocument();
+    expect(await screen.findByRole('heading', { name: ru('topicNotFoundTitle') })).toBeInTheDocument();
 
     await user.click(screen.getByRole('checkbox', { name: ru('showInternal') }));
     await topicHeading('topic.pets');

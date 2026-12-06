@@ -2,6 +2,7 @@ import { QueryClientProvider } from '@tanstack/react-query';
 import { render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { delay, http, HttpResponse } from 'msw';
+import { MemoryRouter } from 'react-router';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { t, type Locale } from '../i18n';
 import { api } from '../test/api-url';
@@ -31,7 +32,10 @@ function renderCard(props: Partial<CardView> = {}, locale: Locale = 'en') {
   const client = createTestQueryClient();
   const ui = (l: Locale) => (
     <QueryClientProvider client={client}>
-      <CardItem card={{ ...card, ...props }} locale={l} />
+      {/* The title links to the card's page. */}
+      <MemoryRouter>
+        <CardItem card={{ ...card, ...props }} locale={l} />
+      </MemoryRouter>
     </QueryClientProvider>
   );
   const view = render(ui(locale));
@@ -51,6 +55,25 @@ describe('CardItem', () => {
     expect(within(article).getByText(`${t('en', 'confidence')}: medium high`)).toBeInTheDocument();
     expect(within(article).getByText(`${t('en', 'staleness')}: medium`)).toBeInTheDocument();
     expect(within(article).getByText(`${t('en', 'updated')}: 2026-07-25`)).toBeInTheDocument();
+  });
+
+  it("links the title to the card's own page, in the current language", () => {
+    const { setLocale } = renderCard();
+    expect(screen.getByRole('link', { name: card.title! })).toHaveAttribute(
+      'href',
+      '/en/topics/renting/cards/instruction-guarantee_options',
+    );
+    setLocale('de');
+    expect(screen.getByRole('link', { name: card.title! })).toHaveAttribute(
+      'href',
+      '/de/topics/renting/cards/instruction-guarantee_options',
+    );
+  });
+
+  it('shows the title as plain text for a card id without a page', () => {
+    renderCard({ card_id: 'legacy-card-7' });
+    expect(screen.getByRole('heading', { name: card.title! })).toBeInTheDocument();
+    expect(screen.queryByRole('link', { name: card.title! })).not.toBeInTheDocument();
   });
 
   it('flags internal, unreviewed and weakly supported cards', () => {

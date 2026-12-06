@@ -19,11 +19,18 @@ export default tseslint.config(
     rules: {
       ...reactHooks.configs['recommended-latest'].rules,
       // Card bodies and API text are plain text; highlights will be React nodes. Never inject HTML.
+      // Links: URLs from the API are untrusted (`javascript:` would run on click in React 18), so a
+      // raw `<a href>` is only allowed in <ExternalLink>, which checks them. In-app links: <Link>.
       'no-restricted-syntax': [
         'error',
         {
           selector: "JSXAttribute[name.name='dangerouslySetInnerHTML']",
           message: 'Do not render raw HTML (API text is untrusted); build React nodes instead.',
+        },
+        {
+          selector: "JSXOpeningElement[name.name='a'] > JSXAttribute[name.name='href']",
+          message:
+            'No raw <a href>: external URLs go through <ExternalLink> (src/components/ExternalLink.tsx), which only lets safe http(s) links through; in-app links use <Link> from react-router.',
         },
       ],
       '@typescript-eslint/no-unused-vars': ['error', { argsIgnorePattern: '^_', varsIgnorePattern: '^_' }],

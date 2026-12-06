@@ -1,8 +1,12 @@
 import { useState } from 'react';
+import { Link } from 'react-router';
 import { t, type Locale } from '../i18n';
 import { MetaBadges, StatusBadge } from './Badges';
+import { ExternalLink } from './ExternalLink';
 import { useCardDetail } from '../data/queries';
-import type { CardDetail, CardStatus, CardType, Visibility } from '../lib/api';
+import type { CardRelated, CardStatus, CardType, Visibility } from '../lib/api';
+import { formatDate } from '../lib/format';
+import { cardPath } from '../lib/paths';
 
 export interface CardView {
   card_id: string;
@@ -21,13 +25,6 @@ export interface CardView {
   topic_title?: string | null;
 }
 
-function formatDate(value: string | null): string {
-  if (!value) return '';
-  const d = new Date(value);
-  if (Number.isNaN(d.getTime())) return '';
-  return d.toISOString().slice(0, 10);
-}
-
 export function CardItem({ card, locale }: { card: CardView; locale: Locale }) {
   const [expanded, setExpanded] = useState(false);
   const hasMore = Boolean(card.body && card.body !== card.short_body);
@@ -43,13 +40,15 @@ export function CardItem({ card, locale }: { card: CardView; locale: Locale }) {
   const relatedQuery = useCardDetail({ cardId: card.card_id, locale }, { enabled: relatedOpen });
   const relatedLoading = relatedQuery.isPending;
   // A failed lookup reads as "no related terms", as it always has.
-  const related: CardDetail | null =
+  const related: CardRelated | null =
     relatedQuery.data ??
     (relatedQuery.isError ? { card_id: card.card_id, glossary: [], entities: [], resources: [] } : null);
 
   function toggleRelated() {
     setOpenPanel(relatedOpen ? null : panelKey);
   }
+
+  const href = cardPath(locale, card.card_id); // the card's own page (null: id without a page)
 
   const hasRelated = Boolean(
     (related?.glossary?.length ?? 0) || (related?.entities?.length ?? 0) || (related?.resources?.length ?? 0),
@@ -66,7 +65,15 @@ export function CardItem({ card, locale }: { card: CardView; locale: Locale }) {
       }`}
     >
       <div className="mb-2 flex items-start justify-between gap-3">
-        <h3 className="text-base font-semibold leading-snug text-slate-900">{card.title}</h3>
+        <h3 className="text-base font-semibold leading-snug text-slate-900">
+          {href ? (
+            <Link to={href} className="hover:text-indigo-700 hover:underline">
+              {card.title}
+            </Link>
+          ) : (
+            card.title
+          )}
+        </h3>
         {card.topic_title && (
           <span className="shrink-0 rounded-md bg-slate-100 px-2 py-0.5 text-xs text-slate-600">
             {card.topic_title}
@@ -143,18 +150,13 @@ export function CardItem({ card, locale }: { card: CardView; locale: Locale }) {
                   <ul className="space-y-1">
                     {related!.resources!.map((r, i) => (
                       <li key={i} className="text-xs leading-relaxed">
-                        {r.url ? (
-                          <a
-                            href={r.url}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="font-medium text-indigo-600 hover:text-indigo-800 hover:underline"
-                          >
-                            {r.name}
-                          </a>
-                        ) : (
-                          <span className="font-medium text-slate-800">{r.name}</span>
-                        )}
+                        <ExternalLink
+                          url={r.url}
+                          className="font-medium text-indigo-600 hover:text-indigo-800 hover:underline"
+                          fallbackClassName="font-medium text-slate-800"
+                        >
+                          {r.name}
+                        </ExternalLink>
                         {r.description && <span className="text-slate-600"> — {r.description}</span>}
                       </li>
                     ))}

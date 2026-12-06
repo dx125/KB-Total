@@ -1,6 +1,18 @@
 import { describe, expect, it } from 'vitest';
-import { topics } from '../mocks/fixtures';
-import { homePath, isLocale, splitLang, swapLang, topicIdFromSlug, topicPath, topicSlug } from './paths';
+import { cards, topics } from '../mocks/fixtures';
+import {
+  cardIdFromSlugs,
+  cardLocation,
+  cardPath,
+  homePath,
+  isLocale,
+  repairCardId,
+  splitLang,
+  swapLang,
+  topicIdFromSlug,
+  topicPath,
+  topicSlug,
+} from './paths';
 
 describe('topic slugs', () => {
   it('round-trips every fixture topic id', () => {
@@ -33,6 +45,109 @@ describe('path builders', () => {
     expect(topicPath('ru', 'topic.renting')).toBe('/ru/topics/renting');
     expect(topicPath('es', 'topic.faq_residency')).toBe('/es/faq/topics/faq_residency');
     expect(topicPath('pt', 'topic.renting', 'garantia')).toBe('/pt/topics/renting?q=garantia');
+  });
+});
+
+describe('card paths', () => {
+  it('put a card under its topic; Q&A cards under /faq', () => {
+    expect(cardPath('ru', 'card.renting.overview.main')).toBe('/ru/topics/renting/cards/overview-main');
+    expect(cardPath('en', 'card.residency.advice.40')).toBe('/en/topics/residency/cards/advice-40');
+    expect(cardPath('es', 'card.faq_residency.faq.cedula_wait')).toBe(
+      '/es/faq/topics/faq_residency/cards/faq-cedula_wait',
+    );
+  });
+
+  it('never contain a dot (static hosts take a dotted last segment for a file)', () => {
+    for (const { card_id } of cards) expect(cardPath('ru', card_id)).not.toContain('.');
+  });
+
+  it('split a card id into topic and card slug', () => {
+    expect(cardLocation('card.renting.overview.main')).toEqual({ topicId: 'topic.renting', cardSlug: 'overview-main' });
+  });
+
+  it('round-trip every fixture card id through its path', () => {
+    for (const { card_id, topic_id } of cards) {
+      const path = cardPath('ru', card_id)!;
+      const [, topicSlugParam, cardSlug] = /\/topics\/([^/]+)\/cards\/([^/]+)$/.exec(path)!;
+      expect(cardIdFromSlugs(topicSlugParam, cardSlug)).toBe(card_id);
+      expect(topicIdFromSlug(topicSlugParam)).toBe(topic_id);
+    }
+  });
+
+  it.each(['', 'card', 'card.renting', 'card.renting.overview', 'topic.renting.a.b', 'card.Renting.a.b', 'card.a/b.c.d', 'card.a.b-c.d'])(
+    'has no page for the id %j',
+    (id) => {
+      expect(cardPath('ru', id)).toBeNull();
+      expect(cardLocation(id)).toBeNull();
+    },
+  );
+
+  it.each([
+    ['renting', undefined],
+    [undefined, 'overview-main'],
+    ['renting', ''],
+    ['renting', 'overview'],
+    ['renting', 'overview.main'],
+    ['renting', 'Overview-main'],
+    ['renting', 'overview--main'],
+    ['renting', '-overview'],
+    ['renting', 'overview-main-'],
+    ['renting', 'overview-main.'],
+    ['renting', 'a%2Fb-c'],
+    ['Renting', 'overview-main'],
+    ['topic.renting', 'overview-main'],
+  ])('only the canonical form is exact: rejects topic %j + card %j', (topicSlugParam, cardSlug) => {
+    expect(cardIdFromSlugs(topicSlugParam, cardSlug)).toBeNull();
+  });
+
+  it('swapping the language keeps the card', () => {
+    expect(swapLang({ pathname: '/ru/topics/renting/cards/overview-main' }, 'de')).toBe(
+      '/de/topics/renting/cards/overview-main',
+    );
+  });
+});
+
+describe('repairing nearly right card URLs', () => {
+  const MAIN = 'card.renting.overview.main';
+
+  it.each([
+    ['overview-main', MAIN],
+    ['overview-main.', MAIN],
+    ['overview-main...', MAIN],
+    ['overview-main),', MAIN],
+    ['overview-main!?', MAIN],
+    ['overview-main;:', MAIN],
+    ['overview-main"', MAIN],
+    ["overview-main'", MAIN],
+    ['overview-main»', MAIN],
+    ['overview-main”', MAIN],
+    ['overview-main…', MAIN],
+    ['overview-main]', MAIN],
+    ['overview-main>', MAIN],
+    ['overview-main*', MAIN],
+    ['overview-main ', MAIN],
+    ['Overview-Main', MAIN],
+    ['overview.main', MAIN],
+    ['OVERVIEW.MAIN.', MAIN],
+  ])('%j → %s', (cardSlug, id) => {
+    expect(repairCardId('renting', cardSlug)).toBe(id);
+  });
+
+  it('fixes the topic slug case too', () => {
+    expect(repairCardId('Renting', 'overview-main')).toBe(MAIN);
+  });
+
+  it.each([
+    ['renting', 'overview'],
+    ['renting', 'overview-'],
+    ['renting', 'обзор-main'],
+    ['renting', 'overview-ma in'],
+    ['renting', '(overview-main'],
+    ['rent ing', 'overview-main'],
+    [undefined, 'overview-main'],
+    ['renting', undefined],
+  ])('gives up on topic %j + card %j', (topicSlugParam, cardSlug) => {
+    expect(repairCardId(topicSlugParam, cardSlug)).toBeNull();
   });
 });
 

@@ -15,6 +15,7 @@ const faq: RouteHandle = { mode: 'faq' };
 
 const home = () => import('../routes/HomeRoute').then((m) => ({ Component: m.HomeRoute }));
 const topic = () => import('../routes/TopicRoute').then((m) => ({ Component: m.TopicRoute }));
+const card = () => import('../routes/CardRoute').then((m) => ({ Component: m.CardRoute }));
 const notFound = () => import('../routes/NotFoundRoute').then((m) => ({ Component: m.NotFoundRoute }));
 
 export const routes: RouteObject[] = [
@@ -36,8 +37,12 @@ export const routes: RouteObject[] = [
                 children: [
                   { index: true, handle: kbHome, lazy: home },
                   { path: 'topics/:topicSlug', handle: kb, lazy: topic },
+                  { path: 'topics/:topicSlug/cards/:cardSlug', handle: kb, lazy: card },
                   { path: 'faq', handle: faqHome, lazy: home },
                   { path: 'faq/topics/:topicSlug', handle: faq, lazy: topic },
+                  { path: 'faq/topics/:topicSlug/cards/:cardSlug', handle: faq, lazy: card },
+                  // Unknown paths: under /faq they belong to Q&A (tab, search, suggestions).
+                  { path: 'faq/*', handle: faq, lazy: notFound },
                   { path: '*', lazy: notFound },
                 ],
               },

@@ -15,7 +15,7 @@ import { isFaqTopic, type Topic } from '../lib/api';
 import { homePath, topicIdFromSlug, topicPath } from '../lib/paths';
 import { NotFound } from './NotFoundRoute';
 import { useSearchQuery } from './useSearchQuery';
-import { faqCardView, questionView, topicCardView } from './views';
+import { faqCardView, questionView, TOPIC_QUESTIONS_LIMIT, topicCardView } from './views';
 
 const EMPTY: never[] = [];
 
@@ -60,15 +60,19 @@ export function TopicRoute() {
     { enabled: valid },
   );
   const cards = useTopicCards({ ...scope, topicId: id }, { enabled: valid && !isFaq && !query });
-  const questions = useQuestions({ ...scope, topicId: id, limit: 200 }, { enabled: valid && isFaq && !query });
+  const questions = useQuestions({ ...scope, topicId: id, limit: TOPIC_QUESTIONS_LIMIT }, { enabled: valid && isFaq && !query });
   const list = query ? search : isFaq ? questions : cards;
 
-  if (!topicId) return <NotFound mode={mode} />;
+  if (!topicId) return <NotFound mode={mode} kind="topic" />;
   // A Q&A topic under /topics (or the reverse): send it to its section.
   if (!valid) return <Navigate to={topicPath(locale, topicId) + location.search} replace />;
   if (topicPending) return <Spinner label={t(locale, 'loading')} />;
   if (!topic) {
-    return topicError ? <ErrorBox locale={locale} message={errorMessage(topicError)} /> : <NotFound mode={mode} />;
+    return topicError ? (
+      <ErrorBox locale={locale} message={errorMessage(topicError)} />
+    ) : (
+      <NotFound mode={mode} kind="topic" />
+    );
   }
 
   const topicCards = query ? (search.data?.cards ?? EMPTY) : (cards.data ?? EMPTY);

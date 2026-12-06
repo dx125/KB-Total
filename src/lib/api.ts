@@ -132,11 +132,29 @@ export interface ResourceRef {
   type: string | null;
   description: string | null;
 }
-export interface CardDetail {
+/** A card's related context: glossary terms, entities, official resources. */
+export interface CardRelated {
   card_id: string;
   glossary: GlossaryTerm[];
   entities: EntityRef[];
   resources?: ResourceRef[];
+}
+
+/**
+ * GET /cards/:id — the whole card (NOT scope-filtered: internal and unreviewed cards are
+ * returned too) with its topic and related context.
+ */
+export interface CardDetail extends TopicCard, CardRelated {
+  topic_id: string;
+  topic_title: string | null;
+  content_category: string | null;
+  sensitivity_level: string | null;
+  confidence_score: number | null;
+  last_confirmed_date: string | null;
+  stale_after_days: number | null;
+  source_stats: unknown;
+  keywords: string[] | null;
+  subtopics: string[] | null;
 }
 
 // --- Profile -----------------------------------------------------------------
@@ -144,7 +162,7 @@ export async function getMe(signal?: AbortSignal): Promise<Profile> {
   return apiGet<Profile>('/me', undefined, signal);
 }
 
-// --- Card detail (related context) -------------------------------------------
+// --- Card detail (the whole card + related context) ----------------------------
 export async function getCard(cardId: string, locale: string, signal?: AbortSignal): Promise<CardDetail> {
   const data = await apiGet<{ card: CardDetail }>(
     `/cards/${encodeURIComponent(cardId)}`,

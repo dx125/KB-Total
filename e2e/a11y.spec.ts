@@ -62,8 +62,28 @@ test('Q&A home, an expanded answer, a Q&A topic', async ({ page }) => {
   await expectNoA11yViolations(page);
 });
 
-test('not found page', async ({ page }) => {
-  await startSignedIn(page, '/ru/topics/nope');
-  await expect(page.getByRole('heading', { name: ru('notFoundTitle') })).toBeVisible();
+test('not found pages: unknown path and unknown topic', async ({ page }) => {
+  await startSignedIn(page, '/ru/nothing/here');
+  await expect(page.getByRole('heading', { name: ru('popularTopics') })).toBeVisible();
+  await expectNoA11yViolations(page);
+
+  await page.goto('/ru/topics/nope');
+  await expect(page.getByRole('heading', { name: ru('topicNotFoundTitle') })).toBeVisible();
+  await expect(page.getByRole('heading', { name: ru('popularTopics') })).toBeVisible();
+  await expectNoA11yViolations(page);
+});
+
+test('card page: a full card and a card hidden from the public list', async ({ page }) => {
+  await startSignedIn(page, '/ru/topics/renting/cards/instruction-guarantee_options');
+  await expect(page.getByRole('region', { name: ru('resourcesLabel') })).toBeVisible();
+  await expect(page.getByRole('navigation', { name: ru('cardNavLabel') })).toBeVisible();
+  await expectNoA11yViolations(page);
+
+  await page.goto('/ru/topics/pets/cards/overview-main');
+  await expect(page.getByRole('note')).toBeVisible();
+  await expectNoA11yViolations(page);
+
+  await page.goto('/ru/topics/renting/cards/warning-does_not_exist');
+  await expect(page.getByRole('heading', { name: ru('otherCardsInTopic') })).toBeVisible();
   await expectNoA11yViolations(page);
 });

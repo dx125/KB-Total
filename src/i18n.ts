@@ -73,7 +73,32 @@ type StringKey =
   | 'mostAsked'
   | 'browseByTopic'
   | 'notFoundTitle'
-  | 'notFoundHint';
+  | 'notFoundHint'
+  | 'openCard'
+  | 'share'
+  | 'linkCopied'
+  | 'copyManually'
+  | 'previousCard'
+  | 'nextCard'
+  | 'cardNavLabel'
+  | 'breadcrumbLabel'
+  | 'hiddenTitle'
+  | 'hiddenInternal'
+  | 'hiddenNeedsReview'
+  | 'hiddenExpertReview'
+  | 'trustTitle'
+  | 'trustCommunity'
+  | 'trustOutdated'
+  | 'trustOfficial'
+  | 'cardNotFoundTitle'
+  | 'cardNotFoundHint'
+  | 'searchButton'
+  | 'otherCardsInTopic'
+  | 'otherQuestionsInTopic'
+  | 'seeWholeTopic'
+  | 'topicNotFoundTitle'
+  | 'topicNotFoundHint'
+  | 'popularTopics';
 
 type Dict = Record<StringKey, string>;
 
@@ -136,8 +161,33 @@ const en: Dict = {
   questions: 'questions',
   mostAsked: 'Most asked',
   browseByTopic: 'Browse by topic',
-  notFoundTitle: 'Page not found',
-  notFoundHint: 'This link may be outdated or mistyped.',
+  notFoundTitle: "Oops. Looks like this page doesn't exist",
+  notFoundHint: "The link may be mistyped or outdated. What you're looking for may still be here — try searching, or pick a topic.",
+  openCard: 'Open as a page',
+  share: 'Share',
+  linkCopied: 'Link copied',
+  copyManually: 'Copy this link:',
+  previousCard: 'Previous',
+  nextCard: 'Next',
+  cardNavLabel: 'More in this topic',
+  breadcrumbLabel: 'Breadcrumb',
+  hiddenTitle: 'Not in the public list',
+  hiddenInternal: 'This card is internal: it is meant for the editorial team and is not published.',
+  hiddenNeedsReview: 'This card has not been reviewed yet, so it is not published.',
+  hiddenExpertReview: 'This card is waiting for an expert review, so it is not published.',
+  trustTitle: 'Before you rely on this',
+  trustCommunity: 'Based on community discussions, not on an official source.',
+  trustOutdated: 'It may be outdated: rules and prices change.',
+  trustOfficial: 'Check official sources before you act.',
+  cardNotFoundTitle: "Oops. Looks like we don't have this card yet",
+  cardNotFoundHint: 'The link may be incomplete or outdated, or the card has moved. The answer may still be here — try searching, or look around the topic.',
+  searchButton: 'Search',
+  otherCardsInTopic: 'Other cards in this topic',
+  otherQuestionsInTopic: 'Other questions in this topic',
+  seeWholeTopic: 'See the whole topic',
+  topicNotFoundTitle: "Oops. Looks like we don't have this topic yet",
+  topicNotFoundHint: 'The link may be outdated, or the topic was renamed. Try searching, or pick one of the topics below.',
+  popularTopics: 'Popular topics',
 };
 
 const ru: Dict = {
@@ -199,8 +249,33 @@ const ru: Dict = {
   questions: 'вопросов',
   mostAsked: 'Чаще всего спрашивают',
   browseByTopic: 'По темам',
-  notFoundTitle: 'Страница не найдена',
-  notFoundHint: 'Возможно, ссылка устарела или в ней опечатка.',
+  notFoundTitle: 'Упс. Похоже, такой страницы нет',
+  notFoundHint: 'Возможно, в ссылке опечатка или она устарела. То, что вы ищете, всё равно может найтись — поищите или выберите тему.',
+  openCard: 'Открыть карточку',
+  share: 'Поделиться',
+  linkCopied: 'Ссылка скопирована',
+  copyManually: 'Скопируйте ссылку:',
+  previousCard: 'Предыдущая',
+  nextCard: 'Следующая',
+  cardNavLabel: 'Ещё в этой теме',
+  breadcrumbLabel: 'Путь по разделам',
+  hiddenTitle: 'Нет в общем списке',
+  hiddenInternal: 'Это внутренняя карточка: она для редакции и не публикуется.',
+  hiddenNeedsReview: 'Эта карточка ещё не проверена, поэтому не публикуется.',
+  hiddenExpertReview: 'Эта карточка ждёт проверки экспертом, поэтому не публикуется.',
+  trustTitle: 'Прежде чем полагаться на это',
+  trustCommunity: 'Основано на обсуждениях в сообществе, а не на официальном источнике.',
+  trustOutdated: 'Информация может устареть: правила и цены меняются.',
+  trustOfficial: 'Прежде чем действовать, сверьтесь с официальными источниками.',
+  cardNotFoundTitle: 'Упс. Похоже, такой карточки у нас пока нет',
+  cardNotFoundHint: 'Возможно, ссылка неполная или устарела, или карточку перенесли. Ответ всё равно может найтись — поищите или загляните в тему.',
+  searchButton: 'Найти',
+  otherCardsInTopic: 'Другие карточки в этой теме',
+  otherQuestionsInTopic: 'Другие вопросы в этой теме',
+  seeWholeTopic: 'Открыть всю тему',
+  topicNotFoundTitle: 'Упс. Похоже, такой темы у нас пока нет',
+  topicNotFoundHint: 'Возможно, ссылка устарела или тему переименовали. Поищите или выберите одну из тем ниже.',
+  popularTopics: 'Популярные темы',
 };
 
 const es: Dict = {
@@ -262,8 +337,33 @@ const es: Dict = {
   questions: 'preguntas',
   mostAsked: 'Lo más preguntado',
   browseByTopic: 'Por tema',
-  notFoundTitle: 'Página no encontrada',
-  notFoundHint: 'Puede que el enlace esté desactualizado o mal escrito.',
+  notFoundTitle: '¡Uy! Parece que esta página no existe',
+  notFoundHint: 'Puede que el enlace esté mal escrito o desactualizado. Lo que buscas puede estar aquí igualmente: busca o elige un tema.',
+  openCard: 'Abrir como página',
+  share: 'Compartir',
+  linkCopied: 'Enlace copiado',
+  copyManually: 'Copia este enlace:',
+  previousCard: 'Anterior',
+  nextCard: 'Siguiente',
+  cardNavLabel: 'Más en este tema',
+  breadcrumbLabel: 'Ruta de navegación',
+  hiddenTitle: 'No está en la lista pública',
+  hiddenInternal: 'Esta tarjeta es interna: es para el equipo editorial y no se publica.',
+  hiddenNeedsReview: 'Esta tarjeta aún no se ha revisado, por eso no se publica.',
+  hiddenExpertReview: 'Esta tarjeta espera una revisión experta, por eso no se publica.',
+  trustTitle: 'Antes de confiar en esto',
+  trustCommunity: 'Basado en conversaciones de la comunidad, no en una fuente oficial.',
+  trustOutdated: 'Puede estar desactualizado: las reglas y los precios cambian.',
+  trustOfficial: 'Consulta las fuentes oficiales antes de actuar.',
+  cardNotFoundTitle: '¡Uy! Parece que todavía no tenemos esta tarjeta',
+  cardNotFoundHint: 'Puede que el enlace esté incompleto o desactualizado, o que la tarjeta se haya movido. La respuesta puede estar aquí igualmente: busca o echa un vistazo al tema.',
+  searchButton: 'Buscar',
+  otherCardsInTopic: 'Otras tarjetas de este tema',
+  otherQuestionsInTopic: 'Otras preguntas de este tema',
+  seeWholeTopic: 'Ver todo el tema',
+  topicNotFoundTitle: '¡Uy! Parece que todavía no tenemos este tema',
+  topicNotFoundHint: 'Puede que el enlace esté desactualizado o que el tema haya cambiado de nombre. Busca o elige uno de los temas de abajo.',
+  popularTopics: 'Temas populares',
 };
 
 const de: Dict = {
@@ -325,8 +425,33 @@ const de: Dict = {
   questions: 'Fragen',
   mostAsked: 'Am häufigsten gefragt',
   browseByTopic: 'Nach Thema',
-  notFoundTitle: 'Seite nicht gefunden',
-  notFoundHint: 'Der Link ist vielleicht veraltet oder falsch geschrieben.',
+  notFoundTitle: 'Hoppla. Diese Seite gibt es wohl nicht',
+  notFoundHint: 'Vielleicht ist der Link falsch geschrieben oder veraltet. Was du suchst, gibt es vielleicht trotzdem — such danach oder wähle ein Thema.',
+  openCard: 'Als Seite öffnen',
+  share: 'Teilen',
+  linkCopied: 'Link kopiert',
+  copyManually: 'Diesen Link kopieren:',
+  previousCard: 'Vorherige',
+  nextCard: 'Nächste',
+  cardNavLabel: 'Mehr zu diesem Thema',
+  breadcrumbLabel: 'Navigationspfad',
+  hiddenTitle: 'Nicht in der öffentlichen Liste',
+  hiddenInternal: 'Diese Karte ist intern: Sie ist für das Redaktionsteam gedacht und wird nicht veröffentlicht.',
+  hiddenNeedsReview: 'Diese Karte wurde noch nicht geprüft und wird daher nicht veröffentlicht.',
+  hiddenExpertReview: 'Diese Karte wartet auf eine Expertenprüfung und wird daher nicht veröffentlicht.',
+  trustTitle: 'Bevor du dich darauf verlässt',
+  trustCommunity: 'Beruht auf Diskussionen in der Community, nicht auf einer offiziellen Quelle.',
+  trustOutdated: 'Kann veraltet sein: Regeln und Preise ändern sich.',
+  trustOfficial: 'Prüfe offizielle Quellen, bevor du handelst.',
+  cardNotFoundTitle: 'Hoppla. Diese Karte haben wir wohl noch nicht',
+  cardNotFoundHint: 'Vielleicht ist der Link unvollständig oder veraltet, oder die Karte ist umgezogen. Die Antwort gibt es vielleicht trotzdem — such danach oder schau dich im Thema um.',
+  searchButton: 'Suchen',
+  otherCardsInTopic: 'Weitere Karten in diesem Thema',
+  otherQuestionsInTopic: 'Weitere Fragen in diesem Thema',
+  seeWholeTopic: 'Ganzes Thema ansehen',
+  topicNotFoundTitle: 'Hoppla. Dieses Thema haben wir wohl noch nicht',
+  topicNotFoundHint: 'Vielleicht ist der Link veraltet oder das Thema wurde umbenannt. Such danach oder wähle eines der Themen unten.',
+  popularTopics: 'Beliebte Themen',
 };
 
 const pt: Dict = {
@@ -388,8 +513,33 @@ const pt: Dict = {
   questions: 'perguntas',
   mostAsked: 'Mais perguntadas',
   browseByTopic: 'Navegar por tema',
-  notFoundTitle: 'Página não encontrada',
-  notFoundHint: 'O link pode estar desatualizado ou digitado errado.',
+  notFoundTitle: 'Ops. Parece que esta página não existe',
+  notFoundHint: 'O link pode estar digitado errado ou desatualizado. O que você procura ainda pode estar aqui — faça uma busca ou escolha um tema.',
+  openCard: 'Abrir como página',
+  share: 'Compartilhar',
+  linkCopied: 'Link copiado',
+  copyManually: 'Copie este link:',
+  previousCard: 'Anterior',
+  nextCard: 'Próximo',
+  cardNavLabel: 'Mais neste tema',
+  breadcrumbLabel: 'Trilha de navegação',
+  hiddenTitle: 'Fora da lista pública',
+  hiddenInternal: 'Este cartão é interno: é para a equipe editorial e não é publicado.',
+  hiddenNeedsReview: 'Este cartão ainda não foi revisado, por isso não é publicado.',
+  hiddenExpertReview: 'Este cartão aguarda revisão especializada, por isso não é publicado.',
+  trustTitle: 'Antes de confiar nisso',
+  trustCommunity: 'Baseado em conversas da comunidade, não em uma fonte oficial.',
+  trustOutdated: 'Pode estar desatualizado: regras e preços mudam.',
+  trustOfficial: 'Consulte fontes oficiais antes de agir.',
+  cardNotFoundTitle: 'Ops. Parece que ainda não temos este cartão',
+  cardNotFoundHint: 'O link pode estar incompleto ou desatualizado, ou o cartão mudou de lugar. A resposta ainda pode estar aqui — faça uma busca ou dê uma olhada no tema.',
+  searchButton: 'Buscar',
+  otherCardsInTopic: 'Outros cartões deste tema',
+  otherQuestionsInTopic: 'Outras perguntas deste tema',
+  seeWholeTopic: 'Ver o tema inteiro',
+  topicNotFoundTitle: 'Ops. Parece que ainda não temos este tema',
+  topicNotFoundHint: 'O link pode estar desatualizado ou o tema mudou de nome. Faça uma busca ou escolha um dos temas abaixo.',
+  popularTopics: 'Temas populares',
 };
 
 const DICTS: Record<Locale, Dict> = { en, ru, es, de, pt };

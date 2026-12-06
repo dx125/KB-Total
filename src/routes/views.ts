@@ -3,6 +3,12 @@ import type { CardView } from '../components/CardItem';
 import type { FaqView } from '../components/FaqItem';
 import type { QuestionRow, SearchCard, TopicCard } from '../lib/api';
 
+/**
+ * How many questions a Q&A topic page lists. The card page asks for the same list (same
+ * query key, so it comes from the cache) to find the previous / next question.
+ */
+export const TOPIC_QUESTIONS_LIMIT = 200;
+
 /** A search hit, labelled with its topic. */
 export const searchCardView = (c: SearchCard): CardView => ({ ...c });
 

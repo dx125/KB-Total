@@ -14,6 +14,8 @@ export function RouteError() {
   return (
     <div className="mx-auto flex min-h-screen max-w-xl flex-col justify-center p-6">
       <ErrorBox locale={locale} message={message} />
+      {/* A full page load on purpose (the app may be broken); the path is built by the app. */}
+      {/* eslint-disable-next-line no-restricted-syntax -- internal path from homePath(), not external data */}
       <a href={homePath(locale)} className="text-sm font-medium text-indigo-600 hover:text-indigo-800">
         {t(locale, 'backToTopics')}
       </a>

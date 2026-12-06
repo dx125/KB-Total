@@ -17,7 +17,7 @@ Base URL: `<VITE_SUPABASE_URL>/functions/v1/kb`. Every route except `GET /` requ
 | `GET /topics/:id/cards?locale&internal&category` | `getTopicCards` | `useTopicCards` | landing cards first |
 | `GET /search?q&locale&topic&category&limit&offset&internal` | `searchCards` | `useSearch` | `limit` ≤ 100; returns `results[]`, `total` |
 | `GET /questions?locale&topic&limit&internal` | `listQuestions` | `useQuestions` | ranked by `ask_frequency`, includes the answer card text |
-| `GET /cards/:id?locale` | `getCard` | `useCardDetail` | keywords, subtopics, glossary, entities, resources |
+| `GET /cards/:id?locale` | `getCard` | `useCardDetail` | the whole card + `topic_title`, `keywords`, `subtopics`, `glossary`, `entities`, `resources`; **not scope-filtered**. The real response has **no `alignment_score` and no `content_category`** (it has `confidence_score`, `sensitivity_level`, `last_confirmed_date`, `stale_after_days`, `source_stats`); the mock currently adds the first two — don't rely on them |
 | `GET /version` | — | deployed dataset version |
 
 Conventions

@@ -15,6 +15,10 @@ export default mergeConfig(
       setupFiles: ['./src/test/setup.ts'],
       env: loadEnv('mock', process.cwd(), 'VITE_'),
       restoreMocks: true,
+      // Whole-app tests chain several waits (sign-in, lazy screen, data; each findBy may take up
+      // to 3 s, see src/test/setup.ts) — the default 5 s per test is too tight on a loaded
+      // machine. Passing tests don't take longer.
+      testTimeout: 15_000,
       coverage: {
         provider: 'v8',
         include: ['src/**/*.{ts,tsx}'],

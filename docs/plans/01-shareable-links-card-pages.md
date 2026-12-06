@@ -7,7 +7,14 @@ full page with trust signals, related context and "see also" navigation.
 **Why first:** Plans 2 and 4 both need routes (search state in the URL, journey steps as deep links), and
 the community's main distribution channel is a chat where people paste links to answers.
 
-> **Status (2026-11-16): Phase 0 delivered part of this plan** — the router, URL-driven language, the topic / Q&A
+> **Status (2026-11-18): the card page is built** (§5 minus see-also, breadcrumb sub-topic and `locale_used`; Share §7;
+> card titles and a Q&A link icon link to it) **at `/:lang/topics/:slug/cards/:card`, not `/:lang/c/:card`** (§3), with
+> dot-free slugs, URL repair and friendly "Oops" pages; external resource links go through `safeExternalUrl` and the
+> build ships a CSP (see CHANGELOG 2026-11-17). Still open: `/search`, see-also / `card_links` (§6, backend), card
+> aliases / `redirect_to`, the `?open=` FAQ deep link, focus management, `RequireAuth`/`safeNext`, public pages (§9).
+> The rest of this file still describes the original design; where it differs, §3 and this note are current.
+>
+> **Earlier status (2026-11-16): Phase 0 delivered part of this plan** — the router, URL-driven language, the topic / Q&A
 > URLs with language-free topic slugs, search text in `?q=`, scroll restoration, topic tiles as links and a
 > not-found page. Still to do: card slugs and the card page, `/search`, share, see-also, FAQ permalinks, auth
 > return-to-link for public pages, focus management. Task-by-task status in §8. Phase 0 decisions that change
@@ -52,7 +59,7 @@ Language is a **path prefix**; slugs are language-independent so one link serves
 | `/:lang` | Knowledge-base home (topic grid) | ✅ (`?q=` = whole-base search results) |
 | `/:lang/topics/:topicSlug` | topic page (card list; `?cat=` optional filter) | ✅ (`?q=` = search within the topic; `?cat=` not yet) |
 | `/:lang/faq` · `/:lang/faq/topics/:topicSlug` | Q&A home (most asked) · Q&A topic | ✅ (`?q=` as above). A Q&A topic under `/topics/` (or the reverse) redirects to its section. |
-| `/:lang/c/:cardSlug` | **card page** (KB cards and FAQ answers alike) | ☐ |
+| `/:lang/topics/:topicSlug/cards/:cardSlug` · `/:lang/faq/topics/:topicSlug/cards/:cardSlug` | **card page** (KB cards · Q&A answer cards) | ✅ **as built, not `/:lang/c/:cardSlug`** — the card lives under its topic (the topic is part of the card id, so the URL is built from the id alone). See "Card slugs" below. |
 | `/:lang/search?q=…` | search results (filled in by Plan 2; stub now) | ☐ — today whole-base search lives at `/:lang?q=` / `/:lang/faq?q=`; when `/search` lands, redirect those (keep old links working). |
 | `/:lang/journeys[/:id[/steps/:stepId]]` | reserved for Plan 4 | — |
 | `/login?next=/ru/c/…` | sign-in, returns to `next` | ☐ — today the login form renders **in place** at the requested URL, which therefore survives sign-in (see §4). |
@@ -72,12 +79,16 @@ The codec lives with the path builders in `src/lib/paths.ts` (not a separate `sl
 
 - ✅ `topic.residency_cedula_immigration` → `residency_cedula_immigration` (drop `topic.`) — `topicSlug` /
   `topicIdFromSlug` (accepts `[a-z0-9_]+` only, returns `null` otherwise), round-trip + hostile-input tests.
-- ☐ Card slugs:
+- ✅ Card slugs — **as built** (differs from the original `~` idea): the id `card.<topic>.<kind>.<slug>` splits into the
+  topic slug `<topic>` and the card slug `<kind>-<slug>` (every `.` after the topic → `-`), e.g.
   `card.residency_cedula_immigration.reference.ref_permiso_reingreso`
-  → `residency_cedula_immigration~reference~ref_permiso_reingreso` (drop `card.`, `.` → `~`).
-  `~` is an RFC 3986 unreserved character and does not occur in IDs. Dots are avoided because many SPA servers
-  and CDNs treat a final path segment containing `.` as a static file and skip the rewrite to `index.html`.
-- `decodeCardSlug` reverses it; invalid input returns `null` (→ 404 page), never throws.
+  → `/ru/topics/residency_cedula_immigration/cards/reference-ref_permiso_reingreso`. `-` is safe because id parts only
+  use `[a-z0-9_]`; dots are avoided because many SPA servers and CDNs treat a final path segment containing `.` as a
+  static file and skip the rewrite to `index.html`. `cardPath`, `cardLocation`, `cardIdFromSlugs` in `src/lib/paths.ts`;
+  an id that doesn't follow the scheme has no page (its title stays plain text).
+- ✅ `repairCardId`: nearly right URLs (letter case, punctuation glued on by a chat app, the earlier dotted form, a Q&A card
+  under `/topics` or the reverse) are redirected to the canonical path; anything else → the "we don't have this card" page.
+  All of it returns `null` for bad input and never throws.
 - Property tests: round-trip for every ID in a fixture of ≥ 50 real IDs (including `advice.40`, `faq_*`
   IDs with zero-padded `qNN`); rejects slugs with `/`, `..`, whitespace.
 

@@ -31,6 +31,7 @@ excluded() {
     */.git | */.git/* | */.vite | */.vite/*) return 0 ;;
     */test-results | */test-results/* | */playwright-report | */playwright-report/*) return 0 ;; # test output
     */blob-report | */blob-report/*) return 0 ;;
+    */.wrangler | */.wrangler/*) return 0 ;; # Cloudflare emulator state (wrangler pages dev)
     /docs | /docs/*) return 0 ;; # project docs and plans stay out of the upload (top-level docs/ only)
     */.env.example | */.env.mock) return 1 ;; # the only env files allowed (no real values)
     */.env | */.env.*) return 0 ;;

@@ -25,3 +25,14 @@ export function questionText(questionId: string, locale: Locale = 'ru'): string 
   if (!q) throw new Error(`no fixture question ${questionId}`);
   return q.phrasings[locale]?.[0] ?? q.phrasings.en?.[0] ?? cardText(q.answer_card_id, locale).title;
 }
+
+/** A card's related context as the mock API returns it (per-row English fallback). */
+export function cardRelated(cardId: string, locale: Locale = 'ru') {
+  const c = cardById.get(cardId);
+  if (!c) throw new Error(`no fixture card ${cardId}`);
+  return {
+    terms: (c.glossary ?? []).map((g) => (g[locale] ?? g.en).term),
+    organizations: (c.entities ?? []).map((e) => e.name[locale] ?? e.name.en),
+    resources: (c.resources ?? []).map((r) => ({ name: (r.text[locale] ?? r.text.en).name, url: r.url })),
+  };
+}

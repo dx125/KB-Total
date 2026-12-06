@@ -4,6 +4,93 @@ The web app used to live in the KnowledgeBase (backend) repo under `web/`. This 
 its history. Entries before 2026-11-15 were reconstructed from the backend repo's git log and
 changelogs; dataset/backend details stay in the backend repo's changelogs.
 
+## 2026-11-17 — Card links that survive static hosting and chats; a friendly "no such card"
+- **Card URLs have no dots any more**: `…/cards/overview.main` → `…/cards/overview-main`. Several
+  static hosts (e.g. anything on `connect-history-api-fallback` with defaults) take a last path
+  segment with a dot for a file and answer 404 before the app loads — checked against a real
+  build. The dotted form still opens the card (redirect).
+- **Nearly right card links are repaired** (`repairCardId` in `lib/paths.ts`) and replaced by the
+  canonical URL: letter case, punctuation glued to the end by a sentence or a chat app (`.` `,`
+  `)` `»` `…` quotes, spaces…), and a Q&A card under `/topics` (or the reverse), as before.
+- **"Oops. Looks like we don't have this card yet"** replaces the general "page not found" for
+  card links: an illustration, a search box for the section (opens its search results), up to 5
+  cards (Q&A: questions) of the URL's topic with a link to the whole topic, and a way back. The
+  tab title says so too. Other unknown paths keep "page not found".
+- README: new "Deploying (static hosting)" section — the fallback rule and per-host configuration.
+- Tests: repairs (unit + app + Playwright: a pasted link with a trailing full stop), the new page
+  (suggestions, search, Q&A, scope, axe incl. contrast).
+
+## 2026-11-17 — Friendly "Oops" pages everywhere; email and phone links
+- **Every dead end now gets the same kind of page as a missing card**, replacing the plain
+  "Page not found": "Oops. Looks like this page doesn't exist" (any unknown path) and "Oops.
+  Looks like we don't have this topic yet" (unknown topic) — what may have happened, a search box
+  for the section, the section's biggest topics as suggestions, a way back; the tab title says it
+  too. Shared layout in `src/routes/NotFoundRoute.tsx` (`NotFoundPage`, `SuggestionBox`,
+  `PopularTopics`); the missing-card page uses it and now also falls back to popular topics when
+  the URL's topic is unknown.
+- Unknown paths under `/faq` belong to Q&A now (Q&A tab, Q&A search and topics, back to Q&A);
+  they were treated as knowledge-base pages.
+- Resource links: **`mailto:` and `tel:` are allowed** (were shown as text). The address(es) /
+  number are checked and the link rebuilt from them — `mailto:` parameters (`?subject=`, `body=`)
+  are dropped, `tel:` keeps `+` and digits. They open the mail / phone app in place and show the
+  destination next to the text unless the text already is it. Plain `http:` stays allowed.
+
+## 2026-11-17 — Safe external links and a Content-Security-Policy
+- **Fixed: resource links from the API were rendered as-is.** A `javascript:` URL (also obfuscated
+  ones such as `\tjava\nscript:`, or `javascript://gub.uy/%0aalert(1)`) became a clickable link
+  that ran script — React 18 only warns. Affected the card page and the related-context panel.
+- `safeExternalUrl` (`src/lib/links.ts`): allow-list via the URL parser — absolute `http(s)` to a
+  public host name only; rejects other schemes, relative / protocol-relative URLs, credentials
+  (`https://gub.uy@evil.example`), IPs, `localhost`, `.local`, dotless hosts, over-long values.
+  The normalized URL is rendered, not the raw string.
+- `<ExternalLink>`: the only component rendering an external `href` (ESLint now fails on raw
+  `<a href>` anywhere else); new tab, `noopener noreferrer`, and the destination host shown after
+  the link text (punycode for look-alike IDN domains). Unsafe or missing URLs show as plain text.
+  Visible change: resource links now read "Name · host".
+- **CSP and security headers** (`build/security-headers.ts`): `dist/_headers`, in the Cloudflare
+  Pages / Netlify format (other hosts must send the same headers themselves) — `script-src 'self'` (no inline, no eval), `connect-src` limited to the app and the Supabase
+  project from `VITE_SUPABASE_URL`, `object-src 'none'`, `base-uri 'none'`, `frame-ancestors 'none'`,
+  plus `nosniff`, `Referrer-Policy`, `X-Frame-Options`. `vite preview` serves the same headers, so all
+  Playwright tests run under it. Verified locally with `wrangler pages dev`.
+- Tests: 50 URL cases (unit), `ExternalLink`, app tests with a poisoned API response on both
+  screens, `e2e/security.spec.ts` (headers, no CSP violations across the app, an injected
+  `javascript:` link is blocked — and shown to run without the CSP).
+
+## 2026-11-17 — Cloudflare Pages fallback for card links
+- `public/_redirects` (`/*  /index.html  200`): explicit SPA fallback in the format Cloudflare Pages
+  (a likely hosting option — hosting is not decided yet) and Netlify read; other hosts ignore it
+  and need their own configuration (README "Deploying"). Confirmed with `wrangler pages dev` against a
+  production build: card links with a dot, trailing punctuation, or other odd-but-repairable
+  endings get `index.html`/200, real files (assets, this file, `mockServiceWorker.js`) are still
+  served as themselves. Cloudflare Pages' own default (no `404.html`) already did this — the file
+  makes it explicit rather than relying on that. README "Deploying" updated accordingly.
+
+## 2026-11-17 — A page per card, shareable
+- **Card pages** (`src/routes/CardRoute.tsx`, lazy): `/:lang/topics/:slug/cards/:card` and
+  `/:lang/faq/topics/:slug/cards/:card`, built from the card id (`card.renting.overview.main` →
+  `/ru/topics/renting/cards/overview.main`). Deep links, reload, Back/Forward and language switching
+  work as for topics; signed in, the account language wins as everywhere.
+- The page: topic → card breadcrumb; title and **Share**; review / internal status, confidence,
+  staleness and update date; the full text; a trust block ("based on community discussions / may be
+  outdated / check official sources", plus the card's review and limited-evidence notes); terms,
+  organizations and official resources; previous / next card in the topic's order (Q&A: question
+  order, one entry per answer card). The tab title is the card title.
+- Internal / unreviewed cards open by link even with the toggle off (the API's `GET /cards/:id` is
+  not scope-filtered) and say why they are not in the public list; they get no previous / next
+  unless the current scope lists them.
+- **Share**: system share sheet on touch devices with the Web Share API, otherwise copies the link
+  ("Link copied", announced to screen readers); if the clipboard is unavailable, the link is shown
+  selected to copy by hand. Shares the URL in the current language.
+- Existing screens: card titles (topic pages, search results) are now links to the card page, and
+  each Q&A question has a link icon to its answer card (the question row still expands in place).
+  Nothing else changed.
+- `lib/api.ts`: `CardDetail` now types the whole `GET /cards/:id` response (card fields, topic,
+  confirmation dates…); the related-context part is `CardRelated`. `lib/paths.ts`: `cardPath`,
+  `cardIdFromSlugs`, `cardLocation`. New UI strings in all five languages.
+- Tests: path helpers, `ShareButton`, whole-app card-page tests (`src/app/card-page.test.tsx`), axe
+  on card page states, Playwright journeys incl. share (`e2e/card-page.spec.ts`) and contrast.
+- Initial JS 127.5 → 129.7 kB gzip (mostly the new strings); the card screen is a 3.1 kB lazy chunk.
+
 ## 2026-11-16 — Phase 0 review fixes
 - Removed `src/useAuth.ts` and `src/useLocale.ts`: unused since the move to `src/auth/` and `src/app/locale.tsx`,
   and `useAuth.ts` still imported the removed `@supabase/supabase-js`, so `typecheck` and both builds failed on

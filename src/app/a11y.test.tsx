@@ -2,7 +2,7 @@
 // headings). Colour contrast is checked in the browser: e2e/a11y.spec.ts.
 import { cleanup, screen, waitFor, within } from '@testing-library/react';
 import { http, HttpResponse } from 'msw';
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import { t } from '../i18n';
 import { api, authUrl } from '../test/api-url';
 import { renderApp, signIn, type User } from '../test/app';
@@ -108,13 +108,43 @@ describe('accessibility (axe)', () => {
     await expectNoAxeViolations();
   });
 
+  it('card page: full card, internal / unreviewed card, Q&A card, share fallback, no such card', async () => {
+    const { user } = await signedInAt('/ru/topics/renting/cards/instruction-guarantee_options');
+    await screen.findByRole('region', { name: ru('resourcesLabel') });
+    await screen.findByRole('navigation', { name: ru('cardNavLabel') });
+    await expectNoAxeViolations();
+
+    // Copying fails → the link is shown in a field to copy by hand.
+    vi.spyOn(navigator.clipboard, 'writeText').mockRejectedValue(new Error('denied'));
+    await user.click(screen.getByRole('button', { name: ru('share') }));
+    await screen.findByRole('textbox', { name: ru('copyManually') });
+    await expectNoAxeViolations();
+
+    await visit('/ru/topics/pets/cards/overview-main');
+    await screen.findByRole('note');
+    await expectNoAxeViolations();
+
+    await visit('/ru/faq/topics/faq_daily_life/cards/faq-mobile_plan');
+    await screen.findByRole('navigation', { name: ru('cardNavLabel') });
+    await expectNoAxeViolations();
+
+    await visit('/ru/topics/renting/cards/warning-does_not_exist');
+    await screen.findByRole('heading', { name: ru('otherCardsInTopic') });
+    await expectNoAxeViolations();
+  });
+
   it('not found, another language, and an API error', async () => {
     const { user } = await signedInAt('/ru/topics/does_not_exist');
-    await screen.findByRole('heading', { name: ru('notFoundTitle') });
+    await screen.findByRole('heading', { name: ru('topicNotFoundTitle') });
+    await screen.findByRole('heading', { name: ru('popularTopics') });
     await expectNoAxeViolations();
 
     await user.selectOptions(screen.getByRole('combobox', { name: ru('language') }), 'de');
-    await screen.findByRole('heading', { name: t('de', 'notFoundTitle') });
+    await screen.findByRole('heading', { name: t('de', 'topicNotFoundTitle') });
+    await expectNoAxeViolations();
+
+    await visit('/de/nothing/here', 'de');
+    await screen.findByRole('heading', { name: t('de', 'popularTopics') });
     await expectNoAxeViolations();
 
     server.use(http.get(api('/topics'), () => HttpResponse.json({ message: 'exploded' }, { status: 500 })));
