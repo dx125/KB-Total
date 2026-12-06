@@ -1,7 +1,7 @@
 {
   "dataset": "kb_dataset_uy",
   "description": "Uruguay relocation knowledge base. Resulting dataset = a read-only raw vendor dataset (DATASET_DIR) replayed through git-owned patch layers by scripts/deploy.mjs into Supabase Postgres. RU is the editorial source of truth; EN/ES/DE are authored alongside.",
-  "generated_at": "2026-11-18T21:34:51.059Z",
+  "generated_at": "2026-11-30T01:33:22.881Z",
   "built_by": "scripts/deploy.mjs (raw + patch layers -> atomic full-replace into Postgres)",
   "manifest_generated_by": "scripts/build-manifest.mjs",
   "pipeline": [
@@ -43,23 +43,23 @@
     {
       "file": "dataset-patches/new-cards.json",
       "present": true,
-      "sha256": "69ca3abf7d4ad007d3febd63223cf66d2bd40fd999ea474f1780c67d137df7c2",
-      "entries": 79,
+      "sha256": "cf56ef7d7959b737f41d7383a28fc6709d96f97a06ad2562b23242583bdf7ff9",
+      "entries": 82,
       "kind": "new_cards"
     },
     {
       "file": "dataset-patches/faq.json",
       "present": true,
-      "sha256": "b07be6ee2158d351f56d115d262809c287e28b5cc862455ad5ee03b63147fcc6",
+      "sha256": "4a7d7ca317e3142b457bb2d4513528b4e3a74acaa8cbd45ec59abe1c3245614e",
       "topics": 19,
-      "answer_cards": 94,
+      "answer_cards": 95,
       "kind": "faq"
     },
     {
       "file": "dataset-patches/questions.json",
       "present": true,
-      "sha256": "32327014c3112da29c3ae3ef28845d35be2f20edd8f6c8adcdb8ded14cd1a672",
-      "questions": 94,
+      "sha256": "794c353910eb4fb4d9fdc424838aeb2629c785f8666b0bfffad78c116e587bae",
+      "questions": 95,
       "kind": "questions"
     }
   ],

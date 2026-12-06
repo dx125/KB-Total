@@ -3,6 +3,35 @@
 Newest first. Each entry: what changed, why, and the raw dataset version it was authored
 against. See `README.md` for the reproducibility model.
 
+## 2026-11-29 — Crypto cards refresh (v8.6)
+
+Full data refresh (+1,972 messages → 182,275, corpus to 2026-11-29; `ask_frequency` recomputed) and a
+rework of the crypto-card cluster, which was written from data up to 2026-06-24.
+
+**Rewritten (7):** `cards_crypto` (now the hub: what to pick for which job, credit vs debit BIN in
+Mercado Pago, what changed, how to get one), `crypto_etherfi`, `crypto_redotpay`, `crypto_offramp`
+(wind-down notice), `crypto_dolarapp` (ARQ), `crypto_tuyo`, `crypto_meru`.
+**Added (3 + 1 FAQ):** `crypto_topup` (how to fund a card), `crypto_exchange_cards` (Bybit, Binance,
+Bitget, OKX, why not MEXC), `crypto_other_cards` (Plasma One, KAST, MiniPay, Jupiter, Ethena, closed
+services); FAQ `card.faq_money_crypto.q09_crypto_card` with a `PROBE_OVERRIDES` entry.
+
+**Corrections to earlier cards, including v8.5 (one day's worth of data later than they should have
+caught):** `ref_kripta_kupit_obmenyat` and `q08_buy_crypto` recommended Offramp and Fuse and listed
+MEXC and KuCoin without warnings; `ref_payoneer_deel` still suggested Offramp payouts;
+`ref_kripta_v_nalichnye` had a June list of cards that pay bills in Mercado Pago.
+
+**Web-checked (2026-11-29):** FinCEN order on MEXC (treasury.gov sb0685, 2026-11-06; a section 9714
+special measure, not an OFAC listing); ether.fi help center (Uruguay listed; cashback bands; FX; bank
+transfer fees; ATM; physical cards); Solid help (old cards stopped 2026-11-20) and fee page; CoinDesk
+(Binance hack 2026-10-29, withdrawals fully restored 11-26); tuyo.com; kast.xyz; plasma.org;
+minipay.to. **Weak or unverified** and worded as such: the Offramp closing dates (third-party write-up;
+the official help page returned 404), Fuse dropping its wallet (one member; no notice found), Bybit
+cashback change (official page timed out; member quote), RedotPay fee table (published as an image),
+OKX availability for Uruguay.
+
+**Deliberately left out:** members' advice to register Wirex/COCA-type cards with an address or
+documents from another country; the cards say not to.
+
 ## 2026-11-18 — Crypto end-to-end guide: buy, convert, get dollars (v8.5)
 
 Follow-up to v8.4, prompted by "is there anything on buying crypto with PayPal?". Mined the

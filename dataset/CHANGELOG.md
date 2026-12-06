@@ -12,6 +12,13 @@ vendor versions are `kb_dataset_uy <semver>`.
 
 ## Our changes (after taking ownership of the dataset)
 
+### v8.6 — Crypto cards refresh · 2026-11-29
+- Chat export refreshed (+1,972 messages, 182,275 total) and `ask_frequency` recomputed.
+- Crypto cards brought up to late November 2026: 7 cards rewritten, +3 cards (how to top up,
+  exchange cards, other and closed cards) and +1 FAQ answer (438 → 442 cards, 94 → 95 questions).
+- Fixed stale advice elsewhere (Offramp closing, MEXC banned from the US financial system, which cards
+  can pay bills in Mercado Pago). Detail in `../dataset-patches/CHANGELOG.md`.
+
 ### v8.5 — Crypto guide: buy, convert, get dollars · 2026-11-18
 - +1 editorial card and +1 FAQ answer (436 → 438 cards, 93 → 94 questions): how to buy USDT/USDC in
   Uruguay (local card on an exchange, official exchange offices, P2P), buying with PayPal or Wise
