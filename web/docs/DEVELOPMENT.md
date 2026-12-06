@@ -12,7 +12,7 @@ npm run dev:mock        # app on http://localhost:5173 against the in-browser mo
 npm run test:watch      # Vitest in watch mode
 ```
 
-Before pushing, run what CI runs (`.github/workflows/ci.yml`):
+Before committing, run these checks:
 
 | Check | Command | Fails when |
 |---|---|---|

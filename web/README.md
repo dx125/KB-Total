@@ -77,9 +77,6 @@ npm run build:mock   # type-check + build with the mock included (into dist/)
 - Browser support: MSW uses a Service Worker on `localhost`/https; on a plain-http, non-localhost
   address it intercepts inside the page instead. A `build:mock` output contains the fixtures —
   never deploy it.
-- Upload archive for a sandbox: double-click `pack-upload.cmd` (Windows, needs Git for Windows) or
-  run `bash scripts/pack.sh` → `../kb-web-upload.zip`. Source only — no `docs/`, dependencies or
-  build output; the script fails if env files or likely secrets would be included.
 
 ## Routes
 
@@ -202,8 +199,7 @@ Check after deploying:
 - **Playwright** (`e2e/`) — smoke, navigation and accessibility journeys in Chromium (desktop + phone
   viewport) against a mock-mode production build (`dist-e2e/`, served by `vite preview`); the axe scans
   there also check colour contrast.
-- **CI** (`.github/workflows/ci.yml`): type-check → lint → tests with coverage → builds →
-  Playwright. No secrets; it also fails if `dist/` or a real `.env` file is tracked.
+- **Checks to run before committing** (this repository ships no CI workflow): type-check → lint → tests with coverage → builds → Playwright. See `docs/DEVELOPMENT.md`.
 
 ## Documentation
 
@@ -277,10 +273,8 @@ src/
   mocks/                  # mock mode + tests: MSW handlers (API + auth) and synthetic fixtures
   test/                   # test setup and helpers (MSW server, render/sign-in helpers)
 e2e/                      # Playwright tests
-scripts/pack.sh           # builds the sandbox upload archive (pack-upload.cmd: one-click on Windows)
 scripts/check-bundle-size.mjs  # `npm run size`: initial-JS budget check
 build/security-headers.ts # Vite plugin: CSP + security headers → dist/_headers (and `vite preview`)
-.github/workflows/ci.yml  # CI: typecheck, lint, tests, builds, size, Playwright
 docs/
   DEVELOPMENT.md          # how to work in this codebase: structure, recipes, testing rules
   API-CONTRACT.md         # the backend endpoints (and auth endpoints) this client consumes
