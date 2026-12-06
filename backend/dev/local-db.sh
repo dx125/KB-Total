@@ -42,6 +42,9 @@ PGDB="${PGDB:-kb}"
 PGLOCALE="${PGLOCALE:-C.UTF-8}"
 CMD="${1:-start}"
 
+# Hide the harmless "... does not exist, skipping" notices of the idempotent migrations.
+export PGOPTIONS="${PGOPTIONS:+$PGOPTIONS }-c client_min_messages=warning"
+
 die() { echo "local-db: $*" >&2; exit 1; }
 
 # --- 1. PostgreSQL binaries ---------------------------------------------------

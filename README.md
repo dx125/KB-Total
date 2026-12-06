@@ -60,8 +60,28 @@ The scripts read their settings from `backend/.env` (copy `backend/.env.example`
 
 ## Local backend (no Supabase account, no Docker)
 
-The database part of the backend runs on a plain local PostgreSQL 16 with the `pg_trgm` contrib
-extension and an empty database, for example one created with `createdb kb`:
+The database part of the backend runs on a plain local PostgreSQL 16 (with the `pg_trgm` contrib
+extension). On Linux with PostgreSQL 16 installed, one script does the whole database setup:
+
+```bash
+backend/dev/local-db.sh           # create and start a throwaway cluster, create database "kb",
+                                  # apply the Supabase stand-in and the 10 migrations
+cd backend/scripts
+npm ci
+export DATABASE_URL='postgresql://postgres@localhost:5432/kb?sslmode=disable'
+
+node ../dev/make-dev-dataset.mjs --out /tmp/kb-dev-dataset
+DATASET_DIR=/tmp/kb-dev-dataset node deploy.mjs --label "local dev"
+node smoke.mjs
+```
+
+`local-db.sh` is safe to run repeatedly and `local-db.sh stop` stops the server. It keeps the data in
+`/tmp/kb-pgdata`, finds the binaries in `/usr/lib/postgresql/16/bin` (or `pg_config --bindir`) and,
+when run as root, runs PostgreSQL as the `postgres` OS user. The optional variables `PGBIN`, `PGDATA`,
+`PGPORT`, `PGLOG`, `PGDB` and `PGLOCALE` are described at the top of the script.
+
+With a PostgreSQL server you already run, create an empty database (for example `createdb kb`) and do
+the same steps by hand:
 
 ```bash
 cd backend/scripts
@@ -70,9 +90,6 @@ export DATABASE_URL='postgresql://postgres@localhost:5432/kb?sslmode=disable'
 
 node ../dev/apply-shim.mjs        # stand-in for the Supabase roles and auth.users the migrations expect
 node migrate.mjs                  # applies the 10 migrations
-node ../dev/make-dev-dataset.mjs --out /tmp/kb-dev-dataset
-DATASET_DIR=/tmp/kb-dev-dataset node deploy.mjs --label "local dev"
-node smoke.mjs
 ```
 
 - The scripts open an SSL connection by default, so `?sslmode=disable` at the end of `DATABASE_URL`
